@@ -9,8 +9,8 @@ type: Documentation
 description: LLM Optimizer documentation.
 mini-toc-levels: 2
 feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/llm-optimizer.en
-index: true
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
+index: false
 recommendations: noDisplay
 ---
 
