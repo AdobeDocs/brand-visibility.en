@@ -31,7 +31,7 @@ topic_v2:
 
 # Quick Start
 
-To get started with LLM Optimizer, complete the onboarding process. Then customize categories, topics, and prompts, configure CDN log forwarding and open the [dashboards](/help/dashboards/dashboards-overview.md) for fuller insights.
+To get started with Adobe Brand Visibility, complete the onboarding process. Then customize categories, topics, and prompts, configure CDN log forwarding and open the [dashboards](/help/dashboards/dashboards-overview.md) for fuller insights.
 
 <!--Where steps differ by layout, use **Customer Configuration (classic experience)** or **Brands Management** / **Prompts Management**, whichever matches your current interface.-->
 
