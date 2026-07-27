@@ -1,6 +1,6 @@
 ---
 title: Product Catalog Enrichment
-description: Learn how LLM Optimizer identifies products with generic or technically dense descriptions and how to improve them using AI-generated narrative enrichments powered by Adobe Commerce.
+description: Learn how Brand Visibility identifies products with generic or technically dense descriptions and how to improve them using AI-generated narrative enrichments powered by Adobe Commerce.
 feature: Opportunities
 autotag-review: '2026-07-15T17:49:49.047Z'
 TQID: 'https://experienceleague.adobe.com/icskl9CwYYRbnFNXWLflduAD9Eba1y4xtXTKaebh-hs'
@@ -46,7 +46,7 @@ The Adobe Commerce Catalog Agent reads your product catalog data and analyzes ea
 
 For example, a product named *"Coffee Grinder X200"* with a description listing "18 grind settings, 450W motor" may be enriched to explain that 'The X200 delivers café-level espresso consistency because its 18-step grind system pairs with a high-torque motor for repeatable results at home'. Attributes like price and inventory are intentionally excluded from enrichment — the Catalog Agent focuses on value-driving attributes that explain what the product is, how it is used and why it matters to a shopper.
 
-Products with enrichment suggestions are surfaced in the **URLs with suggestions** table, prioritized by enrichment impact. For each identified product, LLM Optimizer provides:
+Products with enrichment suggestions are surfaced in the **URLs with suggestions** table, prioritized by enrichment impact. For each identified product, Brand Visibility provides:
 
 - **Current Name** — The existing product name as it appears in your Adobe Commerce catalog.
 - **Updated Name** — The AI-generated, value-driven product name that communicates shopper-relevant context and intent to LLMs.
@@ -77,7 +77,7 @@ Because enrichments are applied directly to the Adobe Commerce catalog, the upda
 
 >[!NOTE]
 >
->Catalog Enrichment requires LLM Optimizer to be connected to Adobe Commerce. If your Commerce instance is not yet connected to LLM Optimizer, you will be directed to the connection setup before enrichments can be applied.
+>Catalog Enrichment requires Brand Visibility to be connected to Adobe Commerce. If your Commerce instance is not yet connected to Brand Visibility, you will be directed to the connection setup before enrichments can be applied.
 
 ![Apply enrichments dialog](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

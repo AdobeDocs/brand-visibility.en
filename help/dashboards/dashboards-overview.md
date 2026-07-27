@@ -1,6 +1,6 @@
 ---
 title: Dashboards Overview
-description: This article describes each of the dashboards in LLM Optimizer. Click each link to learn more LLM Optimizer functionality.
+description: This article describes each of the dashboards in Brand Visibility. Click each link to learn more Brand Visibility functionality.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -26,7 +26,7 @@ topic_v2:
 
 # Dashboards overview
 
-Welcome to the Dashboards overview. The dashboards in LLM Optimizer help marketers track brand visibility and sentiment across AI search platforms, identify optimization opportunities, and implement prescriptive changes to improve citations and performance.
+Welcome to the Dashboards overview. The dashboards in Brand Visibility help marketers track brand visibility and sentiment across AI search platforms, identify optimization opportunities, and implement prescriptive changes to improve citations and performance.
 
 Key views include the Overview, Brand Presence, Agentic and Referral Traffic, URL Inspector, Opportunities, Collaboration, and Customer Configuration.
 
@@ -72,13 +72,13 @@ CARDS
 * ./customer-configuration.md
   {title= Brands management dashboard}
   {image= /help/dashboards/assets/brands-management-card.png}
-  {description= Lets organizations manage brands in LLM Optimizer.}
+  {description= Lets organizations manage brands in Brand Visibility.}
   {target=_blank}
   {cta=Learn more}
 * ./customer-configuration.md
   {title= Prompt library dashboard}
   {image= /help/assets/best-practices/download-prompts1.png}
-  {description= Lets organizations control how the Adobe LLM Optimizer operates for their specific needs.}
+  {description= Lets organizations control how the Adobe Brand Visibility operates for their specific needs.}
   {target=_blank}
   {cta=Learn more}
 -->
@@ -237,7 +237,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Brands management dashboard">Brands management dashboard</a>
                     </p>
-                    <p class="is-size-6">Lets organizations manage brands in LLM Optimizer.</p>
+                    <p class="is-size-6">Lets organizations manage brands in Brand Visibility.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
@@ -260,7 +260,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Prompt library dashboard">Prompt library dashboard</a>
                     </p>
-                    <p class="is-size-6">Lets organizations control how the Adobe LLM Optimizer operates for their specific needs.</p>
+                    <p class="is-size-6">Lets organizations control how the Adobe Brand Visibility operates for their specific needs.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>

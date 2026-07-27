@@ -1,14 +1,14 @@
 ---
-user-guide-title: LLM Optimizer
-breadcrumb-title: LLM Optimizer
-user-guide-description: Boost your brand with Adobe LLM Optimizer. Track mentions, uncover insights, and dominate AI-driven search. Take control of your visibility - start optimizing now!
+user-guide-title: Brand Visibility
+breadcrumb-title: Brand Visibility
+user-guide-description: Boost your brand with Adobe Brand Visibility. Track mentions, uncover insights, and dominate AI-driven search. Take control of your visibility - start optimizing now!
 ---
 
-# LLM Optimizer {#using}
+# Brand Visibility {#using}
 
-+ [LLM Optimizer](/help/home.md)
-+ LLM Optimizer Essentials{#essentials}
-  + [LLM Optimizer Overview](/help/overview/overview.md)
++ [Brand Visibility](/help/home.md)
++ Brand Visibility Essentials{#essentials}
+  + [Brand Visibility Overview](/help/overview/overview.md)
   + [Quickstart](/help/overview/quick-start.md)
   + [Best Practices](/help/tutorials/best-practices.md)
   + [Best Practices for Categories, Topics, Prompts, and Others to Track](/help/overview/best-practices-topics-prompts.md)

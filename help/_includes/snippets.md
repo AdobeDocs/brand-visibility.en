@@ -1,8 +1,8 @@
 # Snippets
 
-## Check routing status in LLM Optimizer {#verify-routing-status-in-ui}
+## Check routing status in Brand Visibility {#verify-routing-status-in-ui}
 
-The status of the traffic routing can also be checked in the LLM Optimizer UI. Navigate to **Customer configuration** and select the **CDN configuration** tab.
+The status of the traffic routing can also be checked in the Brand Visibility UI. Navigate to **Customer configuration** and select the **CDN configuration** tab.
 
 ![Deploy optimizations to AI agents — completed](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick.png)
 

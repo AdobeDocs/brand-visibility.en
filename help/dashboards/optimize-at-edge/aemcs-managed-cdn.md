@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - AEM Cloud Service Managed CDN (Fastly)
-description: Learn how to configure the AEM Cloud Service Managed CDN (Fastly) for Optimize at Edge in LLM Optimizer.
+description: Learn how to configure the AEM Cloud Service Managed CDN (Fastly) for Optimize at Edge in Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
@@ -55,7 +55,7 @@ To access this feature:
 
 To start routing agentic traffic to Edge Optimize:
 
-1. In LLM Optimizer, open **Customer configuration** and select the **CDN configuration** tab.
+1. In Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
 
    ![Navigate to Customer Configuration](/help/assets/optimize-at-edge/cs-fastly-prereq-customer-config-nav.png)
 
@@ -87,9 +87,9 @@ If an error appears while enabling or disabling routing, it will look similar to
 
 Use the list below to identify the error and follow the directions.
 
-1. **User does not have LLMO product access**
+1. **User does not have Brand Visibility product access**
 
-   **Cause:** The user account does not have the LLM Optimizer product context in your Adobe IMS profile. This is required for paid customers to configure CDN routing.
+   **Cause:** The user account does not have the Brand Visibility product context in your Adobe IMS profile. This is required for paid customers to configure CDN routing.
 
    **Recommendation:** Verify that you have been assigned the **Adobe LLM Optimizer Users** Product Profile in Adobe Admin Console by your Org Admin.
 
@@ -107,7 +107,7 @@ Use the list below to identify the error and follow the directions.
 
 4. **Error probing site**
 
-   **Cause:** LLM Optimizer was unable to reach your site during the routing setup. This can happen if the site is down, unreachable, or the request timed out.
+   **Cause:** Brand Visibility was unable to reach your site during the routing setup. This can happen if the site is down, unreachable, or the request timed out.
 
    **Recommendation:** Verify that your site is publicly accessible and returning a valid response, then try again.
 
@@ -115,13 +115,13 @@ Use the list below to identify the error and follow the directions.
 
    **Cause:** The site returned an unexpected HTTP status (not 2xx or 301) when probed during setup.
 
-   **Recommendation:** Verify your site is returning a successful response (2xx) for the base URL registered in LLM Optimizer, then try again.
+   **Recommendation:** Verify your site is returning a successful response (2xx) for the base URL registered in Brand Visibility, then try again.
 
 6. **Authentication failed with upstream IMS service**
 
    **Cause:** The session might have expired or there was an issue authenticating with Adobe IMS during the routing request.
 
-   **Recommendation:** Log out of LLM Optimizer and log back in, then try enabling routing again.
+   **Recommendation:** Log out of Brand Visibility and log back in, then try enabling routing again.
 
 If the issue persists, reach out to your Adobe account team or `llmo-at-edge@adobe.com`.
 
@@ -163,9 +163,9 @@ After the routing configuration is complete, you can optionally verify that AI b
    | `x-edgeoptimize-request-id` | Present — contains a unique request ID | Absent |
    | `x-edgeoptimize-fo` | Present only if failover occurred (value: `1`) | Absent |
 
-4. **Check routing status in LLM Optimizer**
+4. **Check routing status in Brand Visibility**
 
-   You can also confirm routing in the LLM Optimizer UI. Open **Customer configuration** and select the **CDN configuration** tab. When routing is active, the **Deploy optimizations to AI agents** section shows **Completed**.
+   You can also confirm routing in the Brand Visibility UI. Open **Customer configuration** and select the **CDN configuration** tab. When routing is active, the **Deploy optimizations to AI agents** section shows **Completed**.
 
    ![Deploy optimizations to AI agents — completed](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

@@ -1,6 +1,6 @@
 ---
 title: Traffic Blocked by robots.txt
-description: Learn how LLM Optimizer detects when your robots.txt file is blocking AI agents from accessing your content and how to fix it.
+description: Learn how Brand Visibility detects when your robots.txt file is blocking AI agents from accessing your content and how to fix it.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
@@ -44,7 +44,7 @@ It surfaces two key metrics at a glance:
 
 ## How it works
 
-LLM Optimizer fetches your `robots.txt` file and checks your top pages against six major AI agent user agents:
+Brand Visibility fetches your `robots.txt` file and checks your top pages against six major AI agent user agents:
 
 - ClaudeBot
 - GPTBot
@@ -89,7 +89,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Once your `robots.txt` file has been updated and republished, LLM Optimizer will detect the change on the next audit run and mark the suggestion as resolved.
+Once your `robots.txt` file has been updated and republished, Brand Visibility will detect the change on the next audit run and mark the suggestion as resolved.
 
 ## Try it in the demo
 
@@ -107,17 +107,17 @@ Generative Engine Optimization requires that AI crawlers can access and index yo
 
 Blanket blocking means all crawlers — including general web crawlers — are restricted from a page. Selective blocking means general crawlers can access the page but specific AI agents cannot. This opportunity only flags selective blocking because it represents an intentional or accidental exclusion of AI agents from content that is otherwise public, which is the most actionable finding.
 
-**Which AI agents does LLM Optimizer check?**
+**Which AI agents does Brand Visibility check?**
 
-LLM Optimizer checks against ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot and Perplexity-User.
+Brand Visibility checks against ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot and Perplexity-User.
 
 **What if I intentionally want to block certain AI agents?**
 
 You can review each flagged directive and choose to keep the block intentionally. Dismissed suggestions are preserved across audit runs and will not be re-surfaced unless the `robots.txt` file changes and the rule reappears.
 
-**How does LLM Optimizer track changes to my robots.txt over time?**
+**How does Brand Visibility track changes to my robots.txt over time?**
 
-LLM Optimizer uses hashing to track your `robots.txt` content across runs. If a previously resolved blocking rule reappears — for example after a `robots.txt` update — it will be re-surfaced as a new suggestion.
+Brand Visibility uses hashing to track your `robots.txt` content across runs. If a previously resolved blocking rule reappears — for example after a `robots.txt` update — it will be re-surfaced as a new suggestion.
 
 **How are the top pages determined?**
 

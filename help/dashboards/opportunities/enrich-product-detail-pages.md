@@ -1,6 +1,6 @@
 ---
 title: Product Detail Page Enrichment
-description: Learn how LLM Optimizer identifies product pages where catalog data is hidden from AI agents and how to recover that visibility using edge-based optimization and product catalog insights powered by Adobe Commerce.
+description: Learn how Brand Visibility identifies product pages where catalog data is hidden from AI agents and how to recover that visibility using edge-based optimization and product catalog insights powered by Adobe Commerce.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
@@ -46,7 +46,7 @@ This opportunity can be optimized by using [Optimize at Edge](https://experience
 
 The Adobe Commerce Catalog Agent reads your full product catalog data including: variants, deeper product relationships, attributes, facets, category metadata and all product characteristics. It then compares the data against what is actually accessible to AI agents on the corresponding storefront PDP. Pages where catalog data is hidden from AI crawlers are surfaced in the **URLs with suggestions** table, prioritized by agentic traffic volume.
 
-For each affected product page, LLM Optimizer provides:
+For each affected product page, Brand Visibility provides:
 
 - **AI Analysis preview** — A full lis of the which catalog information which is missing from the AI agent view and why they matter for LLM-driven product discovery, including a list of recoverable data points such as product variants, size options, material specifications, and compatibility details among others.
 
@@ -72,9 +72,9 @@ The optimization is delivered exclusively to AI user agents via the CDN edge lay
 
 >[!NOTE]
 >
->Deploying optimizations requires (1) connecting LLM Optimizer to Adobe Commerce and (2) completing the Optimize at Edge onboarding process.
+>Deploying optimizations requires (1) connecting Brand Visibility to Adobe Commerce and (2) completing the Optimize at Edge onboarding process.
 
-If your Commerce instance is not yet connected to LLM Optimizer, you will be directed to the connection setup before enrichments can be applied.
+If your Commerce instance is not yet connected to Brand Visibility, you will be directed to the connection setup before enrichments can be applied.
 
 If you have not yet onboarded, clicking **Deploy optimizations** will direct you to the onboarding process. For full details on how Optimize at Edge works, supported CDN providers, and the onboarding process, see the [Optimize at Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) page.
 
@@ -102,8 +102,8 @@ No. Optimize at Edge targets only AI user agents. Human visitors and SEO bots re
 
 **Do I need to change my Commerce catalog, CMS, or involve developers?**
 
-No. The optimization is applied at the CDN edge layer and requires no changes to your Adobe Commerce catalog, no code deployments and no developer engagement. Once onboarded to Optimize at Edge, you can deploy and roll back enrichments in minutes directly from the LLM Optimizer interface.
+No. The optimization is applied at the CDN edge layer and requires no changes to your Adobe Commerce catalog, no code deployments and no developer engagement. Once onboarded to Optimize at Edge, you can deploy and roll back enrichments in minutes directly from the Brand Visibility interface.
 
 **What happens if my product data changes after I deploy?**
 
-For the Enrich Product Detail Pages opportunity, LLM Optimizer uses low cache TTL settings so that any product update in your Commerce catalog triggers a refresh within minutes. AI agents will always receive the most up-to-date product data available.
+For the Enrich Product Detail Pages opportunity, Brand Visibility uses low cache TTL settings so that any product update in your Commerce catalog triggers a refresh within minutes. AI agents will always receive the most up-to-date product data available.

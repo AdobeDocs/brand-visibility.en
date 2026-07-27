@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - Other (Manual Upload)
-description: Learn how to manually upload CDN logs to Adobe's S3 bucket for agentic traffic data collection in LLM Optimizer when using an unsupported CDN provider.
+description: Learn how to manually upload CDN logs to Adobe's S3 bucket for agentic traffic data collection in Brand Visibility when using an unsupported CDN provider.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -35,7 +35,7 @@ topic_v2:
 
 # Log Forwarding: Other (Manual Upload) {#log-forwarding-other}
 
-The **Other BYOCDN** provisioning method is a catch-all option for customers who want to provide CDN logs to LLM Optimizer when:
+The **Other BYOCDN** provisioning method is a catch-all option for customers who want to provide CDN logs to Brand Visibility when:
 
 - **Manual uploads** are preferred - for example, operational teams export logs and upload them periodically.
 - **Ad-hoc automated processes** are used - one-off scripts, scheduled exports, serverless jobs.
@@ -43,9 +43,9 @@ The **Other BYOCDN** provisioning method is a catch-all option for customers who
 
 This method imitates the "continuous forwarding" model: logs are produced and uploaded into the expected S3 location and are eventually processed automatically by the ingestion pipelines.
 
-## Step 1: Onboard in LLM Optimizer {#step-1}
+## Step 1: Onboard in Brand Visibility {#step-1}
 
-On [LLM Optimizer](https://llmo.now/):
+On [Brand Visibility](https://llmo.now/):
 
 1. Go to **Configuration**.
 

@@ -1,6 +1,6 @@
 ---
 title: Simplify Complex Content
-description: Learn how LLM Optimizer identifies high-traffic pages with dense copy that is hard for AI agents to interpret, and how to review and deploy simplified text with Optimize at Edge.
+description: Learn how Brand Visibility identifies high-traffic pages with dense copy that is hard for AI agents to interpret, and how to review and deploy simplified text with Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:55.581Z'
 TQID: 'https://experienceleague.adobe.com/uMK9qeAGMNrtvR0TYbeg8SIOKlwKf4L5NIE9ZgsJaUw'
@@ -39,11 +39,11 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Updates the agent-visible page so complex passages are replaced or augmented with **Improved Text** aligned to the live page.
 - Works at the CDN layer (no CMS changes).
 - Is AI-only — no impact on human visitors or SEO bots.
-- Deploys in minutes and is **fully reversible** from the LLM Optimizer interface.
+- Deploys in minutes and is **fully reversible** from the Brand Visibility interface.
 
 ## How it works
 
-LLM Optimizer identifies pages that receive high agentic traffic and where content scores below readability thresholds, then suggests rewrites of the copy. For each page you have:
+Brand Visibility identifies pages that receive high agentic traffic and where content scores below readability thresholds, then suggests rewrites of the copy. For each page you have:
 
 **Improved Text** - simplified content grounded in what is already on the page.
 **Preview** - a before and after comparison for agentic traffic.
@@ -56,7 +56,7 @@ The **URLs with suggestions** table lists pages where simplified content would h
 
 - **Expand the row** to view **Improved Text** suggestions for that page.
 - **Preview** the before and after comparison for agentic traffic.
-- **Mark as Fixed** if you addressed the opportunity outside LLM Optimizer.
+- **Mark as Fixed** if you addressed the opportunity outside Brand Visibility.
 - **Ignore** suggestions that are not relevant.
 
 **Views** include **Current Suggestions**, **Fixed Suggestions** (status **Optimized** when deployed), and **Ignored Suggestions**. You can verify live deployment using **View Live** on **Fixed Suggestions** and roll back anytime.

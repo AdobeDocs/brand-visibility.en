@@ -1,6 +1,6 @@
 ---
 title: Add Table of Contents
-description: Learn how LLM Optimizer identifies high-traffic pages that lack a clear navigational structure for AI agents, and how to review and deploy a Table of Contents with Optimize at Edge.
+description: Learn how Brand Visibility identifies high-traffic pages that lack a clear navigational structure for AI agents, and how to review and deploy a Table of Contents with Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
@@ -43,11 +43,11 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Adds a Table of Contents to the page.
 - Works at the CDN layer (no CMS changes).
 - Is AI-only — no impact on human visitors or SEO bots.
-- Deploys in minutes and is **fully reversible** from the LLM Optimizer interface.
+- Deploys in minutes and is **fully reversible** from the Brand Visibility interface.
 
 ## How it works
 
-LLM Optimizer identifies high-traffic pages where a **Table of Contents** would improve how AI agents navigate headings and sections. For each page, suggestions are grounded in headings already on the page so the Table of Contents reflects the page structure.
+Brand Visibility identifies high-traffic pages where a **Table of Contents** would improve how AI agents navigate headings and sections. For each page, suggestions are grounded in headings already on the page so the Table of Contents reflects the page structure.
 
 Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab.
 
@@ -55,7 +55,7 @@ On **Current Suggestions**, for each URL you can:
 
 - **Expand the row** to inspect the proposed Table of Contents (parsed from on-page headings and presented as anchor-linked entries).
 - **Preview** a before and after comparison.
-- **Mark as Fixed** if you addressed the opportunity outside LLM Optimizer.
+- **Mark as Fixed** if you addressed the opportunity outside Brand Visibility.
 - **Ignore** suggestions that are not relevant.
 
 Suggestions are organized into **Current Suggestions**, **Fixed Suggestions**, and **Ignored Suggestions**, consistent with other Optimize at Edge opportunities.

@@ -1,6 +1,6 @@
 ---
 title: Add Multimedia Transcript Summaries
-description: Learn how LLM Optimizer identifies pages where key information is embedded in video without machine-readable text, and how to review and deploy AI-generated transcript summaries with Optimize at Edge.
+description: Learn how Brand Visibility identifies pages where key information is embedded in video without machine-readable text, and how to review and deploy AI-generated transcript summaries with Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
@@ -45,11 +45,11 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Enriches the page with transcript summary text in the HTML they retrieve (for example, near the relevant inline video).
 - Works at the CDN layer (no CMS changes).
 - Is AI-only — no impact on human visitors or SEO bots.
-- Deploys in minutes and is **fully reversible** from the LLM Optimizer interface.
+- Deploys in minutes and is **fully reversible** from the Brand Visibility interface.
 
 ## How it works
 
-LLM Optimizer flags high-traffic pages where machine-readable text is missing for embedded media, based on your configuration and page structure. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each **Content Patch**, how it will be applied, and why it is recommended.
+Brand Visibility flags high-traffic pages where machine-readable text is missing for embedded media, based on your configuration and page structure. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each **Content Patch**, how it will be applied, and why it is recommended.
 
 For each page, you have:
 
@@ -62,7 +62,7 @@ The **URLs with suggestions** table lists pages where transcript or summary text
 
 - **Expand the row** to view the **Content Patch** text, **Implementation** details (including the planned DOM operation and CSS selector), and **Rationale** for the change.
 - **Preview** the before and after comparison for agentic traffic.
-- **Mark as Fixed** if you addressed the opportunity outside LLM Optimizer.
+- **Mark as Fixed** if you addressed the opportunity outside Brand Visibility.
 - **Ignore** suggestions that are not relevant.
 
 You can edit patch text from the row when supported (pencil control), then use the row checkboxes to select what to deploy. The footer shows how many are selected and provides **Mark as Fixed**, **Ignore Suggestions**, and **Deploy optimizations**.

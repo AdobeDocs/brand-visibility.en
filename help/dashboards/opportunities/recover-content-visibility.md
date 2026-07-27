@@ -1,6 +1,6 @@
 ---
 title: Recover Content Visibility
-description: Learn how LLM Optimizer identifies pages where critical content is hidden from AI agents and how to recover that visibility using edge-based optimization.
+description: Learn how Brand Visibility identifies pages where critical content is hidden from AI agents and how to recover that visibility using edge-based optimization.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -47,9 +47,9 @@ This opportunity can be optimized by using [Optimize at Edge](/help/dashboards/o
 
 ## How it works
 
-LLM Optimizer analyzes your pages by comparing what AI agents can access against what is actually present on the page. Pages that receive high agentic traffic but have low content visibility are surfaced in the **URLs with suggestions** table, prioritized by agentic traffic volume.
+Brand Visibility analyzes your pages by comparing what AI agents can access against what is actually present on the page. Pages that receive high agentic traffic but have low content visibility are surfaced in the **URLs with suggestions** table, prioritized by agentic traffic volume.
 
-For each affected URL, LLM Optimizer provides:
+For each affected URL, Brand Visibility provides:
 
 - **AI Analysis** — A description of what content is missing and why it matters for LLM citability, along with a list of content references that could be recovered
 - **Content Visibility** — The percentage of content currently visible to AI agents on that page
@@ -101,11 +101,11 @@ No. Optimize at Edge targets only AI user agents. Human visitors and SEO bots re
 
 **Do I need to change my CMS or involve developers?**
 
-No. The optimization is applied at the CDN edge and requires no authoring changes, code deployments or developer engagement. Once onboarded to Optimize at Edge, you can deploy and roll back changes in minutes directly from the LLM Optimizer interface.
+No. The optimization is applied at the CDN edge and requires no authoring changes, code deployments or developer engagement. Once onboarded to Optimize at Edge, you can deploy and roll back changes in minutes directly from the Brand Visibility interface.
 
 **What happens if my page content changes after I deploy?**
 
-For Recover Content Visibility, LLM Optimizer uses low cache TTL settings so that any content update on your site triggers a refresh within minutes. AI agents will always receive the most up-to-date version of your content.
+For Recover Content Visibility, Brand Visibility uses low cache TTL settings so that any content update on your site triggers a refresh within minutes. AI agents will always receive the most up-to-date version of your content.
 
 **How do I get started with Optimize at Edge?**
 

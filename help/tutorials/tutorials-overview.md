@@ -1,6 +1,6 @@
 ---
-title: LLM Optimizer Overview
-description: Learn about how Adobe LLM Optimizer boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
+title: Brand Visibility Overview
+description: Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
 autotag-review: '2026-07-15T18:01:55.084Z'
 TQID: 'https://experienceleague.adobe.com/CLacB5dkUfEGpogS6f79CflqoSXpUtJmYLHmj53M2bs'
 product_v2:
@@ -25,23 +25,23 @@ topic_v2:
     internal-label: Content strategy
 ---
 
-# LLM Optimizer Overview
+# Brand Visibility Overview
 
 This page details the following:
 
-* [What is Adobe LLM Optimizer](#what-is-adobe-llm-optimizer)
-* [What are LLM Optimizer Capabilities](#what-are-llm-optimizer-capabilities)
+* [What is Adobe Brand Visibility](#what-is-adobe-brand-visibility)
+* [What are Brand Visibility Capabilities](#what-are-brand-visibility-capabilities)
 * [Why LLM optimization matters for your brand](#why-llm-optimization-matters-for-your-brand)
-* [Who should use Adobe LLM Optimizer](#who-should-use-adobe-llm-optimizer)
-* [What can I do with Adobe LLM Optimizer](#what-can-i-do-with-adobe-llm-optimizer)
+* [Who should use Adobe Brand Visibility](#who-should-use-adobe-brand-visibility)
+* [What can I do with Adobe Brand Visibility](#what-can-i-do-with-adobe-brand-visibility)
 
-## What is Adobe LLM Optimizer?
+## What is Adobe Brand Visibility?
 
-Adobe LLM Optimizer is a generative AI-first application for Generative Engine Optimization (also called Answer Engine Optimization), designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
+Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization (also called Answer Engine Optimization), designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
-## What are LLM Optimizer Capabilities?
+## What are Brand Visibility Capabilities?
 
-Adobe LLM Optimizer offers a suite of tools designed for generative engine optimization:
+Adobe Brand Visibility offers a suite of tools designed for generative engine optimization:
 
 * Measure Brand Visibility: Track when, where, and how often your brand appears in AI-powered search results, with a clear visibility score for benchmarking.
 * Benchmark Competitors: Compare your brand's share of voice and presence against competitors in generative engines.
@@ -52,21 +52,21 @@ Adobe LLM Optimizer offers a suite of tools designed for generative engine optim
 ## Why LLM optimization matters for your brand
 
 * AI-generated answers are reshaping consumer discovery.
-* LLM Optimizer ensures your brand is visible, accurate, and influential in these environments.
+* Brand Visibility ensures your brand is visible, accurate, and influential in these environments.
 * It connects AI visibility to real business outcomes like engagement and revenue.
 * In a world of zero-click journeys, this tool is essential for staying competitive.
 
-## Who should use Adobe LLM Optimizer?
+## Who should use Adobe Brand Visibility?
 
-Generative Engine Optimization is cross-functional by nature. LLM Optimizer is designed with this lens for the different personas listed below:
+Generative Engine Optimization is cross-functional by nature. Brand Visibility is designed with this lens for the different personas listed below:
 
 * **Marketing Managers** measure brand visibility and campaign effectiveness in AI search.
 * **SEO Analysts** track brand mentions, citations, and other insights to inform content strategy.
 * **PR & Communications Managers** track brand perception in LLMs by 3rd-party platforms and address misinformation, manage sentiments, and protect brand trust.
 
-## What can I do with Adobe LLM Optimizer?
+## What can I do with Adobe Brand Visibility?
 
-With Adobe LLM Optimizer, you can:
+With Adobe Brand Visibility, you can:
 
 **Measure Brand Visibility** - track when, where, and how often your brand is mentioned in AI-powered search results. Move beyond guesswork with a clear visibility score you can benchmark over time.
 **Benchmark Competitors** - See how your brand stacks up against competitors in generative engines. Identify share of voice gaps and uncover competitive advantages.

@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - CloudFront
-description: Learn how to forward CDN logs from CloudFront to Adobe's S3 bucket for agentic traffic data collection in LLM Optimizer.
+description: Learn how to forward CDN logs from CloudFront to Adobe's S3 bucket for agentic traffic data collection in Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
@@ -33,11 +33,11 @@ topic_v2:
 
 # Log Forwarding: CloudFront {#log-forwarding-cloudfront}
 
-This page explains how to forward CDN logs from CloudFront to Adobe’s S3 bucket for agentic traffic data collection. You will use the LLM Optimizer CDN configuration page to onboard to LLM Optimizer. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the CloudFront dashboard console.
+This page explains how to forward CDN logs from CloudFront to Adobe’s S3 bucket for agentic traffic data collection. You will use the Brand Visibility CDN configuration page to onboard to Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the CloudFront dashboard console.
 
-## Step 1: Onboard in LLM Optimizer {#step-1}
+## Step 1: Onboard in Brand Visibility {#step-1}
 
-On the LLM Optimizer page [https://llmo.now/](https://llmo.now/):
+On the Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to the **Customer Configuration Dashboard**.
 
@@ -77,17 +77,17 @@ To enable standard logging, from the [AWS Management console](https://aws.amazon
 
 1. Choose **Add**, then select the service to receive logs, in this case **Amazon S3**.
 
-1. For **Destination**, select or create the resource. Enter the **bucket name**, you can copy the value from the LLM Optimizer CDN configuration page.
+1. For **Destination**, select or create the resource. Enter the **bucket name**, you can copy the value from the Brand Visibility CDN configuration page.
 
    ![CloudFront bucket name](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. Configure **Additional settings**:
 
-   - **Field selection** — choose the log file fields. See the required fields on the LLM Optimizer CDN configuration page.
+   - **Field selection** — choose the log file fields. See the required fields on the Brand Visibility CDN configuration page.
 
      ![CloudFront field selection](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **Partitioning** — copy the **path suffix** from the LLM Optimizer configuration page.
+   - **Partitioning** — copy the **path suffix** from the Brand Visibility configuration page.
 
      ![CloudFront partitioning](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -101,13 +101,13 @@ To enable standard logging, from the [AWS Management console](https://aws.amazon
 
 ## Enable standard logging for cross-account delivery {#cross-account}
 
-The **source account** (with the CloudFront distribution) sends access logs to the **destination account** (the S3 bucket shown in the LLM Optimizer CDN configuration page). Both accounts must have the right permissions.
+The **source account** (with the CloudFront distribution) sends access logs to the **destination account** (the S3 bucket shown in the Brand Visibility CDN configuration page). Both accounts must have the right permissions.
 
 For example: the source account `111111111111` sends logs to an S3 bucket in destination account `222222222222`. You can use the [AWS Commad Line Interface](https://aws.amazon.com/cli/).
 
 >[!NOTE]
 >
->In the commands below, replace the delivery destination ARN value (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) with the value of the **Delivery destination ARN** from the LLM Optimizer configuration page.
+>In the commands below, replace the delivery destination ARN value (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) with the value of the **Delivery destination ARN** from the Brand Visibility configuration page.
 
 ![Delivery destination ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

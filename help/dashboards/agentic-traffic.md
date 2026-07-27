@@ -50,7 +50,7 @@ You can add CDN log forwarding information by navigating to **Brands Management*
 
 For details regarding log forwarding when using a customer managed CDN (BYOCDN) see [BYOCDN Log Forwarding Overview](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-LLM Optimizer processes a subset of fields from the the CDN logs. Although raw log field names vary by CDN provider, they are normalized and presented as:
+Brand Visibility processes a subset of fields from the the CDN logs. Although raw log field names vary by CDN provider, they are normalized and presented as:
 
 * URL (Path and query parameters)
 * User agent

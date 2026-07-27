@@ -1,5 +1,5 @@
 ---
-title: LLM Optimizer best practices
+title: Brand Visibility best practices
 description: Discover best practices for LLM optimization to boost brand visibility in AI search. Insights for for benchmarking and optimizing content.
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
@@ -33,13 +33,13 @@ topic_v2:
     internal-label: Insights
 ---
 
-# LLM Optimizer best practices
+# Brand Visibility best practices
 
 LLM Optimization, also called Generative Engine Optimization (GEO), or Answer Engine Optimization (AEO), or AI Optimization (AIO), is how you make your brand and content visible, trustworthy, and retrievable within AI-generated answers - across ChatGPT, Perplexity, Copilot, Gemini, and other LLM-driven assistants.
 
-If traditional SEO helped you win page-one rankings, LLM optimization helps you win AI citations and visibility inside answer engines. The Adobe LLM Optimizer lets you measure and improve your brand's visibility inside answer engines.
+If traditional SEO helped you win page-one rankings, LLM optimization helps you win AI citations and visibility inside answer engines. The Adobe Brand Visibility lets you measure and improve your brand's visibility inside answer engines.
 
-This article describes best practices for measuring and enhancing your visibility and influence in AI-driven search environments using Adobe LLM Optimizer.
+This article describes best practices for measuring and enhancing your visibility and influence in AI-driven search environments using Adobe Brand Visibility.
 
 * [LLM vs SEO: Key differences](#key-differences)
 * [Strategic campaign planning](#strategic-campaign-planning)
@@ -109,7 +109,7 @@ Onsite optimization improves your owned content for LLM visibility. These are ac
 
 >[!TIP]
 >
->The LLM Optimizer suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using LLM Optimizer.
+>The Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Brand Visibility.
 
 Here are some optimization best practices:
 
@@ -141,7 +141,7 @@ Offsite optimization focuses on improving your brand's visibility in AI-generate
 
 >[!TIP]
 >
->The LLM Optimizer suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using LLM Optimizer.
+>The Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Brand Visibility.
 
 
 Key Offsite Channels:
@@ -155,7 +155,7 @@ Key Offsite Channels:
 Best Practices:
 
 * Diversify your offsite footprint.
-* Monitor citations using Adobe LLM Optimizer. See [Brand Presence dashboard](/help/dashboards/brand-presence.md).
+* Monitor citations using Adobe Brand Visibility. See [Brand Presence dashboard](/help/dashboards/brand-presence.md).
 * Update stale content and seek new inclusion opportunities.
 * Coordinate with PR and social teams.
 * Ensure contributions are unbiased and informative.
@@ -164,7 +164,7 @@ Consistent execution of these steps can significantly enhance your brand's prese
 
 ## Measuring LLM visibility and tracking changes
 
-Understanding how your brand shows up in AI-generated answers is essential to optimizing for LLMs. Adobe LLM Optimizer provides a structured way to measure visibility, benchmark performance, and track improvements over time
+Understanding how your brand shows up in AI-generated answers is essential to optimizing for LLMs. Adobe Brand Visibility provides a structured way to measure visibility, benchmark performance, and track improvements over time
 
 Track these key metrics:
 
@@ -180,7 +180,7 @@ These metrics combine into a **visibility** score, which tells you how strong yo
 Here are steps that you can follow to monitor progress:
 
 1. Benchmark your current visibility.
-    * Identify how often and where your brand is mentioned and cited and what the sentiment is in Adobe LLM Optimizer. See the [Brand Presence](/help/dashboards/brand-presence.md) dashboard.
+    * Identify how often and where your brand is mentioned and cited and what the sentiment is in Adobe Brand Visibility. See the [Brand Presence](/help/dashboards/brand-presence.md) dashboard.
     * Analyze prompts where your brand appears and where it doesn't.
     * Compare visibility against others including competitors (in **Others Tracking** in the [Customer Configuration dashboard](/help/dashboards/customer-configuration.md)).
     * Review visibility on user-generated platforms like Reddit, Quora, and Wikipedia. Segment by platform (ChatGPT, Google AI mode, and so on)
@@ -190,16 +190,16 @@ Here are steps that you can follow to monitor progress:
     * Watch for spikes or drops in visibility score.
     * Analyze sentiment trends to understand brand perception.
 1. Correlate visibility with traffic, engagement, and conversions.
-    * Use attribution features to connect visibility improvements to traffic, engagement, and conversions. Attribution features in Adobe LLM Optimizer help you connect improvements in visibility metrics (mentions, citations, sentiment) to real business outcomes like site traffic, user engagement, and conversions. This proves ROI for your optimization efforts.
+    * Use attribution features to connect visibility improvements to traffic, engagement, and conversions. Attribution features in Adobe Brand Visibility help you connect improvements in visibility metrics (mentions, citations, sentiment) to real business outcomes like site traffic, user engagement, and conversions. This proves ROI for your optimization efforts.
     * Track changes in agentic and referral traffic to validate optimization ROI.
 1. Improve your content
-    * Use the LLM Optimizer's [Opportunities dashboard](/help/dashboards/opportunities-overview.md) to identify and make specifically recommended, immediate changes to your site. See [Opportunities](/help/dashboards/opportunities-overview.md) (then measure the results.) Review the opportunities section regularly and take action on the recommendations provided.
+    * Use the Brand Visibility's [Opportunities dashboard](/help/dashboards/opportunities-overview.md) to identify and make specifically recommended, immediate changes to your site. See [Opportunities](/help/dashboards/opportunities-overview.md) (then measure the results.) Review the opportunities section regularly and take action on the recommendations provided.
     * Prioritize pages with declining visibility.
     * Update your website and other content to make it more relevant to the prompts you want to target.
     * Add FAQs to your pages that answer common questions people might ask.
     * Make sure that your content is easy for LLMs to find and read. Fix any issues like blocked pages or problems with your website's code.
     * Ensure contributions to platforms like Wikipedia and Reddit are unbiased, non-commercial, and add value.
-    * Use Adobe LLM Optimizer to track how your visibility changes over time.
+    * Use Adobe Brand Visibility to track how your visibility changes over time.
     * If you notice others including competitors getting mentioned more often, adjust your strategy to stay ahead.
     * Keep updating your content to match what people are searching for and asking about.
 1. Adjust [offsite](#offsite-optimization---expanding-your-brand-footprint) and [onsite](#onsite-optimization---strengthening-your-owned-content) strategies based on insights.

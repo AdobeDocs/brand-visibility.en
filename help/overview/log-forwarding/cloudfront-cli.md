@@ -35,15 +35,15 @@ topic_v2:
 
 # Log Forwarding: CloudFront (AWS CLI) {#log-forwarding-cloudfront-cli}
 
-This page details how to forward CDN logs from CloudFront to Adobe’s S3 bucket for agentic traffic data collection. You will use the LLM Optimizer CDN configuration page to onboard to LLM Optimizer. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding by using the [AWS Command Line Interface](https://aws.amazon.com/cli/) in [Step 2](#step-2-cli).
+This page details how to forward CDN logs from CloudFront to Adobe’s S3 bucket for agentic traffic data collection. You will use the Brand Visibility CDN configuration page to onboard to Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding by using the [AWS Command Line Interface](https://aws.amazon.com/cli/) in [Step 2](#step-2-cli).
 
 >[!NOTE]
 >
 > This guide explains how to configure log forwarding by using the [AWS Command Line Interface](https://aws.amazon.com/cli/). If you want to configure log forwarding by using the **CloudFront UI**, see [Log Forwarding: CloudFront](/help/overview/log-forwarding/cloudfront.md).
 
-## Step 1: Onboard in LLM Optimizer {#step-1}
+## Step 1: Onboard in Brand Visibility {#step-1}
 
-On the LLM Optimizer page [https://llmo.now/](https://llmo.now/):
+On the Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to the **Customer Configuration Dashboard**.
 
@@ -126,7 +126,7 @@ export ACCT1=<YOUR_AWS_ACCOUNT_NUMBER>
 export DELIVERY_DEST_ARN=arn:aws:logs:us-east-1:640168421876:delivery-destination:cdn-logs-<TRANSFORM_IMS_ID>  ## Replace TRANSFORM_IMS_ID with the output of the command above
 ```
 
-<!--Use the **Delivery destination ARN** and org values from the LLM Optimizer CDN configuration page if they differ from the pattern above.-->
+<!--Use the **Delivery destination ARN** and org values from the Brand Visibility CDN configuration page if they differ from the pattern above.-->
 
 ### Create the delivery source
 
@@ -163,4 +163,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-<!--Align `--record-fields` and `--s3-delivery-configuration` with the field list and path suffix shown on your LLM Optimizer CDN configuration page if documentation or product values change.-->
+<!--Align `--record-fields` and `--s3-delivery-configuration` with the field list and path suffix shown on your Brand Visibility CDN configuration page if documentation or product values change.-->
