@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Apache HTTP Server
-description: Learn how to configure Apache HTTP Server (self-hosted reverse proxy) BYOCDN for Optimize at Edge in Brand Visibility.
+description: Learn how to configure Apache HTTP Server (self-hosted reverse proxy) BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
@@ -25,7 +25,7 @@ Before you set up the Apache routing rules, ensure you have:
 
 * Apache HTTP Server 2.4 or later with these modules enabled: `proxy`, `proxy_http`, `ssl`, `rewrite`, `headers`, `env`, and `setenvif`.
 * Access to your Apache configuration (the `<VirtualHost>` for your site) and the ability to reload Apache.
-* An Edge Optimize API key retrieved from the Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Configuration
@@ -44,7 +44,7 @@ You do not need to modify `oae-routing.conf` or `oae-failover.conf` — use them
 
 **2. Enable your domain and set the API key (`domains.conf`)**
 
-Edit `domains.conf` and add one line per domain you are enabling. Replace the host with your domain and `YOUR_API_KEY` with the key from the Brand Visibility UI. Domains not listed route to origin unchanged, so you can enable one domain at a time.
+Edit `domains.conf` and add one line per domain you are enabling. Replace the host with your domain and `YOUR_API_KEY` with the key from the Adobe Brand Visibility UI. Domains not listed route to origin unchanged, so you can enable one domain at a time.
 
 ```
 SetEnvIfExpr "%{HTTP_HOST} =~ m#(?i)^(www\.)?example\.com(:\d+)?$#" OAE_DOMAIN_ENABLED=1 OAE_API_KEY=YOUR_API_KEY

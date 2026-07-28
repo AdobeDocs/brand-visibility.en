@@ -1,6 +1,6 @@
 ---
 title: Wikipedia Analysis
-description: Learn how Brand Visibility analyzes your company's Wikipedia presence and provides recommendations to improve brand visibility in AI search results.
+description: Learn how Adobe Brand Visibility analyzes your company's Wikipedia presence and provides recommendations to improve brand visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
@@ -41,7 +41,7 @@ It analyzes your article across five dimensions:
 
 ## How it works
 
-Brand Visibility scrapes your company's Wikipedia page and compares it against a set of industry competitors identified automatically based on your business category. For each dimension, it calculates your gap relative to the industry average and generates specific, prioritized recommendations with supporting data sources.
+Adobe Brand Visibility scrapes your company's Wikipedia page and compares it against a set of industry competitors identified automatically based on your business category. For each dimension, it calculates your gap relative to the industry average and generates specific, prioritized recommendations with supporting data sources.
 
 The results are displayed across three tabs: **Suggestions & Guidance**, **Market Comparison**, and **Your Article**.
 
@@ -125,11 +125,11 @@ Competitors are identified automatically based on your company's industry classi
 
 **How do I edit my Wikipedia page?**
 
-Wikipedia edits must be made directly on Wikipedia following their [editorial guidelines](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Brand Visibility provides the specific recommendations and data sources you need — the edits themselves are made on Wikipedia. If your article has been flagged for tone issues, review Wikipedia's [neutral point of view policy](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) before making changes.
+Wikipedia edits must be made directly on Wikipedia following their [editorial guidelines](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy). Adobe Brand Visibility provides the specific recommendations and data sources you need — the edits themselves are made on Wikipedia. If your article has been flagged for tone issues, review Wikipedia's [neutral point of view policy](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) before making changes.
 
-**Can I apply recommendations directly from Brand Visibility?**
+**Can I apply recommendations directly from Adobe Brand Visibility?**
 
-Not directly — Wikipedia edits must be made on Wikipedia itself. Brand Visibility tells you exactly what to fix, why it matters, and where to find the supporting sources to back up your changes.
+Not directly — Wikipedia edits must be made on Wikipedia itself. Adobe Brand Visibility tells you exactly what to fix, why it matters, and where to find the supporting sources to back up your changes.
 
 **How often is the analysis updated?**
 

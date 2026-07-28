@@ -1,6 +1,6 @@
 ---
 title: Reddit Sentiment Analysis
-description: Learn how Brand Visibility analyzes Reddit threads to surface recommendations that improve your brand's perception and visibility in AI search results.
+description: Learn how Adobe Brand Visibility analyzes Reddit threads to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -41,7 +41,7 @@ It analyzes your brand across four dimensions:
 
 ## How it works
 
-Brand Visibility monitors Reddit threads cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited threads are detected, it analyzes those threads and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
+Adobe Brand Visibility monitors Reddit threads cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited threads are detected, it analyzes those threads and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
 
 If no Reddit threads are cited for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 

@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - Akamai
-description: Learn how to forward CDN logs from Akamai to Adobe's S3 bucket for agentic traffic data collection in Brand Visibility.
+description: Learn how to forward CDN logs from Akamai to Adobe's S3 bucket for agentic traffic data collection in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
@@ -31,11 +31,11 @@ topic_v2:
 
 # Log Forwarding: Akamai {#log-forwarding-akamai}
 
-This page explains how to forward CDN logs from Akamai to Adobe’s S3 bucket for agentic traffic data collection. You will use the Brand Visibility CDN configuration page to onboard to Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the Akamai Control Panel.
+This page explains how to forward CDN logs from Akamai to Adobe’s S3 bucket for agentic traffic data collection. You will use the Adobe Brand Visibility CDN configuration page to onboard to Adobe Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the Akamai Control Panel.
 
-## Step 1: Onboard in Brand Visibility {#step-1}
+## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On the Brand Visibility page [https://llmo.now/](https://llmo.now/):
+On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to the **Customer Configuration Dashboard**.
 
@@ -67,9 +67,9 @@ On the Akamai control panel [https://control.akamai.com/](https://control.akamai
 
 ## Step 3: Choose data parameters {#step-3}
 
-After creating the stream, on the Akamai control panel, click **Next** to continue to **Data sets** tab. Follow the steps from the official Akamai documentation  to choose the [data parameters](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). The following fields from the Brand Visibility configuration will be needed:
+After creating the stream, on the Akamai control panel, click **Next** to continue to **Data sets** tab. Follow the steps from the official Akamai documentation  to choose the [data parameters](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters). The following fields from the Adobe Brand Visibility configuration will be needed:
 
-![Brand Visibility configuration fields](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Adobe Brand Visibility configuration fields](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 The mapping should be as follows:
 
@@ -114,19 +114,19 @@ After creating the data streams and choosing the parameters you need to configur
 
 1. In **Destination**, select **S3**.
 2. In **Name**, enter a human-readable description for the destination.
-3. In **Bucket**, copy the **Bucket Name** from the Brand Visibility configuration page.
+3. In **Bucket**, copy the **Bucket Name** from the Adobe Brand Visibility configuration page.
 
    ![Bucket Name](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. In **Folder path**, copy the **Path** from the Brand Visibility configuration page.
+4. In **Folder path**, copy the **Path** from the Adobe Brand Visibility configuration page.
 
    ![Path configuration](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. In **Region**, copy the **Region** from the Brand Visibility configuration page.
+5. In **Region**, copy the **Region** from the Adobe Brand Visibility configuration page.
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. In **Access key ID** and **Secret access key**, copy both values from the Brand Visibility configuration page.
+6. In **Access key ID** and **Secret access key**, copy both values from the Adobe Brand Visibility configuration page.
 
    ![Access keys](/help/overview/assets/log-forwarding/common/access-keys.png)
 
@@ -134,15 +134,15 @@ After creating the data streams and choosing the parameters you need to configur
 
 8. In the **Delivery options** menu, edit the **Filename** field as follows:
 
-   a. Change the **prefix**. Copy the value from the Brand Visibility configuration page under **Log file prefix**:
+   a. Change the **prefix**. Copy the value from the Adobe Brand Visibility configuration page under **Log file prefix**:
 
    ```
    {%Y}-{%m}-{%d}T{%H}:{%M}:{%S}.000
    ```
 
-   b. Change the **suffix**. Copy the value from the Brand Visibility configuration page under **Log file suffix**.
+   b. Change the **suffix**. Copy the value from the Adobe Brand Visibility configuration page under **Log file suffix**.
 
-9. Change the **Push frequency**. Copy the value from the Brand Visibility configuration page under **Log Interval**.
+9. Change the **Push frequency**. Copy the value from the Adobe Brand Visibility configuration page under **Log Interval**.
 
    ![Log interval](/help/overview/assets/log-forwarding/akamai/akamai-log-interval.png)
 

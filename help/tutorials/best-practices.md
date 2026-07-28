@@ -1,5 +1,5 @@
 ---
-title: Brand Visibility best practices
+title: Adobe Brand Visibility best practices
 description: Discover best practices for LLM optimization to boost brand visibility in AI search. Insights for for benchmarking and optimizing content.
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Insights
 ---
 
-# Brand Visibility best practices
+# Adobe Brand Visibility best practices
 
 LLM Optimization, also called Generative Engine Optimization (GEO), or Answer Engine Optimization (AEO), or AI Optimization (AIO), is how you make your brand and content visible, trustworthy, and retrievable within AI-generated answers - across ChatGPT, Perplexity, Copilot, Gemini, and other LLM-driven assistants.
 
@@ -109,7 +109,7 @@ Onsite optimization improves your owned content for LLM visibility. These are ac
 
 >[!TIP]
 >
->The Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Brand Visibility.
+>The Adobe Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Adobe Brand Visibility.
 
 Here are some optimization best practices:
 
@@ -141,7 +141,7 @@ Offsite optimization focuses on improving your brand's visibility in AI-generate
 
 >[!TIP]
 >
->The Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Brand Visibility.
+>The Adobe Brand Visibility suggests onsite and offsite optimization opportunities in the [Opportunities](/help/dashboards/opportunities-overview.md) dashboard for you. These opportunities are specific for your site. Many of these suggestions can be directly deployed to your site using Adobe Brand Visibility.
 
 
 Key Offsite Channels:
@@ -193,7 +193,7 @@ Here are steps that you can follow to monitor progress:
     * Use attribution features to connect visibility improvements to traffic, engagement, and conversions. Attribution features in Adobe Brand Visibility help you connect improvements in visibility metrics (mentions, citations, sentiment) to real business outcomes like site traffic, user engagement, and conversions. This proves ROI for your optimization efforts.
     * Track changes in agentic and referral traffic to validate optimization ROI.
 1. Improve your content
-    * Use the Brand Visibility's [Opportunities dashboard](/help/dashboards/opportunities-overview.md) to identify and make specifically recommended, immediate changes to your site. See [Opportunities](/help/dashboards/opportunities-overview.md) (then measure the results.) Review the opportunities section regularly and take action on the recommendations provided.
+    * Use the Adobe Brand Visibility's [Opportunities dashboard](/help/dashboards/opportunities-overview.md) to identify and make specifically recommended, immediate changes to your site. See [Opportunities](/help/dashboards/opportunities-overview.md) (then measure the results.) Review the opportunities section regularly and take action on the recommendations provided.
     * Prioritize pages with declining visibility.
     * Update your website and other content to make it more relevant to the prompts you want to target.
     * Add FAQs to your pages that answer common questions people might ask.

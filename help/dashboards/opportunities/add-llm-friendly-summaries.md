@@ -1,6 +1,6 @@
 ---
 title: Add LLM-friendly Summaries
-description: Learn how Brand Visibility identifies high-traffic pages that lack concise summaries and key points for AI agents, and how to review and deploy them with Optimize at Edge.
+description: Learn how Adobe Brand Visibility identifies high-traffic pages that lack concise summaries and key points for AI agents, and how to review and deploy them with Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:03.003Z'
 TQID: 'https://experienceleague.adobe.com/InOzeT7WlDaACpB-WT0F-JqI1nopOJewihCP9eUQnNY'
@@ -39,11 +39,11 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Enriches the page with summaries and/or key points in the HTML they retrieve.
 - Works at the CDN layer (no CMS changes).
 - Is AI-only — no impact on human visitors or SEO bots.
-- Deploys in minutes and is **fully reversible** from the Brand Visibility interface.
+- Deploys in minutes and is **fully reversible** from the Adobe Brand Visibility interface.
 
 ## How it works
 
-Brand Visibility identifies high-traffic pages where page or section-level **summaries** and **key points** would help AI comprehension. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each recommendation.
+Adobe Brand Visibility identifies high-traffic pages where page or section-level **summaries** and **key points** would help AI comprehension. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each recommendation.
 
 ![URLs with suggestions on Current Suggestions, expanded row with page and section summary suggestions](/help/dashboards/opportunities/assets/add-llm-friendly-summaries-expand.png)
 
@@ -51,7 +51,7 @@ The **URLs with suggestions** table lists pages where summaries would help agent
 
 - **Expand the row** to view the analysis and proposed summary text (and key points when included).
 - **Preview** the before and after comparison for agentic traffic.
-- **Mark as Fixed** if you addressed the opportunity outside Brand Visibility.
+- **Mark as Fixed** if you addressed the opportunity outside Adobe Brand Visibility.
 - **Ignore** suggestions that are not relevant.
 
 Each expanded entry shows page-level and section-level summary instructions, **AI-generated** copy, edit controls and context tied to the live page.

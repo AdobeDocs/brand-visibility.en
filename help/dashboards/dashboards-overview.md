@@ -1,6 +1,6 @@
 ---
 title: Dashboards Overview
-description: This article describes each of the dashboards in Brand Visibility. Click each link to learn more Brand Visibility functionality.
+description: This article describes each of the dashboards in Adobe Brand Visibility. Click each link to learn more Adobe Brand Visibility functionality.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -26,7 +26,7 @@ topic_v2:
 
 # Dashboards overview
 
-Welcome to the Dashboards overview. The dashboards in Brand Visibility help marketers track brand visibility and sentiment across AI search platforms, identify optimization opportunities, and implement prescriptive changes to improve citations and performance.
+Welcome to the Dashboards overview. The dashboards in Adobe Brand Visibility help marketers track brand visibility and sentiment across AI search platforms, identify optimization opportunities, and implement prescriptive changes to improve citations and performance.
 
 Key views include the Overview, Brand Presence, Agentic and Referral Traffic, URL Inspector, Opportunities, Collaboration, and Customer Configuration.
 

@@ -1,5 +1,5 @@
 ---
-title: Brand Visibility Basics
+title: Adobe Brand Visibility Basics
 description: Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
 autotag-review: '2026-07-15T17:59:11.436Z'
 TQID: 'https://experienceleague.adobe.com/FfpcsoeownQ6gVm9GsNH51RPu6P0OHGu9xN2BIL1HJg'
@@ -25,12 +25,12 @@ topic_v2:
     internal-label: Content strategy
 ---
 
-# Brand Visibility Basics
+# Adobe Brand Visibility Basics
 
 This page details the following:
 
 * [What is Adobe Brand Visibility](#what-is-adobe-brand-visibility)
-* [What are Brand Visibility Capabilities](#what-are-brand-visibility-capabilities)
+* [What are Adobe Brand Visibility Capabilities](#what-are-adobe-brand-visibility-capabilities)
 * [Why LLM optimization matters for your brand](#why-llm-optimization-matters-for-your-brand)
 * [Who should use Adobe Brand Visibility](#who-should-use-adobe-brand-visibility)
 * [What can I do with Adobe Brand Visibility](#what-can-i-do-with-adobe-brand-visibility)
@@ -39,7 +39,7 @@ This page details the following:
 
 Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization (also called Answer Engine Optimization), designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
-## What are Brand Visibility Capabilities?
+## What are Adobe Brand Visibility Capabilities?
 
 Adobe Brand Visibility offers a suite of tools designed for generative engine optimization:
 
@@ -52,13 +52,13 @@ Adobe Brand Visibility offers a suite of tools designed for generative engine op
 ## Why LLM optimization matters for your brand
 
 * AI-generated answers are reshaping consumer discovery.
-* Brand Visibility ensures your brand is visible, accurate, and influential in these environments.
+* Adobe Brand Visibility ensures your brand is visible, accurate, and influential in these environments.
 * It connects AI visibility to real business outcomes like engagement and revenue.
 * In a world of zero-click journeys, this tool is essential for staying competitive.
 
 ## Who should use Adobe Brand Visibility?
 
-Generative Engine Optimization is cross-functional by nature. Brand Visibility is designed with this lens for the different personas listed below:
+Generative Engine Optimization is cross-functional by nature. Adobe Brand Visibility is designed with this lens for the different personas listed below:
 
 * **Marketing Managers** measure brand visibility and campaign effectiveness in AI search.
 * **SEO Analysts** track brand mentions, citations, and other insights to inform content strategy.
@@ -87,7 +87,7 @@ Add further links and details here.
 
 
 <!--
-## Understanding Brand Visibility and AI Search
+## Understanding Adobe Brand Visibility and AI Search
 
 Use these as guidelines for creating tutorials - some may be covered already in docs
 

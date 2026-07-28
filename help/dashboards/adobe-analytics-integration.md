@@ -1,6 +1,6 @@
 ---
 title: Adobe Analytics Integration
-description: Learn how to connect Adobe Analytics with Brand Visibility to measure AI-driven discovery, site engagement, and business outcomes in the Referral Traffic dashboard.
+description: Learn how to connect Adobe Analytics with Adobe Brand Visibility to measure AI-driven discovery, site engagement, and business outcomes in the Referral Traffic dashboard.
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
@@ -29,9 +29,9 @@ topic_v2:
 
 # Adobe Analytics Integration
 
-The Adobe Analytics integration connects Brand Visibility with your organization's Adobe Analytics data so you can measure how AI-driven discovery translates into real website engagement and business outcomes. After the integration process is complete, the data will be available in the **Referral Traffic** dashboard under the **Business Impact** tab.
+The Adobe Analytics integration connects Adobe Brand Visibility with your organization's Adobe Analytics data so you can measure how AI-driven discovery translates into real website engagement and business outcomes. After the integration process is complete, the data will be available in the **Referral Traffic** dashboard under the **Business Impact** tab.
 
-By linking analytics data with AI visibility insights, Brand Visibility helps you track:
+By linking analytics data with AI visibility insights, Adobe Brand Visibility helps you track:
 
 * User engagement on AI-referred pages.
 * Conversion signals tied to AI discovery journeys.
@@ -43,7 +43,7 @@ This integration bridges the gap between AI visibility measurement and business 
 
 >[!IMPORTANT]
 >
->The Adobe Analytics integration is included in the paid Brand Visibility offer. Customers using the free trial will not be able to connect Adobe Analytics until they upgrade to a paid offer.
+>The Adobe Analytics integration is included in the paid Adobe Brand Visibility offer. Customers using the free trial will not be able to connect Adobe Analytics until they upgrade to a paid offer.
 
 ## Connect Adobe Analytics to the Referral Traffic dashboard {#connect}
 
@@ -71,7 +71,7 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 1. Under **Configuration**, choose a **Report Suite**.
 
-   When a report suite is selected, Brand Visibility loads the **Page URL Dimension** options available for that suite.
+   When a report suite is selected, Adobe Brand Visibility loads the **Page URL Dimension** options available for that suite.
 
    ![Report suite selected and dimensions loading](/help/dashboards/assets/aa-integration-05-report-suite.png)
 
@@ -88,7 +88,7 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 ### After you connect {#after-connect}
 
-* Brand Visibility backfills the **last four full calendar weeks** and the **current calendar week to date**.
+* Adobe Brand Visibility backfills the **last four full calendar weeks** and the **current calendar week to date**.
 * After backfill, data is refreshed **daily** with a pull of the **full prior day**.
 
 >[!NOTE]
@@ -99,7 +99,7 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 AI visibility is only part of the story. To understand whether your optimization efforts are driving business results, you need to know what happens after visitors arrive on your site.
 
-This video introduces the **Business Impact** view, which combines Brand Visibility with Adobe Analytics to show how AI-referred traffic translates into engagement, conversions, and revenue - helping you measure the true value of your AI presence.
+This video introduces the **Business Impact** view, which combines Adobe Brand Visibility with Adobe Analytics to show how AI-referred traffic translates into engagement, conversions, and revenue - helping you measure the true value of your AI presence.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
@@ -107,7 +107,7 @@ This video introduces the **Business Impact** view, which combines Brand Visibil
 
 ### Configuration
 
-During setup, you define which report suite and page dimension Brand Visibility uses for the Adobe Analytics ingestion. The page dimension can be the standard `variables/page` mapping or a custom `eVar`, depending on your report suite.
+During setup, you define which report suite and page dimension Adobe Brand Visibility uses for the Adobe Analytics ingestion. The page dimension can be the standard `variables/page` mapping or a custom `eVar`, depending on your report suite.
 
 ### How LLM traffic is identified
 
@@ -115,7 +115,7 @@ LLM-originated traffic is identified by using the Adobe Analytics [Referrer type
 
 ### Data ingested {#data-ingested}
 
-The following data is ingested by Brand Visibility:
+The following data is ingested by Adobe Brand Visibility:
 
 **Dimensions**
 
@@ -144,9 +144,9 @@ The following data is ingested by Brand Visibility:
 * Revenue
 * Units
 
-### How Brand Visibility uses this data
+### How Adobe Brand Visibility uses this data
 
-This dataset powers Brand Visibility insights for:
+This dataset powers Adobe Brand Visibility insights for:
 
 * Page-level LLM traffic performance.
 * Referrer performance across LLM sources.
@@ -157,21 +157,21 @@ This dataset powers Brand Visibility insights for:
 
 Q: Is the Adobe Analytics integration available during the trial?
 
-No. The integration is available only to paid Brand Visibility customers.
+No. The integration is available only to paid Adobe Brand Visibility customers.
 
 Q: What data is collected or stored?
 
-See the [Data ingested](#data-ingested) chapter above. Brand Visibility works with aggregated metrics from the Adobe Analytics APIs authorized by your organization not the raw hit-level data.
+See the [Data ingested](#data-ingested) chapter above. Adobe Brand Visibility works with aggregated metrics from the Adobe Analytics APIs authorized by your organization not the raw hit-level data.
 
 Q: How is data ingested?
 
-Your organization authorizes Brand Visibility to query Adobe Analytics APIs. Referral traffic aligned to LLM sources is consumed through those APIs.
+Your organization authorizes Adobe Brand Visibility to query Adobe Analytics APIs. Referral traffic aligned to LLM sources is consumed through those APIs.
 
 Q: How often is data refreshed?
 
 Data is refreshed **daily** (full prior day after backfill completes).
 
-Q: Is raw hit-level data stored in Brand Visibility?
+Q: Is raw hit-level data stored in Adobe Brand Visibility?
 
 No. Only **aggregated** metrics are used to understand traffic patterns and trends.
 

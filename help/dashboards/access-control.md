@@ -45,7 +45,7 @@ If you are assigned to the product, you have the same capabilities as a standard
 
 ## Organizational users {#organizational-users}
 
-Organizational users are standard users who are **not** assigned to the product. If you are an organizational user, you have **read-only** access to the [Brand Visibility dashboards](/help/dashboards/dashboards-overview.md) and related views. The following restrictions apply.
+Organizational users are standard users who are **not** assigned to the product. If you are an organizational user, you have **read-only** access to the [Adobe Brand Visibility dashboards](/help/dashboards/dashboards-overview.md) and related views. The following restrictions apply.
 
 ### Customer Configuration {#customer-configuration-restrictions}
 

@@ -1,6 +1,6 @@
 ---
 title: Agentic Traffic Errors
-description: Learn how Brand Visibility detects HTTP errors encountered by AI agents crawling your site and how to fix them to improve content accessibility and AI visibility.
+description: Learn how Adobe Brand Visibility detects HTTP errors encountered by AI agents crawling your site and how to fix them to improve content accessibility and AI visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:28:13.287Z'
 TQID: 'https://experienceleague.adobe.com/PWMllnv-p7VBlmv6bZ8jUQtLPSGW3jMH3RuikgyRKKw'
@@ -52,11 +52,11 @@ The opportunity also surfaces two key metrics for each error type:
 
 ## How it works
 
-Brand Visibility queries your CDN logs via Athena to identify URLs returning 404, 403 or 5xx status codes to AI agent user agents. The user agents include ChatGPT, Claude, Perplexity, and Gemini. Up to 500 URLs per audit are analyzed and ranked by traffic volume. The audit runs weekly by default.
+Adobe Brand Visibility queries your CDN logs via Athena to identify URLs returning 404, 403 or 5xx status codes to AI agent user agents. The user agents include ChatGPT, Claude, Perplexity, and Gemini. Up to 500 URLs per audit are analyzed and ranked by traffic volume. The audit runs weekly by default.
 
-URLs are validated before being surfaced to filter out false positives and stale data. Brand Visibility re-tests each URL to confirm its current status and compares AI agent responses against human browser responses to identify crawler-specific issues.
+URLs are validated before being surfaced to filter out false positives and stale data. Adobe Brand Visibility re-tests each URL to confirm its current status and compares AI agent responses against human browser responses to identify crawler-specific issues.
 
-For **404 errors**, suggestions are AI-powered. As such, Brand Visibility analyzes the broken URL's structure and content to recommend alternative URLs that preserve user intent, along with a confidence score and rationale explaining the recommendation.
+For **404 errors**, suggestions are AI-powered. As such, Adobe Brand Visibility analyzes the broken URL's structure and content to recommend alternative URLs that preserve user intent, along with a confidence score and rationale explaining the recommendation.
 
 For **403 and 5xx errors**, suggestions are template-based, providing targeted guidance for each error type.
 
@@ -118,11 +118,11 @@ A 404 error means the page does not exist at the requested URL — it has either
 
 **Why might a 403 error only affect AI agents and not human visitors?**
 
-Some security configurations or access control settings may block AI agent user agents from content that human visitors can access normally. Brand Visibility specifically flags these cases by comparing AI agent responses against human browser responses.
+Some security configurations or access control settings may block AI agent user agents from content that human visitors can access normally. Adobe Brand Visibility specifically flags these cases by comparing AI agent responses against human browser responses.
 
 **How are false positives filtered out?**
 
-Brand Visibility re-tests URLs to confirm their current status before surfacing them as suggestions and compares AI agent responses against human browser responses to identify crawler-specific issues. URLs that no longer return errors are not shown.
+Adobe Brand Visibility re-tests URLs to confirm their current status before surfacing them as suggestions and compares AI agent responses against human browser responses to identify crawler-specific issues. URLs that no longer return errors are not shown.
 
 **How often is the analysis updated?**
 
@@ -130,4 +130,4 @@ The audit runs weekly by default, pulling error data from the previous week's CD
 
 **What AI agents are monitored?**
 
-Brand Visibility monitors error responses from all detected AI agent user agent patterns, including: ChatGPT, Claude, Perplexity and Gemini crawlers.
+Adobe Brand Visibility monitors error responses from all detected AI agent user agent patterns, including: ChatGPT, Claude, Perplexity and Gemini crawlers.

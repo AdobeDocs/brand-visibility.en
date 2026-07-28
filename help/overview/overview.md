@@ -1,5 +1,5 @@
 ---
-title: Brand Visibility Overview
+title: Adobe Brand Visibility Overview
 description: Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
@@ -23,14 +23,14 @@ topic_v2:
     internal-label: Content strategy
 ---
 
-# Brand Visibility Overview
+# Adobe Brand Visibility Overview
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
 
 This page outlines everything you need to know about Adobe Brand Visibility before you start using the tool:
 
 * [What is Adobe Brand Visibility?](#what-is-adobe-brand-visibility)
-* [What are Brand Visibility Capabilities?](#what-are-brand-visibility-capabilities)
+* [What are Adobe Brand Visibility Capabilities?](#what-are-adobe-brand-visibility-capabilities)
 * [Why LLM optimization matters for your brand?](#why-llm-optimization-matters-for-your-brand)
 * [Who should use Adobe Brand Visibility?](#who-should-use-adobe-brand-visibility)
 * [What can I do with Adobe Brand Visibility?](#what-can-i-do-with-adobe-brand-visibility)
@@ -39,7 +39,7 @@ This page outlines everything you need to know about Adobe Brand Visibility befo
 
 Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization (also called Answer Engine Optimization), designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
-## What are Brand Visibility Capabilities?
+## What are Adobe Brand Visibility Capabilities?
 
 Adobe Brand Visibility offers a suite of tools designed for generative engine optimization:
 
@@ -54,13 +54,13 @@ Adobe Brand Visibility offers a suite of tools designed for generative engine op
 LLM optimization is increasingly becoming more important:
 
 * AI-generated answers are reshaping consumer discovery.
-* Brand Visibility ensures your brand is visible, accurate, and influential in these environments.
+* Adobe Brand Visibility ensures your brand is visible, accurate, and influential in these environments.
 * It connects AI visibility to real business outcomes like engagement and revenue.
 * In a world of zero-click journeys, this tool is essential for staying competitive.
 
 ## Who should use Adobe Brand Visibility?
 
-Generative Engine Optimization is cross-functional by nature. Brand Visibility is designed with this lens for the different personas listed:
+Generative Engine Optimization is cross-functional by nature. Adobe Brand Visibility is designed with this lens for the different personas listed:
 
 * **Marketing Managers** measure brand visibility and campaign effectiveness in AI search.
 * **SEO Analysts** track brand mentions, citations, and other insights to inform content strategy.
@@ -78,11 +78,11 @@ With Adobe Brand Visibility, you can:
 
 ## Learn More
 
-Here are resources that can help you get the most out of the Brand Visibility:
+Here are resources that can help you get the most out of the Adobe Brand Visibility:
 
 * [Quickstart](/help/overview/quick-start.md) gets you up and running quickly.
-* [Dashboards overview](/help/dashboards/dashboards-overview.md) describes all the dashboards available in the Brand Visibility.
-* [Best practices for configuring categories, topics, prompts, and other brands to track](/help/overview/best-practices-topics-prompts.md) includes essential information for setting up Brand Visibility.
+* [Dashboards overview](/help/dashboards/dashboards-overview.md) describes all the dashboards available in the Adobe Brand Visibility.
+* [Best practices for configuring categories, topics, prompts, and other brands to track](/help/overview/best-practices-topics-prompts.md) includes essential information for setting up Adobe Brand Visibility.
 * [Best Practices](/help/tutorials/best-practices.md) lets you discover best practices for LLM optimization to boost your brand visibilitu in AI search.
 
 

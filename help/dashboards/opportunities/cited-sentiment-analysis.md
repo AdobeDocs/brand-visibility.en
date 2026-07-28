@@ -1,6 +1,6 @@
 ---
 title: Cited Sentiment Analysis
-description: Learn how Brand Visibility analyzes top-cited URLs to surface recommendations that improve your brand's perception and visibility in AI search results.
+description: Learn how Adobe Brand Visibility analyzes top-cited URLs to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
@@ -43,7 +43,7 @@ It surfaces four key metrics:
 
 ## How it works
 
-Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics and generates recommendations to address perception gaps on the pages that matter most to AI systems.
+Adobe Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics and generates recommendations to address perception gaps on the pages that matter most to AI systems.
 
 If no cited URLs are detected for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 

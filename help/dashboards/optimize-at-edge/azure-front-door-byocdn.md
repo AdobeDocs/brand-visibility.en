@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Azure Front Door (BYOCDN)
-description: Learn how to configure Azure Front Door BYOCDN for Optimize at Edge in Brand Visibility.
+description: Learn how to configure Azure Front Door BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:54.797Z'
 TQID: 'https://experienceleague.adobe.com/fe-kultqzWQdRdcUjzfNs21UpL6m5zcoAmaQyMMv5kk'
@@ -40,7 +40,7 @@ Azure Front Door does not run custom code at the edge. Routing is configured usi
 Before you set up the Azure Front Door routing rules, ensure you have:
 
 * Access to your Azure Front Door profile.
-* An Edge Optimize API key retrieved from the Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Step 1: Create an origin group for Edge Optimize

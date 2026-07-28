@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - Cloudflare
-description: Learn how to forward CDN logs from Cloudflare to Adobe's S3 bucket for agentic traffic data collection in Brand Visibility.
+description: Learn how to forward CDN logs from Cloudflare to Adobe's S3 bucket for agentic traffic data collection in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:45:52.167Z'
 TQID: 'https://experienceleague.adobe.com/6D7Xe-ysQOSsNMONyart2HaTfdyQR64l0r3AeFNsOpI'
@@ -31,11 +31,11 @@ topic_v2:
 
 # Log Forwarding: Cloudflare {#log-forwarding-cloudflare}
 
-This page details how to forward CDN logs from Cloudflare to Adobe’s S3 bucket for agentic traffic data collection. You will use the Brand Visibility CDN configuration page to onboard to Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the Cloudflare dashboard console.
+This page details how to forward CDN logs from Cloudflare to Adobe’s S3 bucket for agentic traffic data collection. You will use the Adobe Brand Visibility CDN configuration page to onboard to Adobe Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the Cloudflare dashboard console.
 
-## Step 1: Onboard in Brand Visibility {#step-1}
+## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On the Brand Visibility page [https://llmo.now/](https://llmo.now/):
+On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to the **Customer Configuration Dashboard**.
 
@@ -70,11 +70,11 @@ On the [Cloudflare dashboard](https://dash.cloudflare.com/login), follow these s
 1. In **Select a destination**, choose **Amazon S3**.
 1. Enter the following destination information:
 
-   - **Bucket** — the S3 bucket name. Copy the value from the Brand Visibility CDN Configuration page.
+   - **Bucket** — the S3 bucket name. Copy the value from the Adobe Brand Visibility CDN Configuration page.
 
      ![Bucket Name](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-   - **Path** — the bucket location within the storage container. Copy the value from the Brand Visibility CDN Configuration page.
+   - **Path** — the bucket location within the storage container. Copy the value from the Adobe Brand Visibility CDN Configuration page.
 
      ![Cloudflare path](/help/overview/assets/log-forwarding/cloudflare/cloudflare-path.png)
 
@@ -82,7 +82,7 @@ On the [Cloudflare dashboard](https://dash.cloudflare.com/login), follow these s
 
      ![Daily subfolders](/help/overview/assets/log-forwarding/cloudflare/cloudflare-daily-subfolders.png)
 
-   - **Bucket region** — copy the value from the Brand Visibility CDN Configuration page.
+   - **Bucket region** — copy the value from the Adobe Brand Visibility CDN Configuration page.
 
      <!-- ![Region](/help/overview/assets/log-forwarding/cloudflare/cloudflare-region.png)-->
 
@@ -90,7 +90,7 @@ On the [Cloudflare dashboard](https://dash.cloudflare.com/login), follow these s
 
    After you complete the steps above, select **Continue**.
 
-1. To prove ownership, Cloudflare will send a file to your designated destination. To find the token, click the **Open** button in the **Overview** tab of the ownership challenge file. Copy the ownership token from the Brand Visibility CDN configuration page then paste it into the Cloudflare dashboard to verify your access to the bucket. Enter the Ownership Token and select **Continue**.
+1. To prove ownership, Cloudflare will send a file to your designated destination. To find the token, click the **Open** button in the **Overview** tab of the ownership challenge file. Copy the ownership token from the Adobe Brand Visibility CDN configuration page then paste it into the Cloudflare dashboard to verify your access to the bucket. Enter the Ownership Token and select **Continue**.
 
    <!--![Ownership token](/help/overview/assets/log-forwarding/cloudflare/cloudflare-ownership-token.png)-->
 
@@ -100,7 +100,7 @@ On the [Cloudflare dashboard](https://dash.cloudflare.com/login), follow these s
 
    - Enter the **Job name**.
 
-   - In **Send the following fields**, see the values in the Brand Visibility configuration page.
+   - In **Send the following fields**, see the values in the Adobe Brand Visibility configuration page.
 
      ![Logpush fields](/help/overview/assets/log-forwarding/cloudflare/cloudflare-logpush-fields.png)
 

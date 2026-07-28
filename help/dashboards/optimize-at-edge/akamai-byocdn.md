@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Akamai (BYOCDN)
-description: Learn how to configure Akamai BYOCDN for Optimize at Edge in Brand Visibility.
+description: Learn how to configure Akamai BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
@@ -38,7 +38,7 @@ This configuration routes agentic traffic (requests from AI bots and LLM user ag
 Before you set up the Akamai Property Manager rules, ensure you have:
 
 * Access to Akamai Property Manager for your domain.
-* An Edge Optimize API key retrieved from the Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 **Configuration**

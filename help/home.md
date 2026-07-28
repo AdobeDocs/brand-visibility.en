@@ -34,7 +34,7 @@ topic_v2:
 
 Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization, designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
-## Get started with Brand Visibility
+## Get started with Adobe Brand Visibility
 
 <!--
 CARDS
@@ -132,7 +132,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Learn more about Brand Visibility
+## Learn more about Adobe Brand Visibility
 
 <!--
 CARDS

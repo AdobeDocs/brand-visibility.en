@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - Imperva
-description: Learn how to forward CDN logs from Imperva to Adobe's S3 bucket for agentic traffic data collection in Brand Visibility.
+description: Learn how to forward CDN logs from Imperva to Adobe's S3 bucket for agentic traffic data collection in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:57:30.264Z'
 TQID: 'https://experienceleague.adobe.com/l-DYz7pXzFDqZn1rnZWUOG9PpRqosq00LmGrlsOMqNk'
@@ -35,11 +35,11 @@ topic_v2:
 
 # Log Forwarding: Imperva {#log-forwarding-imperva}
 
-This guide explains how to forward CDN logs from Imperva to Adobe's S3 bucket for agentic traffic data collection. You will use the Brand Visibility CDN configuration page to onboard to Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding from the Imperva web console.
+This guide explains how to forward CDN logs from Imperva to Adobe's S3 bucket for agentic traffic data collection. You will use the Adobe Brand Visibility CDN configuration page to onboard to Adobe Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding from the Imperva web console.
 
-## Step 1: Onboard in Brand Visibility {#step-1}
+## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On the Brand Visibility page [https://llmo.now/](https://llmo.now/):
+On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to **Configuration**.
 
@@ -76,7 +76,7 @@ On the [Imperva console](https://my.imperva.com):
    | Field | Description | Note |
    |---|---|---|
    | **Connection name** | A descriptive name for the connection (for example, Production S3 logs). You can rename the default. | |
-   | **Path** | The location of the folder where log files will be stored. Use the format `<Amazon S3 bucket name>/<log folder>`. For example: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` is the **Bucket Name** from the Brand Visibility configuration page. ![Bucket Name](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) The log folder is **Path** from the Brand Visibility configuration page. ![Path](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
+   | **Path** | The location of the folder where log files will be stored. Use the format `<Amazon S3 bucket name>/<log folder>`. For example: `MyBucket/MyImpervaLogFolder`. | `Amazon S3 bucket name` is the **Bucket Name** from the Adobe Brand Visibility configuration page. ![Bucket Name](/help/overview/assets/log-forwarding/imperva/imperva-bucket-name.png) The log folder is **Path** from the Adobe Brand Visibility configuration page. ![Path](/help/overview/assets/log-forwarding/imperva/imperva-path.png) |
 
 5. Click **Test connection**. Imperva runs a full test in which a test file (no real data) is sent to the designated folder and then removed when the transfer is complete.
 
@@ -85,7 +85,7 @@ On the [Imperva console](https://my.imperva.com):
 
 6. Click **Save** to store the configuration.
 
-7. Configure log options (log types, log level, format, compression) and **Log Levels**. You can get the values from the Brand Visibility configuration page.
+7. Configure log options (log types, log level, format, compression) and **Log Levels**. You can get the values from the Adobe Brand Visibility configuration page.
 
    | Field | Note |
    |---|---|

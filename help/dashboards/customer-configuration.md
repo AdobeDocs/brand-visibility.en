@@ -41,7 +41,7 @@ The Customer Configuration Dashboard (shown below) applies when your organizatio
 
 ![Customer Configuration Dashboard](/help/dashboards/assets/customer-config.png)
 
-In order to configure how Brand Visibility monitors and analyzes your brand presence across different markets and competitive landscapes, you have access to the following tabs:
+In order to configure how Adobe Brand Visibility monitors and analyzes your brand presence across different markets and competitive landscapes, you have access to the following tabs:
 
 * [Prompts](#prompts-brand)
 * [Categories](#categories)
@@ -149,7 +149,7 @@ Adobe Brand Visibility allows you to integrate your Google Search Console accoun
 
 ### How it works {#how-it-works}
 
-The main thing to remember about the integration between Brand Visibility with Google Search Console is the following: instead of manually guessing what customers might ask an AI assistant, we look at what they **are already searching for** and transform those real queries into natural, conversational prompts. This process of moving from search queries to AI prompts is exemplified in the diagram below.
+The main thing to remember about the integration between Adobe Brand Visibility with Google Search Console is the following: instead of manually guessing what customers might ask an AI assistant, we look at what they **are already searching for** and transform those real queries into natural, conversational prompts. This process of moving from search queries to AI prompts is exemplified in the diagram below.
 
 ![Process Flow](/help/dashboards/assets/diagram-flow.png)
 
@@ -165,7 +165,7 @@ Each query is analyzed for its semantic meaning (what the user is really asking 
 
 #### Step 3 — Group into categories and topics {#gsc-three}
 
-Related queries are automatically grouped together into **categories** (broad business themes) and **topics** (focused subtopics within each category). The system prioritizes categories that are already configured in your Brand Visibility setup. Additionally, it can also surface new categories that your search data reveals but are not being monitored yet. The following diagram is an example of categories and topics for a furniture brand:
+Related queries are automatically grouped together into **categories** (broad business themes) and **topics** (focused subtopics within each category). The system prioritizes categories that are already configured in your Adobe Brand Visibility setup. Additionally, it can also surface new categories that your search data reveals but are not being monitored yet. The following diagram is an example of categories and topics for a furniture brand:
 
 ![Furniture Brand](/help/dashboards/assets/diagram-example.png)
 
@@ -190,11 +190,11 @@ Before delivery, every prompt goes through several automated quality checks:
 * Language quality — strips robotic phrasing so prompts sound natural.
 * Consistency checks — validates dates, removes filler phrases, ensures a concise length.
 
-Additionally, every prompt is tagged with its category, topic, intent type, and branded/unbranded classification, ready for Brand Visibility to begin monitoring.
+Additionally, every prompt is tagged with its category, topic, intent type, and branded/unbranded classification, ready for Adobe Brand Visibility to begin monitoring.
 
 #### Prompt Anatomy {#prompt-anatomy}
 
-After the process above is complete, each prompt delivered to Brand Visibility has the following attributes:
+After the process above is complete, each prompt delivered to Adobe Brand Visibility has the following attributes:
 
 | Field | Description |
 |---------|----------|
@@ -207,7 +207,7 @@ After the process above is complete, each prompt delivered to Brand Visibility h
 
 ### How to use {#how-to-use}
 
-Follow the steps presented below to integrate and use the Google Search Console queries with Brand Visibility.
+Follow the steps presented below to integrate and use the Google Search Console queries with Adobe Brand Visibility.
 
 #### Connect the Google Search Console {#connect-console}
 
@@ -220,7 +220,7 @@ Before using this feature you need to integrate your Google Search Console accou
    ![Google Account](/help/dashboards/assets/google-account.png)
 1. Choose the property you want to connect.
    ![Console Property](/help/dashboards/assets/console-property.png)
-1. After the connection is complete, Brand Visibility begins retrieving relevant search queries.
+1. After the connection is complete, Adobe Brand Visibility begins retrieving relevant search queries.
    ![Retrieving Data](/help/dashboards/assets/console-complete.png)
 
 #### Review and search queries {#search-query}
@@ -258,7 +258,7 @@ We aim to deliver prompt sets that meet the quality targets communicated during 
 
 Q: How soon will I see prompts sourced from the Google Search Console after I connect to the Google Search Console?
 
-Prompts are typically available **within a few hours** after your Google Search Console connection is established. The pipeline automatically pulls your search data, processes it through the generation and quality assurance steps and delivers the final prompt set to Brand Visibility.
+Prompts are typically available **within a few hours** after your Google Search Console connection is established. The pipeline automatically pulls your search data, processes it through the generation and quality assurance steps and delivers the final prompt set to Adobe Brand Visibility.
 
 Q: Who can connect to the Google Search Console?
 
@@ -317,7 +317,7 @@ The two classifications work together. For example, prompts generated from a sup
 
 #### Step 3 — Check existing prompt coverage {#prompt-suggestions-step-3}
 
-Before generating anything new, the pipeline checks whether each qualifying page is already covered by prompts configured in your Brand Visibility account, running in two passes:
+Before generating anything new, the pipeline checks whether each qualifying page is already covered by prompts configured in your Adobe Brand Visibility account, running in two passes:
 
 1. A semantic similarity scan that quickly identifies candidate prompts from your existing prompt library that are potentially related to the page.
 2. An LLM-powered review that scores how well each prompt candidate aligns with the page content — not just whether it is topically related, but whether it covers what the page is about.

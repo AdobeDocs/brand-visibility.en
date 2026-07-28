@@ -1,6 +1,6 @@
 ---
 title: Retrieve your API keys
-description: How to retrieve your production and staging Edge Optimize API keys from Brand Visibility.
+description: How to retrieve your production and staging Edge Optimize API keys from Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -29,11 +29,11 @@ topic_v2:
 
 # Retrieve your API keys
 
-Before configuring your CDN, retrieve your Edge Optimize API keys from Brand Visibility UI. You need a **production** API key for live traffic. Optionally, you can also retrieve a **staging** API key to test routing on a staging hostname first.
+Before configuring your CDN, retrieve your Edge Optimize API keys from Adobe Brand Visibility UI. You need a **production** API key for live traffic. Optionally, you can also retrieve a **staging** API key to test routing on a staging hostname first.
 
 ## Production API key
 
-1. In Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
+1. In Adobe Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
 
    ![Navigate to Customer Configuration](/help/assets/optimize-at-edge/prereq-customer-config-nav.png)
 
@@ -65,7 +65,7 @@ To validate the routing in a lower environment before enabling production routin
 
 **Steps**
 
-1. In Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
+1. In Adobe Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
 2. Under **Deploy optimizations to AI agents**, select **Add stage domain** (or **Stage domain** if a staging domain is already configured).
 3. Enter the full staging URL including `https://` and select **Set Domain**.
 4. Copy the **staging** API key from the confirmation dialog.
