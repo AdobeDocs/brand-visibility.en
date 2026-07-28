@@ -33,29 +33,6 @@ topic_v2:
 
 This configuration routes agentic traffic (requests from AI bots and LLM user agents) to the Edge Optimize backend service (`live.edgeoptimize.net`). Human visitors and SEO bots continue to be served from your origin as usual. To test the configuration, after the setup is complete, look for the header `x-edgeoptimize-request-id` in the response.
 
-## Start onboarding in LLM Optimizer (recommended)
-
-If guided setup is available for your account, use it to start the Akamai onboarding workflow:
-
-Before you start, make sure you have:
-
-* A customer-owned Akamai EdgeGrid API client with access to the target property and permission to update and activate it.
-* The EdgeGrid credentials for that API client. You enter these credentials in LLM Optimizer for the guided setup; LLM Optimizer does not store them.
-* The Akamai property you want to configure and approval to activate the new property version.
-
-1. Select **Configuration** > **Brands Management**.
-2. On the **Active Brands** tab, select **Edit** for the brand.
-3. Select **Manage connections**.
-4. Select the URL to configure, then select **CDN Configuration**.
-5. In **Deploy Optimizations to AI Agents**, select **Enable** if needed, then select **Deploy routing in Akamai**.
-6. Follow the guided steps.
-
-![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
-
->[!NOTE]
->
->Guided setup is available as an early access feature for eligible accounts. If the guided setup option is not available, continue with the manual setup in this guide. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
-
 **Prerequisites**
 
 Before you set up the Akamai Property Manager rules, ensure you have:
@@ -63,6 +40,36 @@ Before you set up the Akamai Property Manager rules, ensure you have:
 * Access to Akamai Property Manager for your domain.
 * An Edge Optimize API key retrieved from the LLM Optimizer UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
+
+## Setup options
+
+There are two ways to configure Akamai for Optimize at Edge:
+
+* **Guided setup in LLM Optimizer (recommended)** — Use LLM Optimizer to deploy the routing configuration.
+* **Manual setup** — Configure the routing by following the steps in this guide.
+
+### Guided setup in LLM Optimizer
+
+For the guided setup, ensure you have:
+
+* A customer-owned Akamai EdgeGrid API client with access to the target property and permission to update and activate it.
+* The EdgeGrid credentials for that API client. You enter these credentials in LLM Optimizer for the guided setup; LLM Optimizer does not store them.
+* The Akamai property you want to configure and approval to activate the new property version.
+
+1. Open **CDN Configuration** for the URL you want to configure.
+2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
+3. Select **Deploy routing in Akamai**.
+4. Follow the guided steps.
+
+![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
+
+>[!NOTE]
+>
+>Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+### Manual setup
+
+Use the following steps to configure the Akamai Property Manager rules manually.
 
 **Configuration**
 
