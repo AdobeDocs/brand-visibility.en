@@ -14,12 +14,15 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
   + [Best Practices for Categories, Topics, Prompts, and Others to Track](/help/overview/best-practices-topics-prompts.md)
 + Dashboards{#dashboards}
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
+  + [AI Visibility](/help/dashboards/ai-visibility.md)
+  + [Prompt Management](/help/dashboards/prompt-management.md)
   + [Brand Presence](/help/dashboards/brand-presence.md)
   + [Agentic Traffic](/help/dashboards/agentic-traffic.md)
   + [Referral Traffic](/help/dashboards/referral-traffic.md)
   + [URL Inspector](/help/dashboards/url-inspector.md)
   + Opportunities{#opportunities}
     + [Opportunities Overview](/help/dashboards/opportunities-overview.md)
+    + [Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md)
     + [Agentic Traffic Errors](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Traffic Blocked by robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recover Content Visibility](/help/dashboards/opportunities/recover-content-visibility.md)
