@@ -58,7 +58,7 @@ For the guided setup, ensure you have:
 
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
-3. Select **Deploy routing in Akamai**.
+3. Select **Deploy routing in Akamai (Beta)**.
 4. Follow the guided steps.
 
 ![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
