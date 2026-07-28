@@ -1,6 +1,6 @@
 ---
 title: Access control
-description: Learn how product-assigned and organizational users differ in Adobe LLM Optimizer, what read-only users see in the UI and how admins assign access in Adobe Admin Console.
+description: Learn how product-assigned and organizational users differ in Adobe Brand Visibility, what read-only users see in the UI and how admins assign access in Adobe Admin Console.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
@@ -27,7 +27,7 @@ topic_v2:
 
 # Access control
 
-Adobe LLM Optimizer supports basic access control, based on user personas. This capability is available only to **paying customers** and is enabled upon request. It is not available for trial customers.
+Adobe Brand Visibility supports basic access control, based on user personas. This capability is available only to **paying customers** and is enabled upon request. It is not available for trial customers.
 
 >[!IMPORTANT]
 >
@@ -45,7 +45,7 @@ If you are assigned to the product, you have the same capabilities as a standard
 
 ## Organizational users {#organizational-users}
 
-Organizational users are standard users who are **not** assigned to the product. If you are an organizational user, you have **read-only** access to the [LLM Optimizer dashboards](/help/dashboards/dashboards-overview.md) and related views. The following restrictions apply.
+Organizational users are standard users who are **not** assigned to the product. If you are an organizational user, you have **read-only** access to the [Adobe Brand Visibility dashboards](/help/dashboards/dashboards-overview.md) and related views. The following restrictions apply.
 
 ### Customer Configuration {#customer-configuration-restrictions}
 
@@ -116,10 +116,10 @@ For these pages:
 
 ## Assign the product to a user or group {#assign-product}
 
-A **system administrator** for your organization can use the [Adobe Admin Console](https://adminconsole.adobe.com/) to assign Adobe LLM Optimizer to a user or group.
+A **system administrator** for your organization can use the [Adobe Admin Console](https://adminconsole.adobe.com/) to assign Adobe Brand Visibility to a user or group.
 
 1. Sign in to the [Adobe Admin Console](https://adminconsole.adobe.com/) with an account that has administrative rights for your organization.
-1. Assign the Adobe LLM Optimizer product profile (or your organization's equivalent product entitlement) to the user or group that should receive product-assigned capabilities.
+1. Assign the Adobe Brand Visibility product profile (or your organization's equivalent product entitlement) to the user or group that should receive product-assigned capabilities.
 
 For detailed steps, see [Managing products in the Admin Console](https://helpx.adobe.com/enterprise/using/manage-products.html) and [Manage user groups](https://helpx.adobe.com/enterprise/using/user-groups.html).
 

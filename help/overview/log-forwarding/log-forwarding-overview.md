@@ -1,6 +1,6 @@
 ---
 title: BYOCDN Log Forwarding Overview
-description: Learn how to forward CDN logs from your provider to Adobe's S3 bucket for agentic traffic data collection in LLM Optimizer.
+description: Learn how to forward CDN logs from your provider to Adobe's S3 bucket for agentic traffic data collection in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:07:52.453Z'
 TQID: 'https://experienceleague.adobe.com/iN1Tm-7j2FTQ1UodWvCZpOSy0FnQEyMkBMZIL9z3t38'
@@ -33,11 +33,11 @@ topic_v2:
 
 # BYOCDN Log Forwarding Overview {#cdn-log-forwarding}
 
-Log forwarding for a customer managed CDN (BYOCDN) is the process of sending your CDN access logs to Adobe's Amazon S3 bucket so that LLM Optimizer can collect and analyze agentic traffic data. Without CDN log forwarding, the [Agentic Traffic](/help/dashboards/agentic-traffic.md) dashboard cannot display metrics.
+Log forwarding for a customer managed CDN (BYOCDN) is the process of sending your CDN access logs to Adobe's Amazon S3 bucket so that Adobe Brand Visibility can collect and analyze agentic traffic data. Without CDN log forwarding, the [Agentic Traffic](/help/dashboards/agentic-traffic.md) dashboard cannot display metrics.
 
 The guides provided below, follow the same two-phase workflow:
 
-1. **Onboard in LLM Optimizer** — register your CDN on the [CDN Configuration](/help/dashboards/customer-configuration.md) page to generate the needed S3 credentials and path details.
+1. **Onboard in Adobe Brand Visibility** — register your CDN on the [CDN Configuration](/help/dashboards/customer-configuration.md) page to generate the needed S3 credentials and path details.
 2. **Configure your CDN** — use those details to create a log-forwarding job (or upload logs manually) in your CDN provider's console. For CloudFront, you can use the console or complete delivery setup with the **AWS CLI** only; see [CloudFront (AWS CLI)](/help/overview/log-forwarding/cloudfront-cli.md).
 
 ## CDN providers {#cdn-providers}

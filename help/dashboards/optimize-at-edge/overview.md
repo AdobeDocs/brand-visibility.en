@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge
-description: Learn how to deliver optimizations in LLM Optimizer at the CDN edge without any authoring changes required.
+description: Learn how to deliver optimizations in Adobe Brand Visibility at the CDN edge without any authoring changes required.
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
@@ -47,11 +47,11 @@ This page provides a detailed overview on how to deliver optimizations at the CD
 
 ## What is Optimize at Edge?
 
-Optimize at Edge is an edge-based deployment capability in LLM Optimizer that serves AI friendly changes to LLM user agents. In the current context, "Edge" means that the optimization is applied at the CDN layer. Because it delivers optimizations at the CDN layer, no authoring changes in the Content Management System (CMS) are required so your origin CMS remains unchanged. This separation lets you improve LLM visibility without altering your existing publishing workflows. It targets only agentic traffic and does not impact either human users or SEO bots. When LLM Optimizer detects opportunities to optimize a page, users can deploy fixes directly at the CDN edge.
+Optimize at Edge is an edge-based deployment capability in Adobe Brand Visibility that serves AI friendly changes to LLM user agents. In the current context, "Edge" means that the optimization is applied at the CDN layer. Because it delivers optimizations at the CDN layer, no authoring changes in the Content Management System (CMS) are required so your origin CMS remains unchanged. This separation lets you improve LLM visibility without altering your existing publishing workflows. It targets only agentic traffic and does not impact either human users or SEO bots. When Adobe Brand Visibility detects opportunities to optimize a page, users can deploy fixes directly at the CDN edge.
 
 Optimize at Edge is a faster, leaner alternative to traditional fixes that demand complex engineering efforts. As mentioned, once you complete a one-time setup, no platform changes or long development cycles are required to apply the changes. You can publish improvements in minutes without requiring developer engagement. It is a no-code way to optimize your website for AI agents.
 
-Optimize at Edge is designed for business users in marketing, SEO, content and digital strategy teams. It can enable business users to complete the full journey in LLM Optimizer: identifying opportunities, understanding suggestions, and easily deploying the fixes. With Optimize at Edge, users can preview the changes, deploy them quickly at the CDN edge and validate that the optimizations are live. Performance can be tracked in the LLM Optimizer ecosystem.
+Optimize at Edge is designed for business users in marketing, SEO, content and digital strategy teams. It can enable business users to complete the full journey in Adobe Brand Visibility: identifying opportunities, understanding suggestions, and easily deploying the fixes. With Optimize at Edge, users can preview the changes, deploy them quickly at the CDN edge and validate that the optimizations are live. Performance can be tracked in the Adobe Brand Visibility ecosystem.
 
 ### Key benefits
 
@@ -69,12 +69,12 @@ Opportunities that can improve the agentic web experience are supported with Opt
 
 <!--You should reach out to either your Adobe account team or the FDE team to start the onboarding process. Your IT or CDN team is also required to complete the pre-requisites and setup process. Additionally, you can also contact `llmo-at-edge@adobe.com` for further onboarding assistance.-->
 
-Start the onboarding process in your LLM Optimizer account:
+Start the onboarding process in your Adobe Brand Visibility account:
 
 1. On the **Customer configuration** dashboard, select the **CDN configuration** tab.
 1. Click **Onboard CDN**.
 ![CDN Configuration tab](/help/overview/assets/cc-cdn.png)
-1. For AEM Cloud Service managed Fastly customers, the routing setup is self-serve and can be completed directly in the LLM Optimizer UI. For customers using other CDN providers, your IT/CDN team needs to complete the required setup and prerequisites. You can also refer to the example CDN guides provided below for additional guidance.
+1. For AEM Cloud Service managed Fastly customers, the routing setup is self-serve and can be completed directly in the Adobe Brand Visibility UI. For customers using other CDN providers, your IT/CDN team needs to complete the required setup and prerequisites. You can also refer to the example CDN guides provided below for additional guidance.
 
 >[!NOTE]
 >Please refer to the step by step guides below that cover the full onboarding flow. For issues not resolved by the guides, you can reach out to `llmo-at-edge@adobe.com`.
@@ -85,7 +85,7 @@ Requirements for your IT/CDN team:
 * Ensure that pages are not blocked at the domain or CDN level.
 * Add Optimize at Edge routing rules in the CDN.
 * If your CDN has WAF or Bot Manager rules, allowlist the `*AdobeEdgeOptimize/1.0*` user agent. If additional verification is required, configure the `x-edgeoptimize-fetcher-key` header. Each BYOCDN guide below includes the steps.
-* Confirm Optimize at Edge routing in the LLM Optimizer interface.
+* Confirm Optimize at Edge routing in the Adobe Brand Visibility interface.
 
 The following diagram illustrates how requests flow through a BYOCDN setup with Optimize at Edge:
 
@@ -110,7 +110,7 @@ To guide the setup process, select your CDN provider below and follow the corres
 
 >[!NOTE]
 >
->If your CDN provider is not listed above, or if you do not find your domain or email in the LLM Optimizer UI, please reach out to `llmo-at-edge@adobe.com` for onboarding assistance. Once the setup configurations are complete, you can deploy suggestions for Optimize at Edge opportunities in LLM Optimizer.
+>If your CDN provider is not listed above, or if you do not find your domain or email in the Adobe Brand Visibility UI, please reach out to `llmo-at-edge@adobe.com` for onboarding assistance. Once the setup configurations are complete, you can deploy suggestions for Optimize at Edge opportunities in Adobe Brand Visibility.
 
 Each CDN setup guide above includes detailed verification steps at the end to confirm that agentic traffic is being routed correctly and that human traffic remains unaffected.
 
@@ -132,7 +132,7 @@ Presented in the following table are opportunities that can improve the agentic 
 
 The [AI Content Visibility Checker](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) browser extension shows how much of your webpage content LLMs can access and what stays hidden. Designed as a free, standalone diagnostic tool, it requires no product license or setup.
 
-With a single-click, you can evaluate any site's machine readability. You can view a side-by-side comparison of what AI agents see versus what human users see, and estimate how much content could be recovered by using LLM Optimizer. See the [Can AI read your website?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) page for more information.
+With a single-click, you can evaluate any site's machine readability. You can view a side-by-side comparison of what AI agents see versus what human users see, and estimate how much content could be recovered by using Adobe Brand Visibility. See the [Can AI read your website?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) page for more information.
 
 ## Opportunities detailed
 
@@ -222,7 +222,7 @@ Rollback safely reverts a previously deployed optimization. The AI-only version 
 
 ## Additional Resources
 
-For additional details about the Optimize at Edge capability, see the following playlist [LLM Optimizer — Optimize at Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
+For additional details about the Optimize at Edge capability, see the following playlist [Adobe Brand Visibility — Optimize at Edge](https://www.youtube.com/playlist?list=PLzbVcr6JHocVSMWBCaCw4xxjQ_VFVvFh0).
 
 ## Frequently Asked Questions
 
@@ -250,7 +250,7 @@ If you click **Deploy optimizations** before completing the required setup, noth
 
 Q: What happens when the content is updated at source?
 
-We serve the optimized version of your page from cache as long as the underlying source page has not changed. However, when the source does change for **Recover Content Visibility**, our system automatically refreshes so AI agents always receives the most up-to-date content. This is because we use low cache time to live (TTL) settings (by order of minutes) so that any content update on your site triggers a new optimization within that window. For content opportunities like **Add LLM-Friendly Summaries**, LLM Optimizer monitors the source page for changes. If a change is detected, we pause the optimization and flag it for human review to prevent content drift between the agent-visible page and human-visible page.
+We serve the optimized version of your page from cache as long as the underlying source page has not changed. However, when the source does change for **Recover Content Visibility**, our system automatically refreshes so AI agents always receives the most up-to-date content. This is because we use low cache time to live (TTL) settings (by order of minutes) so that any content update on your site triggers a new optimization within that window. For content opportunities like **Add LLM-Friendly Summaries**, Adobe Brand Visibility monitors the source page for changes. If a change is detected, we pause the optimization and flag it for human review to prevent content drift between the agent-visible page and human-visible page.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 Q. Is Optimize at Edge only for sites using Adobe Edge Delivery Service (EDS)?

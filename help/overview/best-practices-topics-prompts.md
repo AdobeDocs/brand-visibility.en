@@ -73,16 +73,16 @@ To help get started with prompts and topics, Adobe has created an Industry Promp
 To use the Industry Prompt Library:
 
 1. Navigate to the **Prompt Library** dashboard.
-1. Select **Download Prompt Library** to download the library file from LLM Optimizer.
+1. Select **Download Prompt Library** to download the library file from Adobe Brand Visibility.
 1. Review suggested **Topics** and **Prompts** for your brand's industry on the respective tab and choose the options that are most relevant.
 1. Review **Customer Journey Stage column** to view prompt options across the customer lifecycle (for example, discovery to conversion to retention). Early stage/top of funnel prompts are high priority but also consider later stage options to promote retention, enable customer support, and so on.
-1. Modify topics or prompts as needed to best support your goals and objectives before uploading your topics and prompts to Adobe LLM Optimizer (for example, add your brand/product name, add on-brand terminology). Prompts can be added to LLM Optimizer manually or via bulk upload using the provided *.csv* template.
+1. Modify topics or prompts as needed to best support your goals and objectives before uploading your topics and prompts to Adobe Brand Visibility (for example, add your brand/product name, add on-brand terminology). Prompts can be added to Adobe Brand Visibility manually or via bulk upload using the provided *.csv* template.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Use a combination of domain-specific prompts recommended by LLM Optimizer during initial set-up and the Industry Prompt Library to curate your prompt strategy.
+> Use a combination of domain-specific prompts recommended by Adobe Brand Visibility during initial set-up and the Industry Prompt Library to curate your prompt strategy.
 
 ### Prompt Library research foundation
 
@@ -132,7 +132,7 @@ How to decide how you set up categories is based on one question: **Who needs to
 
 <!--How do you pick a region? Or is that handled differently?-->
 
-![Adding categories in LLM Optimizer](/help/assets/best-practices/create-category1.png)
+![Adding categories in Adobe Brand Visibility](/help/assets/best-practices/create-category1.png)
 
 >[!IMPORTANT]
 >
@@ -169,7 +169,7 @@ When deciding on topics, you want to create a short, flat list (6-12 maximum). F
 * Support Contact
 * Corporate/News (if you truly need this)
 
-![Adding topics in LLM Optimizer](/help/assets/best-practices/add-new-topic1.png)
+![Adding topics in Adobe Brand Visibility](/help/assets/best-practices/add-new-topic1.png)
 
 When creating the list, consider the following:
 
@@ -204,7 +204,7 @@ Best practices for prompts:
 
 >[!TIP]
 >
->* You can use tools like Adobe LLM Optimizer and Google Search Console with regex filters to identify common question structures (for example, "how," "what," "when," "where") and find out what prompts people are using to visit your site.
+>* You can use tools like Adobe Brand Visibility and Google Search Console with regex filters to identify common question structures (for example, "how," "what," "when," "where") and find out what prompts people are using to visit your site.
 >* To find out what prompts are relevant to your site/brand, you can use on-site search data, FAQs in search engine results pages, or even ask LLM chatbots directly what questions customers might ask about your brand.
 
 ## Best practices for tracking other brands
@@ -223,5 +223,5 @@ With other brands to track, you can see how often other brands are mentioned alo
 
 * [Brands Management](/help/dashboards/customer-configuration.md) is where you configure your categories and other brands to track.
 * [Prompt Library](/help/dashboards/customer-configuration.md) is where you configure your topics and prompts.
-* [LLM Optimizer best practices](/help/tutorials/best-practices.md) describes best practices around LLM Optimization
+* [Adobe Brand Visibility best practices](/help/tutorials/best-practices.md) describes best practices around LLM Optimization
 

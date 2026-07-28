@@ -1,6 +1,6 @@
 ---
 title: Log Forwarding - Fastly
-description: Learn how to forward CDN logs from Fastly to Adobe's S3 bucket for agentic traffic data collection in LLM Optimizer.
+description: Learn how to forward CDN logs from Fastly to Adobe's S3 bucket for agentic traffic data collection in Adobe Brand Visibility.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
@@ -31,11 +31,11 @@ topic_v2:
 
 # Log Forwarding: Fastly {#log-forwarding-fastly}
 
-This page explains how to forward CDN logs from Fastly to Adobe’s S3 bucket for agentic traffic data collection. You will use the LLM Optimizer CDN configuration page to onboard to LLM Optimizer. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the the Fastly web console.
+This page explains how to forward CDN logs from Fastly to Adobe’s S3 bucket for agentic traffic data collection. You will use the Adobe Brand Visibility CDN configuration page to onboard to Adobe Brand Visibility. After the onboarding process is complete, follow the steps provided on this page to configure log forwarding in the the Fastly web console.
 
-## Step 1: Onboard in LLM Optimizer {#step-1}
+## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On the LLM Optimizer page [https://llmo.now/](https://llmo.now/):
+On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
 1. Go to **Configuration**.
 
@@ -68,10 +68,10 @@ To create an S3 endpoint, on the **Fastly Control Panel**:
 | **Placement** | Default |
 | **Log format** | Use the log format string shown in the **Log format string** section below. |
 | **Timestamp format** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Bucket name** | Copy the **Bucket Name** from the LLM Optimizer configuration page. ![Bucket name](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Domain** | Copy the **Domain Name** from the LLM Optimizer configuration page. ![Domain name](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Bucket name** | Copy the **Bucket Name** from the Adobe Brand Visibility configuration page. ![Bucket name](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Domain** | Copy the **Domain Name** from the Adobe Brand Visibility configuration page. ![Domain name](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Access method** | **User Credentials** |
-| **User Credentials** | Copy the **Access Key** and the **Secret Key** from the LLM Optimizer configuration page. ![Access keys](/help/overview/assets/log-forwarding/common/access-keys.png) |
+| **User Credentials** | Copy the **Access Key** and the **Secret Key** from the Adobe Brand Visibility configuration page. ![Access keys](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Period** | `300` |
 
 **Log format string:**
@@ -88,7 +88,7 @@ After you complete the steps above, click **Advanced options** and set:
 
 | Field | Description |
 | --- | --- |
-| **Path** | Copy **Path** from the LLM Optimizer configuration page. ![Path](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
+| **Path** | Copy **Path** from the Adobe Brand Visibility configuration page. ![Path](/help/overview/assets/log-forwarding/fastly/fastly-path.png) |
 | **Select a log line format** | Blank |
 | **Compression** | Gzip |
 | **Redundancy level** | Standard |

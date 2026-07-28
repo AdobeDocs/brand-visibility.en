@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - CloudFront (BYOCDN)
-description: Learn how to configure CloudFront BYOCDN for Optimize at Edge in LLM Optimizer.
+description: Learn how to configure CloudFront BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
@@ -41,7 +41,7 @@ Before setting up the CloudFront configuration, ensure you have:
 
 * An existing CloudFront distribution serving your website.
 * AWS IAM permissions to create Lambda functions, IAM roles, CloudFront distributions, and cache policies.
-* An Edge Optimize API key retrieved from the LLM Optimizer UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Step 1: Create Edge Optimize Origin

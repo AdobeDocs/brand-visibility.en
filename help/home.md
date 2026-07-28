@@ -1,6 +1,6 @@
 ---
-title: Adobe LLM Optimizer
-description: Boost your brand with Adobe LLM Optimizer. Track mentions, uncover insights, and dominate AI-driven search. Take control of your visibility - start optimizing now!
+title: Adobe Brand Visibility
+description: Boost your brand with Adobe Brand Visibility. Track mentions, uncover insights, and dominate AI-driven search. Take control of your visibility - start optimizing now!
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
@@ -30,11 +30,11 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Adobe LLM Optimizer
+# Adobe Brand Visibility
 
-Adobe LLM Optimizer is a generative AI-first application for Generative Engine Optimization, designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
+Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization, designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
-## Get started with LLM Optimizer
+## Get started with Adobe Brand Visibility
 
 <!--
 CARDS
@@ -132,7 +132,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Learn more about LLM Optimizer
+## Learn more about Adobe Brand Visibility
 
 <!--
 CARDS

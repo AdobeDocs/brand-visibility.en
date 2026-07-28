@@ -1,6 +1,6 @@
 ---
 title: YouTube Sentiment Analysis
-description: Learn how LLM Optimizer analyzes YouTube videos and comments to surface recommendations that improve your brand's perception and visibility in AI search results.
+description: Learn how Adobe Brand Visibility analyzes YouTube videos and comments to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -45,7 +45,7 @@ It analyzes your brand across six dimensions:
 
 ## How it works
 
-LLM Optimizer monitors YouTube videos cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited videos are detected, it analyzes those videos and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors and associated brands, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
+Adobe Brand Visibility monitors YouTube videos cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited videos are detected, it analyzes those videos and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors and associated brands, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
 
 If no YouTube videos are cited for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 

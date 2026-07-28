@@ -41,7 +41,7 @@ The Customer Configuration Dashboard (shown below) applies when your organizatio
 
 ![Customer Configuration Dashboard](/help/dashboards/assets/customer-config.png)
 
-In order to configure how LLM Optimizer monitors and analyzes your brand presence across different markets and competitive landscapes, you have access to the following tabs:
+In order to configure how Adobe Brand Visibility monitors and analyzes your brand presence across different markets and competitive landscapes, you have access to the following tabs:
 
 * [Prompts](#prompts-brand)
 * [Categories](#categories)
@@ -132,7 +132,7 @@ To delete a brand alias, click the **Delete** icon from the alias list.
 
 ## CDN Configuration {#cdn-configuration}
 
-From this tab, you can configure your CDN streams to enable Adobe LLM Optimizer to analyze your CDN data. This data will be used to power dashboards (like Agentic Traffic), providing insights into traffic patterns, performance metrics, and optimization opportunities. To onboard your CDN provider, click **Onboard CDN**.
+From this tab, you can configure your CDN streams to enable Adobe Brand Visibility to analyze your CDN data. This data will be used to power dashboards (like Agentic Traffic), providing insights into traffic patterns, performance metrics, and optimization opportunities. To onboard your CDN provider, click **Onboard CDN**.
 
 ![Customer Configuration CDN](/help/overview/assets/cc-cdn.png)
 
@@ -145,11 +145,11 @@ If you select **Other**, you will have to reach out to llmo-now@adobe.com for as
 
 ## Google Search Console {#google-console}
 
-Adobe LLM Optimizer allows you to integrate your Google Search Console account to bring real search queries directly into the interface. By surfacing real Google Search Console queries, you can build prompt sets that are grounded in actual search behavior and high-intent discovery patterns. This helps you prioritize prompts based on proven demand and aligns LLM optimization efforts with how users currently search. Additionally, you remain in full control because queries are never added automatically and must be explicitly selected before becoming active prompts.
+Adobe Brand Visibility allows you to integrate your Google Search Console account to bring real search queries directly into the interface. By surfacing real Google Search Console queries, you can build prompt sets that are grounded in actual search behavior and high-intent discovery patterns. This helps you prioritize prompts based on proven demand and aligns LLM optimization efforts with how users currently search. Additionally, you remain in full control because queries are never added automatically and must be explicitly selected before becoming active prompts.
 
 ### How it works {#how-it-works}
 
-The main thing to remember about the integration between LLM Optimizer with Google Search Console is the following: instead of manually guessing what customers might ask an AI assistant, we look at what they **are already searching for** and transform those real queries into natural, conversational prompts. This process of moving from search queries to AI prompts is exemplified in the diagram below.
+The main thing to remember about the integration between Adobe Brand Visibility with Google Search Console is the following: instead of manually guessing what customers might ask an AI assistant, we look at what they **are already searching for** and transform those real queries into natural, conversational prompts. This process of moving from search queries to AI prompts is exemplified in the diagram below.
 
 ![Process Flow](/help/dashboards/assets/diagram-flow.png)
 
@@ -165,7 +165,7 @@ Each query is analyzed for its semantic meaning (what the user is really asking 
 
 #### Step 3 — Group into categories and topics {#gsc-three}
 
-Related queries are automatically grouped together into **categories** (broad business themes) and **topics** (focused subtopics within each category). The system prioritizes categories that are already configured in your LLM Optimizer setup. Additionally, it can also surface new categories that your search data reveals but are not being monitored yet. The following diagram is an example of categories and topics for a furniture brand:
+Related queries are automatically grouped together into **categories** (broad business themes) and **topics** (focused subtopics within each category). The system prioritizes categories that are already configured in your Adobe Brand Visibility setup. Additionally, it can also surface new categories that your search data reveals but are not being monitored yet. The following diagram is an example of categories and topics for a furniture brand:
 
 ![Furniture Brand](/help/dashboards/assets/diagram-example.png)
 
@@ -190,11 +190,11 @@ Before delivery, every prompt goes through several automated quality checks:
 * Language quality — strips robotic phrasing so prompts sound natural.
 * Consistency checks — validates dates, removes filler phrases, ensures a concise length.
 
-Additionally, every prompt is tagged with its category, topic, intent type, and branded/unbranded classification, ready for LLM Optimizer to begin monitoring.
+Additionally, every prompt is tagged with its category, topic, intent type, and branded/unbranded classification, ready for Adobe Brand Visibility to begin monitoring.
 
 #### Prompt Anatomy {#prompt-anatomy}
 
-After the process above is complete, each prompt delivered to LLM Optimizer has the following attributes:
+After the process above is complete, each prompt delivered to Adobe Brand Visibility has the following attributes:
 
 | Field | Description |
 |---------|----------|
@@ -207,7 +207,7 @@ After the process above is complete, each prompt delivered to LLM Optimizer has 
 
 ### How to use {#how-to-use}
 
-Follow the steps presented below to integrate and use the Google Search Console queries with LLM Optimizer.
+Follow the steps presented below to integrate and use the Google Search Console queries with Adobe Brand Visibility.
 
 #### Connect the Google Search Console {#connect-console}
 
@@ -220,7 +220,7 @@ Before using this feature you need to integrate your Google Search Console accou
    ![Google Account](/help/dashboards/assets/google-account.png)
 1. Choose the property you want to connect.
    ![Console Property](/help/dashboards/assets/console-property.png)
-1. After the connection is complete, LLM Optimizer begins retrieving relevant search queries.
+1. After the connection is complete, Adobe Brand Visibility begins retrieving relevant search queries.
    ![Retrieving Data](/help/dashboards/assets/console-complete.png)
 
 #### Review and search queries {#search-query}
@@ -258,7 +258,7 @@ We aim to deliver prompt sets that meet the quality targets communicated during 
 
 Q: How soon will I see prompts sourced from the Google Search Console after I connect to the Google Search Console?
 
-Prompts are typically available **within a few hours** after your Google Search Console connection is established. The pipeline automatically pulls your search data, processes it through the generation and quality assurance steps and delivers the final prompt set to LLM Optimizer.
+Prompts are typically available **within a few hours** after your Google Search Console connection is established. The pipeline automatically pulls your search data, processes it through the generation and quality assurance steps and delivers the final prompt set to Adobe Brand Visibility.
 
 Q: Who can connect to the Google Search Console?
 
@@ -276,7 +276,7 @@ Brand Presence data for newly added prompts will appear during the next schedule
 
 Instead of guessing which prompts matter, **Prompt Suggestions** start from what AI agents and users are already accessing or being referred to on your site.
 
-Adobe LLM Optimizer analyzes your CDN data to identify which pages AI agents are already consistently accessing (citation attempts) and referring users to (LLM referral traffic). After that, it automatically generates prompt suggestions based on gaps in your current prompt coverage. Instead of guessing which URLs to prioritize and which prompts to create, the workflow starts from real traffic signals: pages that agents are already reaching for and then defining the kind of user prompts those pages should be answering.
+Adobe Brand Visibility analyzes your CDN data to identify which pages AI agents are already consistently accessing (citation attempts) and referring users to (LLM referral traffic). After that, it automatically generates prompt suggestions based on gaps in your current prompt coverage. Instead of guessing which URLs to prioritize and which prompts to create, the workflow starts from real traffic signals: pages that agents are already reaching for and then defining the kind of user prompts those pages should be answering.
 
 When a page is already being consistently accessed by AI agents, the question is not how to get agents to know about the page, but which questions the page content could answer. Without prompts configured for these pages, you have no visibility into how your brand shows up in AI answers on topics that matter most. Prompt Suggestions from Agentic Traffic closes that gap so you can start tracking and improving brand visibility for the pages where agents are already most active.
 
@@ -317,7 +317,7 @@ The two classifications work together. For example, prompts generated from a sup
 
 #### Step 3 — Check existing prompt coverage {#prompt-suggestions-step-3}
 
-Before generating anything new, the pipeline checks whether each qualifying page is already covered by prompts configured in your LLM Optimizer account, running in two passes:
+Before generating anything new, the pipeline checks whether each qualifying page is already covered by prompts configured in your Adobe Brand Visibility account, running in two passes:
 
 1. A semantic similarity scan that quickly identifies candidate prompts from your existing prompt library that are potentially related to the page.
 2. An LLM-powered review that scores how well each prompt candidate aligns with the page content — not just whether it is topically related, but whether it covers what the page is about.

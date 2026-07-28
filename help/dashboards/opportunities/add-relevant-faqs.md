@@ -1,6 +1,6 @@
 ---
 title: Add Relevant FAQs
-description: Learn how LLM Optimizer identifies high-traffic pages that lack structured Q&A content for AI agents, and how to review and deploy AI-generated FAQs with Optimize at Edge.
+description: Learn how Adobe Brand Visibility identifies high-traffic pages that lack structured Q&A content for AI agents, and how to review and deploy AI-generated FAQs with Optimize at Edge.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
@@ -39,11 +39,11 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Enriches the page with FAQ content in the HTML they retrieve.
 - Works at the CDN layer (no CMS changes).
 - Is AI-only —no impact on human visitors or SEO bots.
-- Deploys in minutes and is **fully reversible** from the LLM Optimizer interface.
+- Deploys in minutes and is **fully reversible** from the Adobe Brand Visibility interface.
 
 ## How it works
 
-LLM Optimizer identifies high-traffic pages where Q&A content is missing or thin, based on your brand’s prompt set. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each recommendation.
+Adobe Brand Visibility identifies high-traffic pages where Q&A content is missing or thin, based on your brand’s prompt set. Affected URLs appear in the **URLs with suggestions** table on the **Current Suggestions** tab, where you can expand a row to inspect each recommendation.
 
 ![URLs with suggestions on Current Suggestions, expanded row with FAQ prompts and AI-generated answers](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 
@@ -51,7 +51,7 @@ The **URLs with suggestions** table lists pages where FAQs would help AI-driven 
 
 - **Expand the row** to view the proposed FAQ content for that page.
 - **Preview** the before and after comparison for agentic traffic.
-- **Mark as Fixed** if you addressed the opportunity outside LLM Optimizer.
+- **Mark as Fixed** if you addressed the opportunity outside Adobe Brand Visibility.
 - **Ignore** suggestions that are not relevant.
 
 Each expanded entry lists the FAQ **prompts**, **AI-generated** suggested answers, brief **reasoning** and **sources** tied to the page. The table also shows how many FAQs are suggested per URL and **Agentic traffic (4weeks)** to help you prioritize.

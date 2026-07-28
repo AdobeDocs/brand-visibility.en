@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Cloudflare (BYOCDN)
-description: Learn how to configure Cloudflare BYOCDN for Optimize at Edge in LLM Optimizer.
+description: Learn how to configure Cloudflare BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
@@ -43,7 +43,7 @@ Before you set up the Cloudflare Worker routing rules, ensure you have:
 
 * A Cloudflare account with Workers enabled on your domain.
 * Access to your domain's DNS settings in Cloudflare.
-* An Edge Optimize API key retrieved from the LLM Optimizer UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## How routing works
