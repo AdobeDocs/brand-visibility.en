@@ -57,7 +57,7 @@ There are two ways to configure Akamai for Optimize at Edge:
 5. Enter the EdgeGrid credentials in the guided setup. LLM Optimizer uses the credentials for this setup and does not store them.
 6. Select the Akamai property, review the proposed changes, and follow the guided steps to deploy. Obtain approval before activating the new property version.
 
-![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
+![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >

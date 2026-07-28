@@ -61,7 +61,7 @@ There are two ways to configure CloudFront for Optimize at Edge:
 6. Select the CloudFront distribution, existing origin, and cache behavior that you want to configure.
 7. Review the proposed changes, then follow the guided steps to deploy and verify the configuration.
 
-![Deploy routing in CloudFront from LLM Optimizer](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-beta.png)
+![Deploy routing in CloudFront from LLM Optimizer](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >

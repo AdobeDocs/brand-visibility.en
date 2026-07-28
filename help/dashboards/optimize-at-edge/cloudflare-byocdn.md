@@ -92,7 +92,7 @@ For options 2 and 3, you must manually link the Worker to your domain. See [Add 
 5. Select the Cloudflare zone for the site. Ensure that the target hostname has a proxied DNS record and is not handled by an existing custom Worker or overlapping Worker route.
 6. Follow the guided steps to deploy the dedicated Worker, add the route, and verify the configuration.
 
-![Deploy routing in Cloudflare from LLM Optimizer](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy.png)
+![Deploy routing in Cloudflare from LLM Optimizer](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
