@@ -11,7 +11,7 @@ Powered by Semrush Enterprise AIO, AI Visibility uses Semrush's AI data set, inc
 
 AI Visibility currently supports analysis across ChatGPT, Google AI Overviews, Google AI Mode, and Gemini. You can filter by AI engine and market to focus on the segments that matter to you, and in Visibility Overview you can also set the reporting period to see how visibility changes over time.
 
-### At a glance {#at-a-glance}
+## At a glance {#at-a-glance}
 
 | | |
 |---|---|
