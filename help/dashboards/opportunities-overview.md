@@ -66,6 +66,10 @@ Presented below is a table of currently supported opportunities:
 | [Enrich Product Catalog (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Content (Onsite), Adobe Commerce | Identifies Commerce catalog products whose names or descriptions are too generic, technically dense, or ambiguous for LLMs to interpret. Shows evaluated PDPs, agentic traffic context, and AI-generated narrative enrichments. | Review and edit proposed product names and descriptions, then deploy optimizations to publish updates directly to your Adobe Commerce catalog (with rollback from Fixed Suggestions). |
 | [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md) | Technical GEO, Adobe Commerce | For Adobe Commerce storefronts, compares full catalog data to what AI agents can access on each product detail page; surfaces PDPs where variants, specifications, attributes, and related catalog fields are missing from the agent-visible HTML, prioritized by agentic traffic. | Highlights recoverable catalog information missing from the agent view and why it matters for LLM-driven product discovery; deploy with Optimize at Edge to serve a fully pre-rendered, AI-friendly HTML snapshot to agentic traffic at the CDN edge so agents receive rich product context from your catalog without CMS or catalog changes. |
 
+## Opportunity Workspace
+
+Once you decide to act on an opportunity, [Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md) is where you plan, execute, and track the resulting optimization initiative. It groups related opportunities into strategies so you can assign ownership, monitor progress, and measure outcomes with the Impact Measurement Engine.
+
 ## Auto-optimization {#auto-optimization}
 
 Auto-optimization enables one-click deployment of recommended optimizations, reducing manual effort and time to value. Optimizations can be applied either at the content source or at the CDN edge. Edge based auto-optimization is currently available in Early Access for select opportunities. For more details, see the [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) page.
