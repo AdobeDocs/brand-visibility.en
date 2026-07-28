@@ -15,6 +15,7 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
 + Dashboards{#dashboards}
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
   + [AI Visibility](/help/dashboards/ai-visibility.md)
+  + [Prompt Management](/help/dashboards/prompt-management.md)
   + [Brand Presence](/help/dashboards/brand-presence.md)
   + [Agentic Traffic](/help/dashboards/agentic-traffic.md)
   + [Referral Traffic](/help/dashboards/referral-traffic.md)
