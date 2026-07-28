@@ -45,10 +45,10 @@ Before you set up the Akamai Property Manager rules, ensure you have:
 
 There are two ways to configure Akamai for Optimize at Edge:
 
-* **Guided setup in LLM Optimizer (recommended)** — Use LLM Optimizer to deploy the routing configuration.
-* **Manual setup** — Configure the routing by following the steps in this guide.
+* [**Option 1: Guided setup in LLM Optimizer (recommended)**](#option-1-guided-setup-in-llm-optimizer) — Use LLM Optimizer to deploy the routing configuration.
+* [**Option 2: Manual setup**](#option-2-manual-setup) — Configure the routing in Akamai Property Manager.
 
-### Guided setup in LLM Optimizer
+## Option 1: Guided setup in LLM Optimizer
 
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
@@ -63,7 +63,7 @@ There are two ways to configure Akamai for Optimize at Edge:
 >
 >Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
 
-### Manual setup
+## Option 2: Manual setup
 
 Use the following steps to configure the Akamai Property Manager rules manually.
 
@@ -71,7 +71,7 @@ Use the following steps to configure the Akamai Property Manager rules manually.
 
 The following Akamai Property Manager rule routes agentic HTML page traffic to Edge Optimize. The configuration includes the following steps:
 
-## 1. Set routing criteria (User-Agent and HTML traffic matching)
+### 1. Set routing criteria (User-Agent and HTML traffic matching)
 
 Set routing for the following user agents:
 
@@ -93,7 +93,7 @@ Set routing for the following user agents:
 
 ![Set routing criteria](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## 2. Set Origin and SSL behavior
+### 2. Set Origin and SSL behavior
 
 Set origin as `live.edgeoptimize.net` and Match SAN to `*.edgeoptimize.net`
 
@@ -103,17 +103,17 @@ Set origin as `live.edgeoptimize.net` and Match SAN to `*.edgeoptimize.net`
 
 ![Set Origin and SSL behavior](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## 3. Set Cache Key Variable
+### 3. Set Cache Key Variable
 
 Set the cache key variable `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` to `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Set Cache Key Variable](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## 4. Caching Rules
+### 4. Caching Rules
 
 ![Caching Rules](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## 5. Modify Incoming Request Headers
+### 5. Modify Incoming Request Headers
 
 Set the following incoming request headers:
 `x-edgeoptimize-api-key` to the API Key retrieved from LLMO
@@ -122,7 +122,7 @@ Set the following incoming request headers:
 
 ![Modify Incoming Request Headers](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## Allow Optimize at Edge through firewall rules (optional)
+### Allow Optimize at Edge through firewall rules (optional)
 
 {{waf-allowlist-setup}}
 
@@ -132,25 +132,25 @@ Set the following incoming request headers:
 >
 >Also allowlist the `*AdobeEdgeOptimize/1.0*` user agent and the `x-edgeoptimize-fetcher-key` header in Akamai Bot Manager.
 
-## 6. Modify Incoming Response Headers
+### 6. Modify Incoming Response Headers
 
 ![Modify Incoming Response Headers](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## 7. Cache ID Modification
+### 7. Cache ID Modification
 
 ![Cache ID Modification](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## 8. Modify Outgoing Request Headers
+### 8. Modify Outgoing Request Headers
 
 Set `x-forwarded-host` header to `{{builtin.AK_HOST}}`
 
 ![Modify Outgoing Request Headers](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## 9. Site Failover
+### 9. Site Failover
 
 The Site Failover configuration has two parts: a failover behavior inside the main Optimize at Edge routing rule and a sibling rule that adds a response header when fallback occurs.
 
-### 9a. Configure the Site Failover behavior
+#### 9a. Configure the Site Failover behavior
 
 Inside the main Optimize at Edge routing rule, create a child rule named **Site Failover Behavior**. Set it to **Match Any** and add these criteria:
 
@@ -161,7 +161,7 @@ Inside the main Optimize at Edge routing rule, create a child rule named **Site 
 
 ![Configure the Site Failover behavior](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. Configure the failover response header rule
+#### 9b. Configure the failover response header rule
 
 >[!IMPORTANT]
 >

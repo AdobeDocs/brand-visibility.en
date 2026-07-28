@@ -46,32 +46,6 @@ Before you set up the Cloudflare Worker routing rules, ensure you have:
 * An Edge Optimize API key retrieved from the LLM Optimizer UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Setup options
-
-There are two ways to configure Cloudflare for Optimize at Edge:
-
-* **Guided setup in LLM Optimizer (recommended)** — Use LLM Optimizer to deploy the routing configuration.
-* **Manual setup** — Configure the routing by following the steps in this guide.
-
-### Guided setup in LLM Optimizer
-
-1. Open **CDN Configuration** for the URL you want to configure.
-2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
-3. Select **Deploy routing in Cloudflare**.
-4. Select **Connect with Cloudflare OAuth**. Sign in with a Cloudflare user who can manage Workers and Worker routes, then approve access to the correct account and zone. You do not need to enter an API token in LLM Optimizer.
-5. Select the Cloudflare zone for the site. Ensure that the target hostname has a proxied DNS record and is not handled by an existing custom Worker or overlapping Worker route.
-6. Follow the guided steps to deploy the dedicated Worker, add the route, and verify the configuration.
-
-![Deploy routing in Cloudflare from LLM Optimizer](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy.png)
-
->[!NOTE]
->
->Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
-
-### Manual setup
-
-For manual setup, continue with the routing and Worker deployment instructions below.
-
 ## How routing works
 
 When configured correctly, a request to your domain (for example, `www.example.com/page.html`) from an agentic user agent is intercepted by the Cloudflare Worker and routed to the Edge Optimize backend. The backend request includes the required headers.
@@ -99,22 +73,38 @@ The following headers must be set on requests to the Edge Optimize backend:
 | `x-edgeoptimize-api-key` | The API key provided by Adobe for your domain. | `your-api-key-here` |
 | `x-edgeoptimize-config` | Configuration string for cache key differentiation. | `LLMCLIENT=TRUE;` |
 
-## Manual Worker setup options
+## Setup options
 
-There are two ways to deploy the Cloudflare Worker as part of the manual setup:
+There are three ways to configure Cloudflare for Optimize at Edge:
 
-* [**Option 1: Deploy to Cloudflare (recommended)**](#option-1-deploy-to-cloudflare) — Automatically creates a new worker and prompts you for the required environment variables and secrets. Use this option if you do not have an existing Cloudflare Worker for this domain.
-* [**Option 2: Manual setup**](#option-2-manual-setup) — Step-by-step instructions for creating and configuring the worker yourself. Use this option if you already have an existing Cloudflare Worker configured on your domain — you will need to merge the Edge Optimize code into your existing worker (see [Step 2: Add the Worker code](#option-2-manual-setup)), or if you prefer full control over the deployment.
+* [**Option 1: Guided setup in LLM Optimizer (recommended)**](#option-1-guided-setup-in-llm-optimizer) — Uses LLM Optimizer to deploy the Worker, add the route, and verify the configuration.
+* [**Option 2: Deploy to Cloudflare (recommended for manual setup)**](#option-2-deploy-to-cloudflare) — Automatically creates a new Worker and prompts you for the required environment variables and secrets. Use this option if you do not have an existing Cloudflare Worker for the domain.
+* [**Option 3: Manual setup**](#option-3-manual-setup) — Provides step-by-step instructions for creating and configuring the Worker yourself. Use this option if you already have a Cloudflare Worker for the domain and need to merge the Edge Optimize code into it, or if you prefer full control over the deployment.
 
-Regardless of which option you choose, you must manually link the worker to your domain — see [Step: Add a route to your domain](#add-a-route-to-your-domain).
+For options 2 and 3, you must manually link the Worker to your domain. See [Add a route to your domain](#add-a-route-to-your-domain).
 
-## Option 1: Deploy to Cloudflare
+## Option 1: Guided setup in LLM Optimizer
+
+1. Open **CDN Configuration** for the URL you want to configure.
+2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
+3. Select **Deploy routing in Cloudflare**.
+4. Select **Connect with Cloudflare OAuth**. Sign in with a Cloudflare user who can manage Workers and Worker routes, then approve access to the correct account and zone. You do not need to enter an API token in LLM Optimizer.
+5. Select the Cloudflare zone for the site. Ensure that the target hostname has a proxied DNS record and is not handled by an existing custom Worker or overlapping Worker route.
+6. Follow the guided steps to deploy the dedicated Worker, add the route, and verify the configuration.
+
+![Deploy routing in Cloudflare from LLM Optimizer](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy.png)
+
+>[!NOTE]
+>
+>Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Option 2: Deploy to Cloudflare
 
 This option uses the **Deploy to Cloudflare** button to automatically create the worker and configure the required environment variables and secrets in your Cloudflare account. This is the quickest way to get started if you are setting up a new worker.
 
 >[!IMPORTANT]
 >
->Use this option only if you **do not** have an existing Cloudflare Worker on your domain. If you already have a worker, use [Option 2: Manual setup](#option-2-manual-setup) to add the Edge Optimize routing logic to your existing worker.
+>Use this option only if you **do not** have an existing Cloudflare Worker on your domain. If you already have a Worker, use [Option 3: Manual setup](#option-3-manual-setup) to add the Edge Optimize routing logic to your existing Worker.
 
 ### Step 1: Deploy the worker
 
@@ -142,7 +132,7 @@ Clicking the button opens the Workers setup page. Fill in the form as follows:
 
 After the worker is deployed, proceed to [Add a route to your domain](#add-a-route-to-your-domain) to link the worker with your domain. Routing is not configured automatically and must be completed manually.
 
-## Option 2: Manual setup
+## Option 3: Manual setup
 
 Follow these steps to create and configure the worker manually.
 
@@ -182,7 +172,7 @@ Environment variables store sensitive configuration like your API key securely.
 
 ## Add a route to your domain {#add-a-route-to-your-domain}
 
-Regardless of which setup option you used, you must manually link the worker to your domain. This step activates the worker on your traffic.
+If you used option 2 or 3, manually link the Worker to your domain. This step activates the Worker on your traffic.
 
 1. Go to your worker's **Settings** > **Triggers**.
 2. Under **Routes**, click **Add route**.
