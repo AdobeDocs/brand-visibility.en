@@ -41,6 +41,12 @@ This configuration routes agentic traffic (requests from AI bots and LLM user ag
 
 If guided setup is available for your account, use it to start the Cloudflare onboarding workflow:
 
+Before you start, make sure you have:
+
+* A Cloudflare user who can sign in through OAuth and approve access to the correct account and zone.
+* Permission to manage Workers and Worker routes for the site. You do not need to enter an API token in LLM Optimizer.
+* A proxied Cloudflare DNS record for the target hostname, with no existing custom Worker or overlapping Worker route.
+
 1. Select **Configuration** > **Brands Management**.
 2. On the **Active Brands** tab, select **Edit** for the brand.
 3. Select **Manage connections**.

@@ -37,6 +37,12 @@ This configuration routes agentic traffic (requests from AI bots and LLM user ag
 
 If guided setup is available for your account, use it to start the Akamai onboarding workflow:
 
+Before you start, make sure you have:
+
+* A customer-owned Akamai EdgeGrid API client with access to the target property and permission to update and activate it.
+* The EdgeGrid credentials for that API client. You enter these credentials in LLM Optimizer for the guided setup; LLM Optimizer does not store them.
+* The Akamai property you want to configure and approval to activate the new property version.
+
 1. Select **Configuration** > **Brands Management**.
 2. On the **Active Brands** tab, select **Edit** for the brand.
 3. Select **Manage connections**.
