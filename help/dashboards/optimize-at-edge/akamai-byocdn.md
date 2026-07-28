@@ -33,6 +33,23 @@ topic_v2:
 
 This configuration routes agentic traffic (requests from AI bots and LLM user agents) to the Edge Optimize backend service (`live.edgeoptimize.net`). Human visitors and SEO bots continue to be served from your origin as usual. To test the configuration, after the setup is complete, look for the header `x-edgeoptimize-request-id` in the response.
 
+## Start onboarding in LLM Optimizer (recommended)
+
+If guided setup is available for your account, use it to start the Akamai onboarding workflow:
+
+1. Select **Configuration** > **Brands Management**.
+2. On the **Active Brands** tab, select **Edit** for the brand.
+3. Select **Manage connections**.
+4. Select the URL to configure, then select **CDN Configuration**.
+5. In **Deploy Optimizations to AI Agents**, select **Enable** if needed, then select **Deploy routing in Akamai**.
+6. Follow the guided steps.
+
+![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
+
+>[!NOTE]
+>
+>Guided setup is available as an early access feature for eligible accounts. If the guided setup option is not available, continue with the manual setup in this guide. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
 **Prerequisites**
 
 Before you set up the Akamai Property Manager rules, ensure you have:
