@@ -50,16 +50,12 @@ There are two ways to configure Akamai for Optimize at Edge:
 
 ### Guided setup in LLM Optimizer
 
-For the guided setup, ensure you have:
-
-* A customer-owned Akamai EdgeGrid API client with access to the target property and permission to update and activate it.
-* The EdgeGrid credentials for that API client. You enter these credentials in LLM Optimizer for the guided setup; LLM Optimizer does not store them.
-* The Akamai property you want to configure and approval to activate the new property version.
-
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
 3. Select **Deploy routing in Akamai (Beta)**.
-4. Follow the guided steps.
+4. Create or use a customer-owned Akamai EdgeGrid API client that can access, update, and activate the target property.
+5. Enter the EdgeGrid credentials in the guided setup. LLM Optimizer uses the credentials for this setup and does not store them.
+6. Select the Akamai property, review the proposed changes, and follow the guided steps to deploy. Obtain approval before activating the new property version.
 
 ![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy.png)
 

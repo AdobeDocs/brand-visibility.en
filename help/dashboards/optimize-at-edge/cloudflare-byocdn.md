@@ -55,16 +55,12 @@ There are two ways to configure Cloudflare for Optimize at Edge:
 
 ### Guided setup in LLM Optimizer
 
-For the guided setup, ensure you have:
-
-* A Cloudflare user who can sign in through OAuth and approve access to the correct account and zone.
-* Permission to manage Workers and Worker routes for the site. You do not need to enter an API token in LLM Optimizer.
-* A proxied Cloudflare DNS record for the target hostname, with no existing custom Worker or overlapping Worker route.
-
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
 3. Select **Deploy routing in Cloudflare**.
-4. Follow the guided steps.
+4. Select **Connect with Cloudflare OAuth**. Sign in with a Cloudflare user who can manage Workers and Worker routes, then approve access to the correct account and zone. You do not need to enter an API token in LLM Optimizer.
+5. Select the Cloudflare zone for the site. Ensure that the target hostname has a proxied DNS record and is not handled by an existing custom Worker or overlapping Worker route.
+6. Follow the guided steps to deploy the dedicated Worker, add the route, and verify the configuration.
 
 ![Deploy routing in Cloudflare from LLM Optimizer](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy.png)
 
