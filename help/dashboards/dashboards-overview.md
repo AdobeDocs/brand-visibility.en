@@ -72,13 +72,13 @@ CARDS
 * ./customer-configuration.md
   {title= Brands management dashboard}
   {image= /help/dashboards/assets/brands-management-card.png}
-  {description= Lets organizations manage brands in Brand Visibility.}
+  {description= Lets organizations manage brands in LLM Optimizer.}
   {target=_blank}
   {cta=Learn more}
 * ./customer-configuration.md
   {title= Prompt library dashboard}
   {image= /help/assets/best-practices/download-prompts1.png}
-  {description= Lets organizations control how the Adobe Brand Visibility operates for their specific needs.}
+  {description= Lets organizations control how the Adobe LLM Optimizer operates for their specific needs.}
   {target=_blank}
   {cta=Learn more}
 -->
@@ -237,7 +237,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Brands management dashboard">Brands management dashboard</a>
                     </p>
-                    <p class="is-size-6">Lets organizations manage brands in Brand Visibility.</p>
+                    <p class="is-size-6">Lets organizations manage brands in LLM Optimizer.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
@@ -260,7 +260,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./customer-configuration.md" target="_blank" rel="referrer" title="Prompt library dashboard">Prompt library dashboard</a>
                     </p>
-                    <p class="is-size-6">Lets organizations control how the Adobe Brand Visibility operates for their specific needs.</p>
+                    <p class="is-size-6">Lets organizations control how the Adobe LLM Optimizer operates for their specific needs.</p>
                 </div>
                 <a href="./customer-configuration.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
