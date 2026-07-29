@@ -53,7 +53,7 @@ As the optimization progresses, Opportunity Workspace automatically updates the 
 * Measuring impact
 * Experiment complete
 
-Once sufficient post-deployment data has been collected, the Impact Measurement Engine measures the optimization results and surfaces key outcomes directly within the strategy, including improvements to metrics such as Content Visibility and Citation Rate.
+Once sufficient post-deployment data has been collected, the Impact Measurement Engine measures the optimization results and surfaces key outcomes directly within the strategy, including improvements to metrics such as Content Visibility and Citation Rate. See [Impact Measurement Engine](/help/dashboards/opportunities/impact-measurement-engine.md) for details on how this measurement works.
 
 ### Create and manage strategies manually
 

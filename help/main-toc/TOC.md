@@ -23,6 +23,7 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
   + Opportunities{#opportunities}
     + [Opportunities Overview](/help/dashboards/opportunities-overview.md)
     + [Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md)
+    + [Impact Measurement Engine](/help/dashboards/opportunities/impact-measurement-engine.md)
     + [Agentic Traffic Errors](/help/dashboards/opportunities/agentic-traffic-errors.md)
     + [Traffic Blocked by robots.txt](/help/dashboards/opportunities/traffic-blocked-by-robots.md)
     + [Recover Content Visibility](/help/dashboards/opportunities/recover-content-visibility.md)
