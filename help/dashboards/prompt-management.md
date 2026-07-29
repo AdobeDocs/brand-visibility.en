@@ -40,6 +40,8 @@ Use Prompt Strategy to:
 * Expand coverage across relevant customer journeys.
 * Build a more comprehensive prompt strategy.
 
+![Prompt Strategy suggestion queue with coverage gap and topic cards, filterable by source](/help/dashboards/assets/prompt-management-suggestions-queue.png)
+
 ### How it works {#prompt-strategy-how-it-works}
 
 Prompt Strategy presents a queue of suggested prompts and topics, curated from several trusted data sources. You can filter the queue by source to focus on one type of suggestion at a time, review the prompts on each recommendation, and then **Track** the ones you want - adding them to your Prompt Library for ongoing monitoring.
@@ -63,69 +65,86 @@ To act on a suggestion, review the prompts or topics on a recommendation and cho
 
 Newly added prompts need to be processed before they begin contributing to Brand Presence - see [Prompt Library](#prompt-library) for details.
 
-### Suggestion Builder (coming soon) {#suggestion-builder}
-
->[!NOTE]
->
->**Coming soon.** A conversational Suggestion Builder will let you describe what you want to focus on for your brand and build a custom set of prompts through a guided chat - then add them to your Prompt Library alongside the other suggestions. This capability is not yet generally available to customers.
-
 ## Prompt Library {#prompt-library}
 
 The Prompt Library is the central workspace for managing the prompts used to measure your organization's Brand Presence. It contains the curated set of prompts your organization actively monitors - the prompts that are run on a recurring basis to measure your brand's visibility across supported AI platforms and to track changes over time.
 
 A well-designed prompt library helps ensure that Brand Presence accurately reflects the topics, customer journeys, and markets that are most important to your business.
 
-Use the Prompt Library to:
+Use Prompt Library to:
 
-* View the prompts used to measure Brand Presence.
-* Organize prompts by topic, category, and market.
-* Add or remove prompts.
-* Upload prompts in bulk.
-* Expand your prompt library using recommendations from Prompt Strategy.
-* Monitor the overall health and coverage of your prompt strategy.
+* Manage the prompts used to measure Brand Presence.
+* Organize prompts for ongoing tracking.
+* Search, filter, import, and export prompts.
+* Monitor the health and coverage of your prompt library.
+* Expand prompt coverage as your business priorities evolve.
+
+Prompt Library is most effective when used alongside AI Visibility and Prompt Strategy. As you identify new topics and add additional prompts, Prompt Library provides increasingly comprehensive coverage of the conversations that matter most to your business.
+
+For the best results:
+
+1. Use **AI Visibility** to identify relevant topics and opportunities.
+1. Use **Prompt Strategy** to discover recommended prompts.
+1. Add selected prompts to your **Prompt Library**.
+1. Use **Brand Presence** to monitor visibility over time.
 
 >[!NOTE]
 >
 >Newly added prompts must be processed before they begin contributing to Brand Presence metrics. Depending on the size of your prompt library, this can take up to 24 hours.
 
-### The prompt table {#the-prompt-table}
+## Prompt Library experiences {#prompt-library-experiences}
 
-Prompts are shown in a table, **grouped by topic**. Expand a topic to see the individual prompts within it. Two tabs organize the library:
+The Prompt Library experience varies depending on your Adobe Brand Visibility edition.
 
-* **Active Prompts** - the prompts currently being tracked for your brand.
-* **Deleted Prompts** - prompts you've removed, kept for reference.
+### Prompt Library {#prompt-library-paid}
 
-Each row shows:
+The Prompt Library experience included with paid Adobe Brand Visibility is powered by Semrush Enterprise AIO and serves as the central workspace for managing the curated set of prompts that continuously measure your Brand Presence.
 
-| Column | What it shows |
-|---|---|
-| **Topic / Prompt** | The topic name (on a topic row) or the prompt text (on a prompt row). |
-| **Origin** | Whether the prompt was added by a person or generated for you from your data. |
-| **Status** | Whether the prompt has finished processing and is contributing to Brand Presence (shown for active prompts). |
-| **Category** | The category the topic belongs to. |
-| **Market** | The market (country/region) the prompt applies to. |
-| **Last modified** | When the prompt was last changed, and by whom. |
+Prompts are displayed in a flat list and organized using:
 
-You can **search** the library and filter by **Category** and **Market**, sort by column, and page through large libraries. The Active and Deleted tabs each have their own search and filters.
+* Category
+* Subcategory
+* Market
+* Language
 
-### Prompt coverage {#prompt-coverage}
-
-At the top of the Prompt Library, a set of coverage tiles gives you an at-a-glance view of the completeness and quality of your prompt library. These insights help you spot gaps in your prompt strategy and keep your Brand Presence measurements based on a representative set of prompts. Each tile shows a status - from healthy, to needs attention, to action required - and opens for more detail.
+Prompt Library includes built-in health indicators to help you evaluate:
 
 * **Branded / Unbranded** - the balance between prompts that mention your brand or products (which protect existing awareness) and prompts that don't (which expand reach to audiences who don't yet know your brand). The tile flags when your branded share drifts outside a healthy range.
 * **Intent coverage** - how well your prompts represent the different customer intents relevant to your business, so your Brand Presence reflects the full customer journey rather than a single stage.
 * **Agentic URL coverage** - how well your prompts cover the pages on your site that AI bots visit most. If those pages aren't represented by any prompt, you can't measure how AI represents your brand on them.
 * **Strategic recommendations** - when recommendations are available, a shortcut to opportunities that can strengthen your library. Opening it takes you to Prompt Strategy to review and add recommended prompts.
 
-### Managing prompts {#managing-prompts}
+You can also:
 
-From the Prompt Library, you can build and maintain your tracked prompts. With edit access, you can:
+* Search and filter prompts.
+* Add prompts for continuous tracking.
+* Import and export prompts.
+* Manage prompts across markets and languages.
 
-* **Add a topic** - create a new topic to group prompts under.
-* **Add a prompt** - add an individual prompt to an existing topic.
-* **Upload a CSV** - import topics and prompts in bulk. Download the template, fill it in with your topics, prompts, categories, and markets, preview the import, then confirm.
-* **Export** - download your current prompt library as a CSV.
-* **Download Prompts Library** - download a curated, industry-specific starter library of relevant topics and prompts. (This is separate from Export, which downloads your own prompts.)
-* **Delete prompts** - remove individual prompts or a topic, or select several and delete them together. Deleted prompts move to the Deleted Prompts tab.
+![Prompt Library flat list view with health indicator tiles, search, filters, and prompt table](/help/dashboards/assets/prompt-management-library-paid.png)
 
-Changes you make are reflected in Brand Presence once prompt processing is complete.
+### Prompt Library (Trial) {#prompt-library-trial}
+
+The Trial experience provides the same core Prompt Library capabilities for managing the prompts used to measure Brand Presence.
+
+In the Trial experience:
+
+* Prompts are organized by **Topics**, with individual prompts nested under each topic.
+* Users create a topic and then add prompts within that topic.
+* Each prompt displays its **Origin** and **Status**.
+
+The remaining Prompt Library capabilities-including health indicators, strategic recommendations, search, filtering, importing, exporting, and adding prompts-are consistent with the paid experience.
+
+![Prompt Library Trial experience with topic-grouped prompts, Active and Deleted Prompts tabs](/help/dashboards/assets/prompt-management-library-trial.png)
+
+## Transitioning from Trial to Prompt Library {#transitioning-trial-to-paid}
+
+When you upgrade from the Trial experience to a paid Adobe Brand Visibility account, the core Prompt Library workflow remains the same. You continue to manage the prompts that measure your Brand Presence, while benefiting from an updated organization model powered by Semrush Enterprise AIO.
+
+The primary differences are summarized below.
+
+| Trial | Paid |
+|---|---|
+| Prompts are organized under **Topics**. | Prompts are displayed in a flat list. |
+| Users create a topic and add prompts beneath it. | Prompts are organized using **Category** and **Subcategory**. |
+| Prompt records display **Origin** and **Status**. | Prompt records include **Market** and **Language**. |
