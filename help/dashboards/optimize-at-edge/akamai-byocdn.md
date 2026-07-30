@@ -1,6 +1,6 @@
 ---
 title: Optimize at Edge - Akamai (BYOCDN)
-description: Learn how to configure Akamai BYOCDN for Optimize at Edge in LLM Optimizer.
+description: Learn how to configure Akamai BYOCDN for Optimize at Edge in Adobe Brand Visibility.
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
@@ -38,26 +38,46 @@ This configuration routes agentic traffic (requests from AI bots and LLM user ag
 Before you set up the Akamai Property Manager rules, ensure you have:
 
 * Access to Akamai Property Manager for your domain.
-* An Edge Optimize API key retrieved from the LLM Optimizer UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* An Edge Optimize API key retrieved from the Adobe Brand Visibility UI. For steps, see [Retrieve your API keys](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) To test staging routing, see [Staging API key](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Setup options
 
 There are two ways to configure Akamai for Optimize at Edge:
 
-* [**Option 1: Guided setup in LLM Optimizer (recommended)**](#option-1-guided-setup-in-llm-optimizer) — Use LLM Optimizer to deploy the routing configuration.
+* [**Option 1: Guided setup in Adobe Brand Visibility (recommended)**](#option-1-guided-setup-in-adobe-brand-visibility) — Use Adobe Brand Visibility to deploy the routing configuration.
 * [**Option 2: Manual setup**](#option-2-manual-setup) — Configure the routing in Akamai Property Manager.
 
-## Option 1: Guided setup in LLM Optimizer
+## Option 1: Guided setup in Adobe Brand Visibility
+
+Guided setup requires an Akamai EdgeGrid API client in your own Akamai account, with **Property Manager (PAPI) — READ-WRITE** access to the target property's group and contract and permission to activate property versions on Akamai Staging and Production. Adobe Brand Visibility uses these credentials only for the setup and does not store them.
+
+### Prepare the Akamai EdgeGrid API client
+
+If you do not already have a suitable API client, create one in Akamai Control Center:
+
+1. Open **Administration > Identity & access**.
+2. On **Users and API Clients**, select **Create API client**.
+3. Select **Myself**, then **Advanced**. Limit the client to **Property Manager (PAPI) — READ-WRITE**, retain only the target group and contract, and confirm permission to activate on Staging and Production.
+4. Create the client, then immediately download or copy the credential file. You need the client secret, API host, access token, and client token. The client secret is shown only once.
+
+![Create an API client in Akamai Identity and Access Management](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![Restrict the API client to Property Manager (PAPI) READ-WRITE](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>Store the credential file in your organization-approved secrets manager. Adobe Brand Visibility does not store these credentials; they remain in your browser session and are cleared when you close the deployment dashboard.
+
+### Deploy the routing configuration
 
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
 3. Select **Deploy routing in Akamai (Beta)**.
-4. Create or use a customer-owned Akamai EdgeGrid API client that can access, update, and activate the target property.
-5. Enter the EdgeGrid credentials in the guided setup. LLM Optimizer uses the credentials for this setup and does not store them.
-6. Select the Akamai property, review the proposed changes, and follow the guided steps to deploy. Obtain approval before activating the new property version.
+4. Paste the EdgeGrid credential file, or enter the client secret, API host, access token, and client token individually, then connect.
+5. Select the Akamai property, review the proposed changes, and follow the guided steps to deploy. Obtain approval before activating the new property version.
 
-![Deploy routing in Akamai from LLM Optimizer](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+![Deploy routing in Akamai from Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
