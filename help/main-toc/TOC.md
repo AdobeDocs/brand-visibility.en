@@ -16,7 +16,10 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
   + [AI Visibility](/help/dashboards/ai-visibility.md)
   + [Prompt Management](/help/dashboards/prompt-management.md)
-  + [Brand Presence](/help/dashboards/brand-presence.md)
+  + Brand Visibility{#brand-visibility}
+    + [Brand Visibility Overview](/help/dashboards/brand-visibility-overview.md)
+    + [Brand Presence (powered by Semrush)](/help/dashboards/brand-presence-semrush.md)
+    + [Brand Presence (Trial)](/help/dashboards/brand-presence-trial.md)
   + [Agentic Traffic](/help/dashboards/agentic-traffic.md)
   + [Referral Traffic](/help/dashboards/referral-traffic.md)
   + [URL Inspector](/help/dashboards/url-inspector.md)
@@ -63,3 +66,4 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
   + [Access control](/help/dashboards/access-control.md)
   + [Adobe Analytics integration](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics integration](/help/dashboards/google-analytics-integration.md)
+  + [Semrush Suggestions](/help/dashboards/semrush-suggestions.md)

@@ -54,8 +54,8 @@ Prompt Strategy draws on four suggestion sources:
 
 | Source | What it suggests |
 |---|---|
-| **Semrush** | Recommendations based on Semrush search and competitor data, organized into strategic categories. |
-| **Google Search Console** | Prompt suggestions based on your Google Search Console data. |
+| [**Semrush**](/help/dashboards/semrush-suggestions.md) | Recommendations based on Semrush search and competitor data, organized into strategic categories. |
+| [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Prompt suggestions based on your Google Search Console data. |
 | **Synthetic Personas** | Prompt sets representing different audience personas. |
 | **Citation Attempt** | Prompts aimed at the pages where you want to earn citations. |
 

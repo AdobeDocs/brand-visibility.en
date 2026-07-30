@@ -107,7 +107,7 @@ Onboard your brand name and domain to begin using Adobe Brand Visibility.
 ![Adobe Brand Visibility domain](/help/overview/assets/domain.png)
 
 >[!NOTE]
->Newly added prompts will not appear in the [Brand Presence Dashboard](/help/dashboards/brand-presence.md) until processing is complete.
+>Newly added prompts will not appear in the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md) until processing is complete.
 
 >[!NOTE]
 >The domain you provided will be used by everyone from your organization and cannot be changed.
@@ -169,7 +169,7 @@ You can add CDN log forwarding information from **Brands Management** as follows
 
 After you provide information for CDN Log Forwarding, you can access the desired dashboard from the navigation section to the left.
 
-* View the [Brand Presence](/help/dashboards/brand-presence.md) dashboard and view your visibility score and track your performance relative to other brands.
+* View the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md) and view your visibility score and track your performance relative to other brands.
 * Explore the [Agentic](/help/dashboards/agentic-traffic.md) and [Referral Traffic](/help/dashboards/referral-traffic.md) dashboards, if CDN log forwarding has been configured.
 * Use [Opportunities](/help/dashboards/opportunities-overview.md) to identify content and technical improvements.
 * Export data and collaborate your team or invite your co-worker to use the product.
