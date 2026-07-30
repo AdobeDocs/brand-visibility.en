@@ -34,7 +34,10 @@ topic_v2:
 
 Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization, designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
->[!NOTE] LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
+
+>[!NOTE]
+>
+>LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
 
 ## Get started with Adobe Brand Visibility
 

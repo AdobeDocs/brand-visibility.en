@@ -38,7 +38,9 @@ This page outlines everything you need to know about Adobe Brand Visibility befo
 * [Who should use Adobe Brand Visibility?](#who-should-use-adobe-brand-visibility)
 * [What can I do with Adobe Brand Visibility?](#what-can-i-do-with-adobe-brand-visibility)
 
->[!NOTE] LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
+>[!NOTE]
+>
+> LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
 
 ## What is Adobe Brand Visibility?
 

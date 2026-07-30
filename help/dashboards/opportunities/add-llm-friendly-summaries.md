@@ -38,7 +38,7 @@ Fixes are applied using [Optimize at Edge](/help/dashboards/optimize-at-edge/ove
 - Serves a pre-rendered HTML snapshot to AI agents.
 - Enriches the page with summaries and/or key points in the HTML they retrieve.
 - Works at the CDN layer (no CMS changes).
-- Is AI-only — no impact on human visitors or SEO bots.
+- Is AI-only - no impact on human visitors or SEO bots.
 - Deploys in minutes and is **fully reversible** from the Adobe Brand Visibility interface.
 
 ## How it works

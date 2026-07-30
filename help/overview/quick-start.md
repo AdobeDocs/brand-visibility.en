@@ -33,7 +33,11 @@ topic_v2:
 
 To get started with Adobe Brand Visibility, complete the onboarding process. Then customize categories, topics, and prompts, configure CDN log forwarding and open the [dashboards](/help/dashboards/dashboards-overview.md) for fuller insights.
 
->[!NOTE] LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
+>[!NOTE]
+>
+>LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
+
+
 
 <!--Where steps differ by layout, use **Customer Configuration (classic experience)** or **Brands Management** / **Prompts Management**, whichever matches your current interface.-->
 
