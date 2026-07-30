@@ -1,6 +1,6 @@
 ---
-title: Brand Presence
-description: Learn how to use the Brand Presence dashboard to understand how your brand is perceived at the level of AI-generated responses.
+title: Brand Presence (Trial)
+description: Learn how to use the Trial experience of the Brand Presence dashboard to understand how your brand is perceived at the level of AI-generated responses.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
@@ -28,6 +28,8 @@ topic_v2:
 # Brand Presence {#brand-presence}
 
 The Brand Presence dashboard provides a detailed overview on how your brand is perceived at the level of AI-generated responses. It shows where, how often, and in what context your brand is mentioned. You can use the dashboard to measure visibility, track citation and explore sentiment trends. The dashboard is divided into several sections, each providing different insights. There are also customizable filters to help you refine the displayed data.
+
+![Brand Presence (Trial) overview with filters, key metrics, market tracking, sentiment analysis, and data insights](/help/dashboards/assets/brand-presence-trial-overview.png)
 
 Navigate to **Brand Presence**. In the brand drop-down list, either select the brand you want to analyze or choose **All Brands** to review visibility across your full brand set.
 

@@ -155,7 +155,7 @@ Key Offsite Channels:
 Best Practices:
 
 * Diversify your offsite footprint.
-* Monitor citations using Adobe Brand Visibility. See [Brand Presence dashboard](/help/dashboards/brand-presence.md).
+* Monitor citations using Adobe Brand Visibility. See [Brand Visibility view](/help/dashboards/brand-visibility-overview.md).
 * Update stale content and seek new inclusion opportunities.
 * Coordinate with PR and social teams.
 * Ensure contributions are unbiased and informative.
@@ -173,14 +173,14 @@ Track these key metrics:
 * **Sentiment:** Whether the mention of your brand is positive, neutral, or negative.
 * **Position:** Where your brand is mentioned in the response (for example, first, middle, or last).
 
-These metrics combine into a **visibility** score, which tells you how strong your brand's presence is in LLM responses. See the [Brand Presence](/help/dashboards/brand-presence.md) board.
+These metrics combine into a **visibility** score, which tells you how strong your brand's presence is in LLM responses. See the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md).
 
 ### Tracking strategy
 
 Here are steps that you can follow to monitor progress:
 
 1. Benchmark your current visibility.
-    * Identify how often and where your brand is mentioned and cited and what the sentiment is in Adobe Brand Visibility. See the [Brand Presence](/help/dashboards/brand-presence.md) dashboard.
+    * Identify how often and where your brand is mentioned and cited and what the sentiment is in Adobe Brand Visibility. See the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md).
     * Analyze prompts where your brand appears and where it doesn't.
     * Compare visibility against others including competitors (in **Others Tracking** in the [Customer Configuration dashboard](/help/dashboards/customer-configuration.md)).
     * Review visibility on user-generated platforms like Reddit, Quora, and Wikipedia. Segment by platform (ChatGPT, Google AI mode, and so on)

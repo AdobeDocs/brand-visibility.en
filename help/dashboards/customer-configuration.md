@@ -63,9 +63,9 @@ If you are on the [Brand Centric experience](/help/overview/quick-start.md#brand
 
 ## Prompts {#prompts-brand}
 
-From the **Prompts** tab, you can review, manage and customize prompts. You can upload a [Brand Presence analysis](/help/dashboards/brand-presence.md) .csv and the list will be populated with prompts and topics from that analysis or [Download a Prompts library](/help/overview/best-practices-topics-prompts.md) created by Adobe. You can also delete, modify and add topics and their associated prompts as needed.
+From the **Prompts** tab, you can review, manage and customize prompts. You can upload a [Brand Presence analysis](/help/dashboards/brand-visibility-overview.md) .csv and the list will be populated with prompts and topics from that analysis or [Download a Prompts library](/help/overview/best-practices-topics-prompts.md) created by Adobe. You can also delete, modify and add topics and their associated prompts as needed.
 
-To import a data insights .csv file, you first need to export a file from the Brand Presence dashboard. See the [data insights](/help/dashboards/brand-presence.md#data-insights) section to learn how to do that. Once you have the file:
+To import a data insights .csv file, you first need to export a file from the Brand Presence dashboard. See the [data insights](/help/dashboards/brand-visibility-overview.md#data-insights) section to learn how to do that. Once you have the file:
 
 1. On the dashboard, click **Upload CSV**.
 2. On the Import Data Insights window, drag and drop or manually choose the file.
