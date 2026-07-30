@@ -1,6 +1,6 @@
 ---
 title: Adobe Brand Visibility
-description: Boost your brand with Adobe Brand Visibility. Track mentions, uncover insights, and dominate AI-driven search. Take control of your visibility - start optimizing now!
+description: Boost your brand with Adobe Brand Visibility (formerly LLM Optimizer). Track mentions, uncover insights, and win AI-driven search. Start optimizing today!
 autotag-review: '2026-07-15T17:53:08.251Z'
 TQID: 'https://experienceleague.adobe.com/75QCJ6I-rVCzPHJgzuRrgSC8EG-zwyx7TgAEoADZVqQ'
 product_v2:
@@ -34,20 +34,22 @@ topic_v2:
 
 Adobe Brand Visibility is a generative AI-first application for Generative Engine Optimization, designed to help brands enhance their visibility, accuracy, and influence in AI-driven search environments. It provides insights into brand presence in AI-generated answers, offers prescriptive content recommendations, and automates optimization fixes.
 
+>[!NOTE] LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
+
 ## Get started with Adobe Brand Visibility
 
 <!--
 CARDS
 
 * ./overview/overview.md
-  {title= LLM Optimizer overview}
+  {title= Adobe Brand Visibility overview}
   {image= /help/assets/overview/llm-overview-card.png}
-  {description= Learn about how Adobe LLM Optimizer boosts brand visibility in AI-driven search.}
+  {description= Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search.}
   {target=_blank}
   {cta=Learn more}
 * ./overview/quick-start.md
   {title= Quickstart guide}
-  {description= Learn how to quickly get up and running with the LLM Optimizer.}
+  {description= Learn how to quickly get up and running with Adobe Brand Visibility.}
   {image= /help/assets/overview/agentic-traffic-card.png}
   {target=_blank}
   {cta=Learn more}

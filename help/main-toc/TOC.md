@@ -9,6 +9,7 @@ nudge: prod
 
 + [Adobe Brand Visibility](/help/home.md)
 + Adobe Brand Visibility Essentials{#essentials}
+  + [What's New in Adobe Brand Visibility](/help/overview/whats-new.md)
   + [Adobe Brand Visibility Overview](/help/overview/overview.md)
   + [Quickstart](/help/overview/quick-start.md)
   + [Best Practices](/help/tutorials/best-practices.md)

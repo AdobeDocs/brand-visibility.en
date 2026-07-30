@@ -1,6 +1,6 @@
 ---
 title: Dashboards Overview
-description: This article describes each of the dashboards in Adobe Brand Visibility. Click each link to learn more Adobe Brand Visibility functionality.
+description: This article describes each of the dashboards in Adobe Brand Visibility (formerly LLM Optimizer). Click each link to learn more about functionality.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
@@ -28,13 +28,25 @@ topic_v2:
 
 Welcome to the Dashboards overview. The dashboards in Adobe Brand Visibility help marketers track brand visibility and sentiment across AI search platforms, identify optimization opportunities, and implement prescriptive changes to improve citations and performance.
 
-Key views include the Overview, Brand Presence, Agentic and Referral Traffic, URL Inspector, Opportunities, Collaboration, and Customer Configuration.
+Key views include the Overview, Brand Visibility, Agentic and Referral Traffic, URL Inspector, Opportunities, Collaboration, and Customer Configuration.
 
 <!--
 CARDS
 
-* ./brand-presence.md
-  {title= Brand presence dashboard}
+* ./ai-visibility.md
+  {title= Prompts Research and Market Comparison dashboards}
+  {image= /help/assets/overview/brand-presence-card1.png}
+  {description= Description.}
+  {target=_blank}
+  {cta=Learn more}
+* ./brand-presence-semrush.md
+  {title= Brand presence dashboard (paid customers)}
+  {image= /help/assets/overview/brand-presence-card1.png}
+  {description= Tracks how your brand appears across LLM search platforms, including sentiment analysis and benchmarking other brands.}
+  {target=_blank}
+  {cta=Learn more}
+* ./brand-presence-trial.md
+  {title= Brand presence dashboard (trial customers)}
   {image= /help/assets/overview/brand-presence-card1.png}
   {description= Tracks how your brand appears across LLM search platforms, including sentiment analysis and benchmarking other brands.}
   {target=_blank}
