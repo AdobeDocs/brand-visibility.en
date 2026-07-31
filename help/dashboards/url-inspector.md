@@ -29,7 +29,7 @@ The URL Inspector helps you analyze how specific pages on your domain are perfor
 
 ![URL Inspector](/help/dashboards/assets/url-insp.png)
 
-![URL Inspector — site selector (Brand Centric experience)](/help/assets/brand-centric-experience/url-inspector-dashboard.png)
+<!--![URL Inspector — site selector (Brand Centric experience)](/help/assets/brand-centric-experience/url-inspector-dashboard.png)-->
 
 ## Filters
 
@@ -60,7 +60,7 @@ Trend indicators for each overview metric show how these values are changing ove
 
 The cited URLs view lists all URLs from your brand that have been cited in AI-generated answers, with supporting metrics. Both tables have a search field for quick access to topics and you can customize which metrics are displayed by clicking the **Configure Columns** button. Also, you can use the **Export** option to download the table .csv and share the insights with your team or include the table in executive reporting.
 
-![Cited URLs](/help/dashboards/assets/cited-urls.png)
+<!--![Cited URLs](/help/dashboards/assets/cited-urls.png)-->
 
 The following metrics are provided:
 
@@ -76,7 +76,7 @@ The following metrics are provided:
 
 The trending URLs competing for citations view, highlights external URLs that are currently cited in answers relevant to your brand, measuring who is winning citations in your space. The data table has a search field for quick access to specific URLs. Also, you can use the **Export** option to download the table .csv and share the insights with your team or include the table in executive reporting.
 
-![Trending URLs competing for Citations](/help/dashboards/assets/trend-url.png)
+<!--![Trending URLs competing for Citations](/help/dashboards/assets/trend-url.png)-->
 
 The following metrics are provided:
 

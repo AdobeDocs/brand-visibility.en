@@ -1,6 +1,6 @@
 ---
 title: Prompt Management
-description: In Brand Visibility (formerly LLM Optimizer), learn how to use Prompt Management to define, organize and maintain the prompts used to measure your brand's visibility across AI platforms.
+description: In Adobe Brand Visibility (formerly LLM Optimizer), learn how to use Prompt Management to define, organize and maintain the prompts used to measure your brand's visibility across AI platforms.
 ---
 
 # Prompt Management {#prompt-management}
