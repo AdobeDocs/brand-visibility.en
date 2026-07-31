@@ -46,31 +46,31 @@ CARDS
 
 * ./overview/overview.md
   {title= Adobe Brand Visibility overview}
-  {image= /help/assets/overview/llm-overview-card.png}
+  {image= /help/assets/overview/abv-overview.png}
   {description= Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search.}
   {target=_blank}
   {cta=Learn more}
 * ./overview/quick-start.md
   {title= Quickstart guide}
   {description= Learn how to quickly get up and running with Adobe Brand Visibility.}
-  {image= /help/assets/overview/agentic-traffic-card.png}
+  {image= /help/assets/overview/abv-agentic-traffic.png}
   {target=_blank}
   {cta=Learn more}
-* ./dashboards/dashboards-overview.md
-  {title= Dashboards overview}
-  {image= /help/assets/overview/brand-presence-card.png}
-  {description= Learn how to get insights and get recommendations for your site with dashboards.}
+* ./overview/whats-new.md
+  {title= What's new in Adobe Brand Visibility}
+  {image= /help/assets/overview/abv-brand-presence-share-of-voice.png}
+  {description= Here's how LLM Optimizer has evolved in Adobe Brand Visibility.}
   {target=_blank}
   {cta=Learn more}
 -->
 <!-- START CARDS HTML - DO NOT MODIFY BY HAND -->
 <div class="columns">
-    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="LLM Optimizer overview">
+    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Adobe Brand Visibility overview">
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./overview/overview.md" title="LLM Optimizer overview" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/llm-overview-card.png" alt="LLM Optimizer overview"
+                    <a href="./overview/overview.md" title="Adobe Brand Visibility overview" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-overview.png" alt="Adobe Brand Visibility overview"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -78,9 +78,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./overview/overview.md" target="_blank" rel="referrer" title="LLM Optimizer overview">LLM Optimizer overview</a>
+                        <a href="./overview/overview.md" target="_blank" rel="referrer" title="Adobe Brand Visibility overview">Adobe Brand Visibility overview</a>
                     </p>
-                    <p class="is-size-6">Learn about how Adobe LLM Optimizer boosts brand visibility in AI-driven search.</p>
+                    <p class="is-size-6">Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search.</p>
                 </div>
                 <a href="./overview/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
@@ -93,7 +93,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./overview/quick-start.md" title="Quickstart guide" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/agentic-traffic-card.png" alt="Quickstart guide"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-agentic-traffic.png" alt="Quickstart guide"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -103,9 +103,108 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./overview/quick-start.md" target="_blank" rel="referrer" title="Quickstart guide">Quickstart guide</a>
                     </p>
-                    <p class="is-size-6">Learn how to quickly get up and running with the LLM Optimizer.</p>
+                    <p class="is-size-6">Learn how to quickly get up and running with Adobe Brand Visibility.</p>
                 </div>
                 <a href="./overview/quick-start.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="What's new in Adobe Brand Visibility">
+        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
+            <div class="card-image">
+                <figure class="image x-is-16by9">
+                    <a href="./overview/whats-new.md" title="What's new in Adobe Brand Visibility" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice.png" alt="What's new in Adobe Brand Visibility"
+                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
+                    </a>
+                </figure>
+            </div>
+            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
+                <div class="top-card-content">
+                    <p class="headline is-size-6 has-text-weight-bold">
+                        <a href="./overview/whats-new.md" target="_blank" rel="referrer" title="What's new in Adobe Brand Visibility">What's new in Adobe Brand Visibility</a>
+                    </p>
+                    <p class="is-size-6">Here's how LLM Optimizer has evolved in Adobe Brand Visibility.</p>
+                </div>
+                <a href="./overview/whats-new.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
+
+## Learn more about Adobe Brand Visibility
+
+<!--
+CARDS
+
+* ./overview/best-practices-topics-prompts.md
+  {title= Best practices for setting up categories, topics, prompts, and tracking other brands}
+  {description= Learn how to configure Adobe Brand Visibility for tailored brand monitoring and strategic content analysis.}
+  {image= /help/assets/best-practices/abv-add-topic.png}
+  {target=_blank}
+  {cta=Learn more}
+* ./tutorials/best-practices.md
+  {title= Best practices for LLM optimization using Adobe Brand Visibility}
+  {image= /help/assets/best-practices/abv-new-category.png}
+  {description= Learn how Adobe Brand Visibility can help you drive brand authority in AI search and discovery.}
+  {target=_blank}
+  {cta=Learn more}
+* ./dashboards/dashboards-overview.md
+  {title= Dashboards overview}
+  {image= /help/assets/overview/abv-brand-presence-share-of-voice.png}
+  {description= Learn how to get insights and get recommendations for your site with dashboards.}
+  {target=_blank}
+  {cta=Learn more}
+
+-->
+<!-- START CARDS HTML - DO NOT MODIFY BY HAND -->
+<div class="columns">
+    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Best practices for setting up categories, topics, prompts, and tracking other brands">
+        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
+            <div class="card-image">
+                <figure class="image x-is-16by9">
+                    <a href="./overview/best-practices-topics-prompts.md" title="Best practices for setting up categories, topics, prompts, and tracking other brands" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-add-topic.png" alt="Best practices for setting up categories, topics, prompts, and tracking other brands"
+                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
+                    </a>
+                </figure>
+            </div>
+            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
+                <div class="top-card-content">
+                    <p class="headline is-size-6 has-text-weight-bold">
+                        <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" title="Best practices for setting up categories, topics, prompts, and tracking other brands">Best practices for setting up categories, topics, prompts, and tracking other brands</a>
+                    </p>
+                    <p class="is-size-6">Learn how to configure Adobe Brand Visibility for tailored brand monitoring and strategic content analysis.</p>
+                </div>
+                <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
+                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Best practices for LLM optimization using Adobe Brand Visibility">
+        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
+            <div class="card-image">
+                <figure class="image x-is-16by9">
+                    <a href="./tutorials/best-practices.md" title="Best practices for LLM optimization using Adobe Brand Visibility" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/best-practices/abv-new-category.png" alt="Best practices for LLM optimization using Adobe Brand Visibility"
+                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
+                    </a>
+                </figure>
+            </div>
+            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
+                <div class="top-card-content">
+                    <p class="headline is-size-6 has-text-weight-bold">
+                        <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="Best practices for LLM optimization using Adobe Brand Visibility">Best practices for LLM optimization using Adobe Brand Visibility</a>
+                    </p>
+                    <p class="is-size-6">Learn how Adobe Brand Visibility can help you drive brand authority in AI search and discovery.</p>
+                </div>
+                <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
                 </a>
             </div>
@@ -116,7 +215,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./dashboards/dashboards-overview.md" title="Dashboards overview" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/brand-presence-card.png" alt="Dashboards overview"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice.png" alt="Dashboards overview"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -137,116 +236,17 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Learn more about Adobe Brand Visibility
-
-<!--
-CARDS
-
-* ./overview/best-practices-topics-prompts.md
-  {title= Best practices for setting up categories, topics, prompts, and tracking other brands}
-  {description= Learn how to configure LLM Optimizer for tailored brand monitoring and strategic content analysis.}
-  {image= /help/assets/best-practices/add-new-topic1.png}
-  {target=_blank}
-  {cta=Learn more}
-* ./tutorials/best-practices.md
-  {title= Best practices for LLM optimization using Adobe LLM Optimizer}
-  {image= /help/assets/best-practices/create-category1.png}
-  {description= Learn how LLM Optimizer can help you drive brand authority in AI search and discovery.}
-  {target=_blank}
-  {cta=Learn more}
-* https://business.adobe.com/products/llm-optimizer.html
-  {title = Explore the capabilities of the Adobe LLM Optimizer}
-  {image = /help/assets/overview/business-adobe.png}
-  {target=_blank}
-  {cta=Learn more}
-
--->
-<!-- START CARDS HTML - DO NOT MODIFY BY HAND -->
-<div class="columns">
-    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Best practices for setting up categories, topics, prompts, and tracking other brands">
-        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
-            <div class="card-image">
-                <figure class="image x-is-16by9">
-                    <a href="./overview/best-practices-topics-prompts.md" title="Best practices for setting up categories, topics, prompts, and tracking other brands" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/best-practices/add-new-topic1.png" alt="Best practices for setting up categories, topics, prompts, and tracking other brands"
-                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
-                    </a>
-                </figure>
-            </div>
-            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
-                <div class="top-card-content">
-                    <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" title="Best practices for setting up categories, topics, prompts, and tracking other brands">Best practices for setting up categories, topics, prompts, and tracking other brands</a>
-                    </p>
-                    <p class="is-size-6">Learn how to configure LLM Optimizer for tailored brand monitoring and strategic content analysis.</p>
-                </div>
-                <a href="./overview/best-practices-topics-prompts.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
-                </a>
-            </div>
-        </div>
-    </div>
-    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Best practices for LLM optimization using Adobe LLM Optimizer">
-        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
-            <div class="card-image">
-                <figure class="image x-is-16by9">
-                    <a href="./tutorials/best-practices.md" title="Best practices for LLM optimization using Adobe LLM Optimizer" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/best-practices/create-category1.png" alt="Best practices for LLM optimization using Adobe LLM Optimizer"
-                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
-                    </a>
-                </figure>
-            </div>
-            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
-                <div class="top-card-content">
-                    <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" title="Best practices for LLM optimization using Adobe LLM Optimizer">Best practices for LLM optimization using Adobe LLM Optimizer</a>
-                    </p>
-                    <p class="is-size-6">Learn how LLM Optimizer can help you drive brand authority in AI search and discovery.</p>
-                </div>
-                <a href="./tutorials/best-practices.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
-                </a>
-            </div>
-        </div>
-    </div>
-    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Explore the capabilities of the Adobe LLM Optimizer">
-        <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
-            <div class="card-image">
-                <figure class="image x-is-16by9">
-                    <a href="https://business.adobe.com/products/llm-optimizer.html" title="Explore the capabilities of the Adobe LLM Optimizer" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/business-adobe.png" alt="Explore the capabilities of the Adobe LLM Optimizer"
-                             style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
-                    </a>
-                </figure>
-            </div>
-            <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
-                <div class="top-card-content">
-                    <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://business.adobe.com/products/llm-optimizer.html" target="_blank" rel="referrer" title="Explore the capabilities of the Adobe LLM Optimizer">Explore the capabilities of the Adobe LLM Optimizer</a>
-                    </p>
-                    <p class="is-size-6">Shape your brand's presence in AI search results with Adobe LLM Optimizer. Gain GEO insights, boost visibility across LLMs, and drive measurable traffic growth.</p>
-                </div>
-                <a href="https://business.adobe.com/products/llm-optimizer.html" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
-                    <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
-                </a>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
-
-## Optimize at Edge
+## Optimize at Edge and AI Visibility
 
 <!--
 CARDS
 
 * ./dashboards/optimize-at-edge/overview.md
   {title= Optimize at Edge}
-  {image= /help/assets/overview/optimize-on-edge-card.png}
-  {description= Learn how to deliver optimizations in LLM Optimizer without any authoring changes required.}
+  {image= /help/assets/overview/abv-optimize-on-edge.png}
+  {description= Learn how to deliver optimizations in Adobe Brand Visibility without any authoring changes required.}
   {target=_blank}
   {cta=Learn more}
-
 -->
 <!-- START CARDS HTML - DO NOT MODIFY BY HAND -->
 <div class="columns">
@@ -255,7 +255,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./dashboards/optimize-at-edge/overview.md" title="Optimize at Edge" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/optimize-on-edge-card.png" alt="Optimize at Edge"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-optimize-on-edge.png" alt="Optimize at Edge"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -265,7 +265,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" title="Optimize at Edge">Optimize at Edge</a>
                     </p>
-                    <p class="is-size-6">Learn how to deliver optimizations in LLM Optimizer without any authoring changes required.</p>
+                    <p class="is-size-6">Learn how to deliver optimizations in Adobe Brand Visibility without any authoring changes required.</p>
                 </div>
                 <a href="./dashboards/optimize-at-edge/overview.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
