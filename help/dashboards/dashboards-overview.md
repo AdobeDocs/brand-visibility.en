@@ -42,7 +42,7 @@ CARDS
 * ./prompt-management.md
   {title= Prompt Management dashboards}
   {image= /help/assets/overview/abv-prompt-strategy.png}
-  {description= The Prompt Strategy dashboard recommends the prompts that matter most and Prompt Library lets you manage your prompts.}
+  {description= The Prompt Strategy dashboard recommends prompts and Prompt Library dashboard lets you manage your prompts.}
   {target=_blank}
   {cta=Learn more}
 * ./brand-visibility-overview.md
@@ -77,7 +77,7 @@ CARDS
   {cta=Learn more}
 * ./collaboration.md
   {title= Collaboration dashboard}
-  {image= /help/assets/overview/cabv-collaboration.png}
+  {image= /help/assets/overview/abv-collaboration.png}
   {description= Lets you enable cross-functional teamwork by allowing you to invite colleagues into a shared workspace.}
   {target=_blank}
   {cta=Learn more}
@@ -128,7 +128,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./prompt-management.md" target="_blank" rel="referrer" title="Prompt Management dashboards">Prompt Management dashboards</a>
                     </p>
-                    <p class="is-size-6">The Prompt Strategy dashboard recommends the prompts that matter most and Prompt Library lets you manage your prompts.</p>
+                    <p class="is-size-6">The Prompt Strategy dashboard recommends prompts and Prompt Library dashboard lets you manage your prompts.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
@@ -256,7 +256,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./collaboration.md" title="Collaboration dashboard" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/cabv-collaboration.png" alt="Collaboration dashboard"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-collaboration.png" alt="Collaboration dashboard"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
