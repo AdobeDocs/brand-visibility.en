@@ -1,6 +1,6 @@
 ---
 title: Dashboards Overview
-description: This article describes each of the dashboards in Adobe Brand Visibility (formerly LLM Optimizer). Click each link to learn more about functionality.
+description: This article describes each of the dashboards in Adobe Brand Visibility (formerly LLM Optimizer). Click each link to learn more about their functionality.
 feature: Onboarding
 autotag-review: '2026-07-15T17:49:14.691Z'
 TQID: 'https://experienceleague.adobe.com/tF7WvqcuYsu--kShNo215zbbVg1fFQg-TXLH-YHQw0c'
