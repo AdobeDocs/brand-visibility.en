@@ -81,12 +81,11 @@ After you select the desired filter, click **Apply Filters** to apply the select
 
 The dashboard highlights the overall referral performance by displaying key metrics including:
 
-* **Total Referral Traffic** - The total referral traffic from all sources.
-* **Referral Traffic from LLM's** - The total referral traffic from LLM's.
+* **Referral Traffic from LLM's** - The total traffic from human users who clicked citation links in AI-generated answers.
 * **Consent rate** -  The percentage of visitors who accept a consent prompt.
 * **Bounce rate** - The percentage of sessions from referral sources that had no engagement event.
 
-![Referral Page](/help/dashboards/assets/referral-traffic.png)
+<!--[Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
 Besides the overall performance metrics presented above, there are three additional panels showing the traffic distribution across different markets, referral sources and page intent categories <!-- the **Top Regions** panel breaks down traffic by geography. Meanwhile, the **Top Referral Sources** panel shows the platforms driving the most visits. Trend indicators for the metrics show how these values are changing over time compared to the previous period.-->
 

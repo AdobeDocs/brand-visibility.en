@@ -41,13 +41,12 @@ This guide explains how to forward CDN logs from Imperva to Adobe's S3 bucket fo
 
 On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
 
-1. Go to **Configuration**.
+1. Go to **Brands Management**.
 
-   ![Configuration button](/help/overview/assets/log-forwarding/common/config-button.png)
+1. Click the **CDN** label.
 
-1. Click the **CDN Configuration** tab.
+   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
-   ![CDN Configuration tab](/help/overview/assets/log-forwarding/common/cdn-config-tab.png)
 1. Click **Get Started**.
 1. Next to **Activate AI Traffic Insights**, click **Configure**.
 

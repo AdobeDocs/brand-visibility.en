@@ -43,8 +43,8 @@ This page details the following:
 
 * [Filters](#filters)
 * [Overview Metrics](##key-metrics)
-* [Others Comparison](##others-comparison)
-* [Sentiment Trend](#sentiment-trend)
+* [Market Tracking](##market-tracking)
+* [Sentiment Analysis](##sentiment-analysis)
 * [Data Insights](#data-insights)
 
 ## Filters {#filters}
@@ -81,19 +81,19 @@ This metric represents the number of times your site was referenced as a source.
 
 Trend indicators for each key metric show how these values are changing over time compared to the previous period.
 
-## Others Comparison {#others-comparison}
+## Market Tracking {#market-tracking}
 
-In the others comparison section you can select up to five other brands and compare their mentions and citations against your brand. This way, you can view and benchmark your performance relative to other brands.
+In the Market Tracking section you can select up to five other brands and compare their mentions and citations against your brand. This way, you can view and benchmark your performance relative to other brands.
 
-![Others Comparison](/help/dashboards/assets/other-comparison.png)
+![Market Tracking](/help/dashboards/assets/other-comparison.png)
 
 The other brands are selected from the drop-down list and the charts are updated when you click **Apply Filters**. The charts display weekly brand mentions and weekly brand citations side by side. You can also hover the mouse along the chart to see the data evolution across the weekly time frame.
 
-## Sentiment Trend Analysis {#sentiment-trend}
+## Sentiment Analysis {#sentiment-analysis}
 
-In the sentiment trend analysis section you can track how your brand is perceived in the sampled AI answers. The sentiment trend metric can be either positive, neutral or negative. For example, it can be positive if answers highlight product quality or negative if they mention poor service. The trend chart shows the shifts in brand perception week over week. This section is populated only after your brand is mentioned.
+In the Sentiment Analysis section you can track how your brand is perceived in the sampled AI answers. The sentiment metric can be either positive, neutral or negative. For example, it can be positive if answers highlight product quality or negative if they mention poor service. The trend chart shows the shifts in brand perception week over week. This section is populated only after your brand is mentioned.
 
-![Sentiment Trend](/help/dashboards/assets/sentiment-trend.png)
+![Sentiment Analysis](/help/dashboards/assets/sentiment-trend.png)
 
 ## Data Insights and Share of Voice {#data-insights}
 

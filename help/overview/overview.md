@@ -1,6 +1,6 @@
 ---
 title: Adobe Brand Visibility Overview
-description: Learn about how Adobe Brand Visibility boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
+description: Learn about how Adobe Brand Visibility (formerly LLM Optimizer) boosts brand visibility in AI-driven search. Track mentions, citations, and insights. Start optimizing today for better engagement and influence.
 feature: Onboarding
 autotag-review: '2026-07-15T18:10:25.350Z'
 TQID: 'https://experienceleague.adobe.com/C-54mDBaDgmIWPOrLhkeUHlK1cXMbX0kRNrJZTC--4c'

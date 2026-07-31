@@ -1,6 +1,6 @@
 ---
 title: Prompt Management
-description: Learn how to use Prompt Management to define, organize, and maintain the prompts used to measure your brand's visibility across AI platforms.
+description: In Adobe Brand Visibility (formerly LLM Optimizer), learn how to use Prompt Management to define, organize and maintain the prompts used to measure your brand's visibility across AI platforms.
 ---
 
 # Prompt Management {#prompt-management}
@@ -11,7 +11,7 @@ Prompt Management enables you to build a comprehensive prompt strategy, discover
 
 It is where you move from discovering opportunities to actively tracking them: you review suggested prompts and topics, then add the ones that matter into the prompt library that LLM Optimizer runs on a recurring basis to measure your brand's visibility over time. Unlike AI Visibility - which gives immediate insights from Semrush Enterprise AIO's shared AI prompt database - Prompt Management is about the curated set of prompts your organization actively monitors.
 
-## Use Prompt Management to: {#use-prompt-management-to}
+Use Prompt Management to: {#use-prompt-management-to}
 
 * Identify topics and conversations relevant to your business.
 * Discover opportunities to expand prompt coverage.
@@ -50,7 +50,7 @@ Suggestions are grouped by the source they came from. Semrush suggestions are ad
 
 ### Suggestion sources {#suggestion-sources}
 
-Prompt Strategy draws on four suggestion sources:
+Prompt Strategy draws on four suggestion sources (click each source source for more details):
 
 | Source | What it suggests |
 |---|---|
@@ -61,7 +61,7 @@ Prompt Strategy draws on four suggestion sources:
 
 ### Adding suggestions to your library {#adding-suggestions}
 
-To act on a suggestion, review the prompts or topics on a recommendation and choose **Track**. You can select specific prompts to add, or Track the whole recommendation at once. A confirmation dialog then adds the selected prompts to your Prompt Library.
+To act on a suggestion, review the prompts or topics on a recommendation and choose **Track**. You can select specific prompts to add or Track the whole recommendation all at once. A confirmation dialog then adds the selected prompts to your Prompt Library.
 
 Newly added prompts need to be processed before they begin contributing to Brand Presence - see [Prompt Library](#prompt-library) for details.
 
