@@ -97,7 +97,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## Referral Sources Details and URL Performance Analysis {#traffic-details}
 
-The Referral Sources Details and URL Performance Analysis tables help you evaluate both traffic volume and quality. Click on each tab below for more details:
+The Referral Sources Details and URL Performance Analysis tables help you evaluate both traffic volume and quality. Click on each tab for more details:
 
 ![Referral Traffic Details](/help/dashboards/assets/traffic-details.png)
 
