@@ -34,7 +34,7 @@ Key views include AI Visibility, Prompt Management, Brand Visibility, Agentic an
 CARDS
 
 * ./ai-visibility.md
-  {title= Prompt Research and Market Comparison dashboards}
+  {title= AI visibility dashboards}
   {image= /help/assets/overview/abv-visibility-overview.png}
   {description= AI visibility, powered by Semrush, gives you an instant baseline and lets you see the real demand around your brand.}
   {target=_blank}
@@ -42,7 +42,7 @@ CARDS
 * ./prompt-management.md
   {title= Prompt Management dashboards}
   {image= /help/assets/overview/abv-prompt-strategy.png}
-  {description= The Prompt Strategy dashboard recommends the prompts that matter most and Prompt Library lets you manage your prompts.}
+  {description= The Prompt Strategy dashboard recommends prompts and Prompt Library dashboard lets you manage your prompts.}
   {target=_blank}
   {cta=Learn more}
 * ./brand-visibility-overview.md
@@ -77,7 +77,7 @@ CARDS
   {cta=Learn more}
 * ./collaboration.md
   {title= Collaboration dashboard}
-  {image= /help/assets/overview/cabv-collaboration.png}
+  {image= /help/assets/overview/abv-collaboration.png}
   {description= Lets you enable cross-functional teamwork by allowing you to invite colleagues into a shared workspace.}
   {target=_blank}
   {cta=Learn more}
@@ -90,12 +90,12 @@ CARDS
 -->
 <!-- START CARDS HTML - DO NOT MODIFY BY HAND -->
 <div class="columns">
-    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="Prompt Research and Market Comparison dashboards">
+    <div class="column is-half-tablet is-half-desktop is-one-third-widescreen" aria-label="AI visibility dashboards">
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./ai-visibility.md" title="Prompt Research and Market Comparison dashboards" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="Prompt Research and Market Comparison dashboards"
+                    <a href="./ai-visibility.md" title="AI visibility dashboards" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-visibility-overview.png" alt="AI visibility dashboards"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -103,7 +103,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="Prompt Research and Market Comparison dashboards">Prompt Research and Market Comparison dashboards</a>
+                        <a href="./ai-visibility.md" target="_blank" rel="referrer" title="AI visibility dashboards">AI visibility dashboards</a>
                     </p>
                     <p class="is-size-6">AI visibility, powered by Semrush, gives you an instant baseline and lets you see the real demand around your brand.</p>
                 </div>
@@ -128,7 +128,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./prompt-management.md" target="_blank" rel="referrer" title="Prompt Management dashboards">Prompt Management dashboards</a>
                     </p>
-                    <p class="is-size-6">The Prompt Strategy dashboard recommends the prompts that matter most and Prompt Library lets you manage your prompts.</p>
+                    <p class="is-size-6">The Prompt Strategy dashboard recommends prompts and Prompt Library dashboard lets you manage your prompts.</p>
                 </div>
                 <a href="./prompt-management.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Learn more</span>
@@ -256,7 +256,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./collaboration.md" title="Collaboration dashboard" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/cabv-collaboration.png" alt="Collaboration dashboard"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-collaboration.png" alt="Collaboration dashboard"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
