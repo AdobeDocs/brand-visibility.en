@@ -42,6 +42,7 @@ nudge: prod
     + [Cited Sentiment Analysis](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Enrich Product Catalog](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md)
+  + [Brands Management](/help/dashboards/brands-management.md)
   + [Customer Configuration](/help/dashboards/customer-configuration.md)
   + [Collaboration](/help/dashboards/collaboration.md)
 + BYOCDN Log Forwarding{#log-forwarding}
