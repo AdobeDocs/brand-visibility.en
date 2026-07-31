@@ -47,7 +47,7 @@ CARDS
   {cta=Learn more}
 * ./brand-visibility-overview.md
   {title= Brand visibility dashboards}
-  {image= /help/assets/overview/abv-brand-presence-share-of-voice3.png}
+  {image= /help/assets/overview/abv-brand-presence-share-of-voice16by9.png}
   {description= Tracks how your brand appears across LLM search platforms, including sentiment analysis and benchmarking other brands.}
   {target=_blank}
   {cta=Learn more}
@@ -141,7 +141,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./brand-visibility-overview.md" title="Brand visibility dashboards" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice3.png" alt="Brand visibility dashboards"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Brand visibility dashboards"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
