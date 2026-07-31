@@ -5,36 +5,36 @@ description: Learn how to use the AI Visibility dashboard to benchmark how your 
 
 # AI Visibility {#ai-visibility}
 
-AI Visibility helps you understand how brands appear across AI-powered search and discovery experiences. As more people rely on AI assistants and AI-generated search results to research, compare, and decide, the way your brand shows up in those answers has become a distinct, measurable channel - separate from traditional organic search rankings. AI Visibility gives you a clear window into that channel.
+AI Visibility helps you understand how brands appear across AI-powered search and discovery experiences. As more people rely on AI assistants and AI-generated search results to research, compare and decide, the way your brand shows up in those answers has become a distinct, measurable channel - separate from traditional organic search rankings. AI Visibility gives you a clear window into that channel.
 
-Powered by Semrush Enterprise AIO, AI Visibility uses Semrush's AI data set, including a database of more than 289M prompts, to provide immediate insight into how brands are represented in AI-generated responses. This allows you to evaluate visibility, discover relevant prompts and topics, and compare performance across brands without first configuring a custom prompt strategy. There is nothing to set up: you get a baseline the moment you open the section, and you can later promote the most relevant topics and prompts into your own monitored prompt set.
+Powered by Semrush Enterprise AIO, AI Visibility uses Semrush's AI data set, including a database of more than 289M prompts, to provide immediate insight into how brands are represented in AI-generated responses. This allows you to evaluate visibility, discover relevant prompts and topics, and compare performance across brands without first configuring a custom prompt strategy. There is nothing to set up: you get a baseline the moment you open the section and you can later promote the most relevant topics and prompts into your own monitored prompt set.
 
-AI Visibility currently supports analysis across ChatGPT, Google AI Overviews, Google AI Mode, and Gemini. You can filter by AI engine and market to focus on the segments that matter to you, and in Visibility Overview you can also set the reporting period to see how visibility changes over time.
+AI Visibility currently supports analysis across ChatGPT, Google AI Overviews, Google AI Mode, and Gemini. You can filter by AI engine and market to focus on the segments that matter to you and in Visibility Overview you can also set the reporting period to see how visibility changes over time.
 
 ## At a glance {#at-a-glance}
 
 | | |
 |---|---|
-| **What it does** | Shows how brands appear in AI-generated answers, based on Semrush AI data |
+| **What it does** | Shows how brands appear in AI-generated answers based on Semrush AI data |
 | **Setup required** | None - insights are available immediately, no prompt configuration needed |
 | **AI engines covered** | ChatGPT, Google AI Overviews, Google AI Mode, Gemini |
 | **Filters** | AI engine and market (all sections); reporting period (Visibility Overview) |
 | **Sections** | Visibility Overview · Prompt Research · Market Comparison |
 
-## Use AI Visibility to: {#use-ai-visibility-to}
+Use AI Visibility to: {#use-ai-visibility-to}
 
 * Understand how brands appear in AI-generated responses.
 * Establish an immediate AI visibility baseline - no prompt configuration required.
 * Discover prompts and topics driving AI search conversations in your market.
 * Compare visibility across your brand and other players in the market.
-* Identify gaps and opportunities in AI-powered discovery - and act on them by adding the most relevant topics and prompts to the prompts you actively monitor.
+* Identify gaps and opportunities in AI-powered discovery and act on them by adding the most relevant topics and prompts to the prompts you actively monitor.
 
 ## Sections in AI Visibility {#sections}
 
-AI Visibility includes three sections:
+The AI Visibility category includes three sections:
 
-* [Visibility Overview](#visibility-overview) - Benchmark how your brand appears across AI-powered search, and track AI visibility, mentions, monthly audience, and cited pages, along with how they trend over time.
-* [Prompt Research](#prompt-research) - Discover the prompts, questions, and topics that shape AI visibility in your market, and see which brands and domains already appear for them.
+* [Visibility Overview](#visibility-overview) - Benchmark how your brand appears across AI-powered search: track AI visibility, mentions, monthly audience, and cited pages, along with how they trend over time.
+* [Prompt Research](#prompt-research) - Discover the prompts, questions and topics that shape AI visibility in your market and see which brands and domains already appear for them.
 * [Market Comparison](#market-comparison) - Compare your brand's AI visibility against other players and pinpoint where competitors are stronger.
 
 ## Visibility Overview {#visibility-overview}
@@ -43,6 +43,8 @@ Visibility Overview provides a high-level view of how brands appear across AI-po
 
 Use Visibility Overview to benchmark overall AI visibility, mentions, monthly audience, and cited pages - along with how they trend over time - across your brand and other market players. The prompts behind Visibility Overview come from Semrush's prompt database, so you get immediate visibility insights without waiting for a custom prompt set to be created or executed.
 
+![Visibility Overview with key metrics, mentions by model, and mentions by market](/help/dashboards/assets/ai-visibility-overview-full.png)
+
 Use Visibility Overview to answer questions such as:
 
 * How visible is my brand in AI-generated responses?
@@ -50,13 +52,13 @@ Use Visibility Overview to answer questions such as:
 * How is visibility changing over time?
 * Where are competitors mentioned or cited when my brand is not?
 
-Beyond the headline numbers, Visibility Overview lets you drill into the specific topics, prompts, brands, and sources behind your score - so you can establish a baseline and find what is most worth acting on.
+Beyond the headline numbers, Visibility Overview lets you drill into the specific topics, prompts, brands, and sources behind your score. As such, you can establish a baseline and find what is most worth acting on.
 
 ### Choosing what you see {#visibility-overview-filters}
 
 A filter bar at the top of the page controls the entire view:
 
-* **Domain** - the brand or website you want to analyze. Defaults to your primary brand; you can switch to any domain, including a competitor's.
+* **Domain** - the brand or website you want to analyze. Defaults to your primary brand; you can switch to any domain including a competitor's.
 * **Market** - the country or region to analyze. Choose a specific market or view worldwide.
 * **Platform** - limit the view to a single AI engine, or see all engines combined.
 * **Reporting period** - the date range for the metrics and trends. The available range adapts to the data available for the selected market.
@@ -100,7 +102,7 @@ The lower part of the page is a set of tabs, each a searchable, sortable table. 
 | **Cited sources** | Third-party domains that AI engines reference in answers, with your mentions, pages cited, prompts, and organic traffic. |
 | **Source opportunities** | Third-party sources that cite competitors but not your brand - where to earn coverage. |
 
-Each table lets you search, sort, choose which columns to display, expand to full screen, and export the results to CSV.
+Each table lets you search, sort, choose which columns to display, expand to full screen and export the results to CSV.
 
 ![Visibility Overview explore the detail tables](/help/dashboards/assets/ai-visibility-explore-detail.png)
 
@@ -108,14 +110,16 @@ Each table lets you search, sort, choose which columns to display, expand to ful
 
 The **Performing prompts and topics** and **Topic opportunities** tabs let you act directly on individual topics and prompts:
 
-* **Details** - opens the full AI answer behind a prompt: the response text, whether your brand was mentioned, which brands were mentioned, whether your site was cited, and the source URLs behind the answer.
-* **Track** - adds a topic or prompt into the prompts you actively monitor in LLM Optimizer, so a promising discovery in AI Visibility becomes part of your ongoing prompt strategy.
+* **Details** - opens the full AI answer behind a prompt: the response text, whether your brand was mentioned, which brands were mentioned, whether your site was cited and the source URLs behind the answer.
+* **Track** - adds a topic or prompt into the prompts you actively monitor so a promising discovery in AI Visibility becomes part of your ongoing prompt strategy.
 
 ## Prompt Research {#prompt-research}
 
 Prompt Research helps you discover the prompts, questions, and topics that influence AI visibility.
 
-Use Prompt Research to explore AI search demand, identify relevant prompts for your business, and understand which brands and domains are currently appearing in those AI conversations. Instead of starting from your own domain, you start from a topic: enter it, and Prompt Research surfaces the related topics, the prompts people ask, and the brands and sources that already appear in AI answers for them.
+Use Prompt Research to explore AI search demand, identify relevant prompts for your business, and understand which brands and domains are currently appearing in those AI conversations. Instead of starting from your own domain, you start from a topic: enter it, and Prompt Research surfaces the related topics, the prompts people ask and the brands and sources that already appear in AI answers for them.
+
+![Prompt Research empty state with topic, market, and model filters](/help/dashboards/assets/ai-visibility-prompt-research-empty-state.png)
 
 Use Prompt Research to answer questions such as:
 
@@ -126,7 +130,7 @@ Use Prompt Research to answer questions such as:
 
 ### Getting started: enter a topic {#prompt-research-getting-started}
 
-Prompt Research is topic-driven, so the page stays empty until you tell it what to analyze. Type a subject into the **Topic** field in the filter bar - for example, a product category, a service, or a question theme - and press Enter. Results load for that topic, and your most recent topic is remembered, so it reappears the next time you open the section.
+Prompt Research is topic-driven so the page stays empty until you tell it what to analyze. Type a subject into the **Topic** field in the filter bar - for example, a product category, a service or a question theme - and press Enter. Results load for that topic, and your most recent topic is remembered, so it reappears the next time you open the section.
 
 ![Prompt Research topic field](/help/dashboards/assets/ai-visibility-prompt-research-topic.png)
 
@@ -161,7 +165,7 @@ Results are organized into three tabs. Each is a searchable, sortable table that
 
 | Tab | What it shows |
 |---|---|
-| **Related topics** | Every topic related to your query, with its search **Volume**, the number of **Prompts** it contains, and a **Relevancy** rating. Expand any topic to see the individual prompts behind it - including the AI engine, a snippet of the AI response, brand mentions, and cited sources. |
+| **Related topics** | Every topic related to your query, with its search **Volume**, the number of **Prompts** it contains and a **Relevancy** rating. Expand any topic to see the individual prompts behind it - including the AI engine, a snippet of the AI response, brand mentions, and cited sources. |
 | **Brands** | The brands mentioned in AI answers across these topics, with how many **Mentions** each has, how many **Source domains** cite them, and an example prompt. |
 | **Source domains** | The third-party domains cited in AI answers, with their **Mentions**, the number of **Source URLs** cited, estimated **Organic traffic**, and an example prompt. |
 
@@ -182,14 +186,14 @@ Market Comparison helps you compare AI visibility across brands.
 
 Use Market Comparison to understand how your brand performs relative to other brands, where other players have stronger visibility, and which prompts or topics may represent competitive gaps. It puts your brand side by side with the other brands you choose, then shows exactly where those brands earn mentions and citations that your brand doesn't.
 
+![Market Comparison](/help/dashboards/assets/ai-visibility-market-comparison.png)
+
 Use Market Comparison to answer questions such as:
 
 * How does my brand compare to other players in AI-generated responses?
 * Which other brands have stronger visibility?
 * Where is my brand underrepresented?
 * Which topics or prompts are driving other brands' visibility?
-
-![Market Comparison](/help/dashboards/assets/ai-visibility-market-comparison.png)
 
 ### Getting started: choose the brands to compare {#market-comparison-getting-started}
 
@@ -213,7 +217,7 @@ There is no date filter - Market Comparison always shows the most recent data av
 Two views put the brands side by side:
 
 * **Market Comparison table** - a snapshot with one row per brand, showing each brand's **AI Visibility**, **Mentions**, and **Audience** for the most recent reporting date.
-* **Historical Comparison chart** - the same measures over time, with one line per brand, so you can see who is gaining or losing ground. Switch between **Mentions**, **Visibility**, and **Audience**.
+* **Historical Comparison chart** - the same measures over time, with one line per brand, so you can see who is gaining or losing ground. Switch between **Mentions**, **Visibility** and **Audience**.
 
 ### Find the gaps {#market-comparison-gaps}
 
