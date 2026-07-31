@@ -56,8 +56,8 @@ Prompt Strategy draws on four suggestion sources:
 |---|---|
 | [**Semrush**](/help/dashboards/semrush-suggestions.md) | Recommendations based on Semrush search and competitor data, organized into strategic categories. |
 | [**Google Search Console**](/help/dashboards/customer-configuration.md#google-console) | Prompt suggestions based on your Google Search Console data. |
-| **Synthetic Personas** | Prompt sets representing different audience personas. |
-| **Citation Attempt** | Prompts aimed at the pages where you want to earn citations. |
+| [**Synthetic Personas**](/help/dashboards/synthetic-personas.md) | Prompt sets representing different audience personas. |
+| [**Citation Attempt**](/help/dashboards/citation-attempt.md) | Prompts aimed at the pages where you want to earn citations. |
 
 ### Adding suggestions to your library {#adding-suggestions}
 
@@ -137,13 +137,13 @@ The remaining Prompt Library capabilities-including health indicators, strategic
 
 ![Prompt Library Trial experience with topic-grouped prompts, Active and Deleted Prompts tabs](/help/dashboards/assets/prompt-management-library-trial.png)
 
-## Transitioning from Trial to Prompt Library {#transitioning-trial-to-paid}
+## Transitioning from Trial to Enhanced {#transitioning-trial-to-paid}
 
 When you upgrade from the Trial experience to a paid Adobe Brand Visibility account, the core Prompt Library workflow remains the same. You continue to manage the prompts that measure your Brand Presence, while benefiting from an updated organization model powered by Semrush Enterprise AIO.
 
 The primary differences are summarized below.
 
-| Trial | Paid |
+| Trial | Enhanced |
 |---|---|
 | Prompts are organized under **Topics**. | Prompts are displayed in a flat list. |
 | Users create a topic and add prompts beneath it. | Prompts are organized using **Category** and **Subcategory**. |
