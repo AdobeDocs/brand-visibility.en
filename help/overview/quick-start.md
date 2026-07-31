@@ -38,9 +38,6 @@ To get started with Adobe Brand Visibility, complete the onboarding process. The
 >LLM Optimizer has evolved into Adobe Brand Visibility, combining Adobe's optimization capabilities with Semrush's market intelligence in a single workflow. Customers can now move seamlessly from understanding where they have AI visibility gaps to prioritizing opportunities and deploying optimizations that improve brand visibility.
 
 
-
-<!--Where steps differ by layout, use **Customer Configuration (classic experience)** or **Brands Management** / **Prompts Management**, whichever matches your current interface.-->
-
 ## Brand Centric experience {#brand-centric-experience}
 
 By default, customers start in a focused, brand-first interface with onboarding-driven setup. In this interface, each organization starts with one active brand and additional suggested brands to choose from. <!--Existing Adobe Brand Visibility customers will shift to this Brand Centric experience gradually.-->
@@ -120,7 +117,7 @@ Onboard your brand name and domain to begin using Adobe Brand Visibility.
 
 A small set of categories, topics and prompts will be generated during the onboarding phase. Brand Presence Analysis on those prompts will be available shortly after your site has been onboarded.
 
-The ability to deploy optimizations at edge is also available. Learn more in [Optimize at Edge - Frequently asked questions](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#frequently-asked-questions).
+The ability to deploy optimizations at edge is also available. Learn more in [Optimize at Edge - Frequently asked questions](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions).
 
 Additionally, configure [CDN log forwarding](#step-4) for traffic analysis. Adobe Brand Visibility requires Brand Presence data and insights from agentic and referral traffic to identify opportunities and provide prescriptive recommendations that boost AI visibility.
 
