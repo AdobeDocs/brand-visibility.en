@@ -35,7 +35,7 @@ You can invite team members by adding their e-mail into the **E-mail Address** f
 
 ![Collaboration Invite](/help/dashboards/assets/collaboration.png)
 
-## ReBAC introduction
+<!--## ReBAC introduction
 
 ReBAC (Relationship-Based Access Control) governs access in LLMO by modeling every permission as a relationship between a **subject** (user), a **capability**, and a **resource** (specific brand).
 
@@ -147,4 +147,4 @@ Both apply - effective access is the union. Grants never conflict because no lay
 
 **How do I revoke a user's access to a brand?**
 
-Delete their brand grant. This is separate from editing capabilities (which must remain a non-empty set).
+Delete their brand grant. This is separate from editing capabilities (which must remain a non-empty set).-->
