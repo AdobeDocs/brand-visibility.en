@@ -29,8 +29,6 @@ The Agentic Traffic dashboard shows how AI agents (crawlers and chatbots) intera
 
 ![Agentic Traffic — site selector (Brand Centric experience)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
-<!-- ![Traffic Distribution](/help/dashboards/assets/ag-main.png)-->
-
 This page details the following:
 
 * [Filters](#filters)
@@ -80,8 +78,6 @@ After you select the desired filter, click **Apply Filters** to apply the select
 ## Traffic Distribution {#traffic-distribution}
 
 The Traffic Distribution view shows how agent traffic is spread across markets, categories, and page types. As such, this view helps you determine which geographies, product areas, or content formats are most frequently accessed by AI agents when interacting with your site.
-
-![Traffic Distribution](/help/dashboards/assets/ag-main.png)
 
 At the top of the page, there are three key metrics that you need to be aware of:
 
