@@ -107,8 +107,6 @@ Onboard your brand name and domain to begin using Adobe Brand Visibility.
 
    * Once submitted, Adobe Brand Visibility begins analyzing your domain and generating insights.
 
-![Adobe Brand Visibility domain](/help/overview/assets/domain.png)
-
 >[!NOTE]
 >Newly added prompts will not appear in the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md) until processing is complete.
 
