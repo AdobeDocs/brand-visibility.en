@@ -31,6 +31,8 @@ The Brand Presence dashboard provides a detailed overview on how your brand is p
 
 ![Brand Presence (Trial) overview with filters, key metrics, market tracking, sentiment analysis, and data insights](/help/dashboards/assets/brand-presence-trial-overview.png)
 
+If you're moving from this Trial experience to the enhanced, Semrush-powered experience, see [Transitioning from Trial to Enhanced](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+
 Navigate to **Brand Presence**. In the brand drop-down list, either select the brand you want to analyze or choose **All Brands** to review visibility across your full brand set.
 
 ![Brand Presence with brand selector (Brand Centric experience)](/help/assets/brand-centric-experience/brand-presence-brand-centric.png)
