@@ -67,3 +67,5 @@ user-guide-description: Boost your brand with Adobe Brand Visibility. Track ment
   + [Adobe Analytics integration](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics integration](/help/dashboards/google-analytics-integration.md)
   + [Semrush Suggestions](/help/dashboards/semrush-suggestions.md)
+  + [Citation Attempt](/help/dashboards/citation-attempt.md)
+  + [Synthetic Personas](/help/dashboards/synthetic-personas.md)
