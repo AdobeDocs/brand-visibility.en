@@ -85,8 +85,6 @@ The dashboard highlights the overall referral performance by displaying key metr
 * **Consent rate** -  The percentage of visitors who accept a consent prompt.
 * **Bounce rate** - The percentage of sessions from referral sources that had no engagement event.
 
-<!--[Referral Page](/help/dashboards/assets/referral-traffic.png)-->
-
 Besides the overall performance metrics presented above, there are three additional panels showing the traffic distribution across different markets, referral sources and page intent categories <!-- the **Top Regions** panel breaks down traffic by geography. Meanwhile, the **Top Referral Sources** panel shows the platforms driving the most visits. Trend indicators for the metrics show how these values are changing over time compared to the previous period.-->
 
 <!--
@@ -99,7 +97,7 @@ The Top Referral URLs list surfaces your site's most visited pages from referral
 
 ## Referral Sources Details and URL Performance Analysis {#traffic-details}
 
-The Referral Sources Details and URL Performance Analysis tables help you evaluate both traffic volume and quality. Click on each tab below for more details:
+The Referral Sources Details and URL Performance Analysis tables help you evaluate both traffic volume and quality. Click on each tab for more details:
 
 ![Referral Traffic Details](/help/dashboards/assets/traffic-details.png)
 

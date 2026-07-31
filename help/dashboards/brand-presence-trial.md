@@ -35,8 +35,6 @@ If you're moving from this Trial experience to the enhanced, Semrush-powered exp
 
 Navigate to **Brand Presence**. In the brand drop-down list, either select the brand you want to analyze or choose **All Brands** to review visibility across your full brand set.
 
-![Brand Presence with brand selector (Brand Centric experience)](/help/assets/brand-centric-experience/brand-presence-brand-centric.png)
-
 <!-- ![Brand Presence overview](/help/dashboards/assets/brand-main.png)-->
 
 This page details the following:
