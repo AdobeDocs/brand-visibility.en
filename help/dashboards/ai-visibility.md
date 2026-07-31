@@ -1,6 +1,6 @@
 ---
 title: AI Visibility
-description: Learn how to use the AI Visibility dashboard to benchmark how your brand appears across AI-powered search and discovery experiences, powered by Semrush Enterprise AIO.
+description: In Adobe Brand Visibility (formerly LLM Optimizer), learn how to use the AI Visibility dashboard to benchmark how your brand appears across AI-powered search and discovery experiences, powered by Semrush Enterprise AIO.
 ---
 
 # AI Visibility {#ai-visibility}
