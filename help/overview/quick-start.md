@@ -107,10 +107,10 @@ Onboard your brand name and domain to begin using Adobe Brand Visibility.
 
    * Once submitted, Adobe Brand Visibility begins analyzing your domain and generating insights.
 
-<!--![Adobe Brand Visibility domain](/help/overview/assets/domain.png)-->
+![Adobe Brand Visibility domain](/help/overview/assets/domain.png)
 
 >[!NOTE]
->Newly added prompts will not appear in [Brand Visibility](/help/dashboards/brand-visibility-overview.md) until processing is complete.
+>Newly added prompts will not appear in the [Brand Visibility view](/help/dashboards/brand-visibility-overview.md) until processing is complete.
 
 >[!NOTE]
 >The domain you provided will be used by everyone from your organization and cannot be changed.
@@ -119,7 +119,7 @@ A small set of categories, topics and prompts will be generated during the onboa
 
 The ability to deploy optimizations at edge is also available. Learn more in [Optimize at Edge - Frequently asked questions](/help/dashboards/optimize-at-edge/overview.md#frequently-asked-questions).
 
-Additionally, configure [CDN log forwarding](#step-4) for traffic analysis. Adobe Brand Visibility requires brand presence data and insights from agentic and referral traffic to identify opportunities and provide prescriptive recommendations that boost AI visibility.
+Additionally, configure [CDN log forwarding](#step-4) for traffic analysis. Adobe Brand Visibility requires Brand Presence data and insights from agentic and referral traffic to identify opportunities and provide prescriptive recommendations that boost AI visibility.
 
 ### Non-AEM Cloud customers
 
@@ -138,8 +138,6 @@ You can add categories, topics, and prompts as follows:
   ![Brands Management with Categories in the navigation](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
 * **Topics and prompts** - Navigate to **Prompts Management** to create topics and prompts, including prompts for a specific brand.
-
-  ![Prompts Management](/help/assets/brand-centric-experience/prompts-management.png)
 
 >[!NOTE]
 >The exact prompts you ask LLMs are not publicly available because they are not disclosed by the LLMs.
