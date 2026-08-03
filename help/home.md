@@ -156,7 +156,7 @@ CARDS
   {cta=Learn more}
 * ./dashboards/dashboards-overview.md
   {title= Dashboards overview}
-  {image= /help/assets/overview/abv-brand-presence-share-of-voice.png}
+  {image= /help/assets/overview/abv-brand-presence-share-of-voice16by9.png}
   {description= Learn how to get insights and get recommendations for your site with dashboards.}
   {target=_blank}
   {cta=Learn more}
@@ -215,7 +215,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./dashboards/dashboards-overview.md" title="Dashboards overview" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice.png" alt="Dashboards overview"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="Dashboards overview"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
