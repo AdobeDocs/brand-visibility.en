@@ -58,7 +58,7 @@ CARDS
   {cta=Learn more}
 * ./overview/whats-new.md
   {title= What's new in Adobe Brand Visibility}
-  {image= /help/assets/overview/abv-brand-presence-share-of-voice.png}
+  {image= /help/assets/overview/abv-brand-presence-share-of-voice16by9.png}
   {description= Here's how LLM Optimizer has evolved in Adobe Brand Visibility.}
   {target=_blank}
   {cta=Learn more}
@@ -116,7 +116,7 @@ CARDS
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="./overview/whats-new.md" title="What's new in Adobe Brand Visibility" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice.png" alt="What's new in Adobe Brand Visibility"
+                        <img class="is-bordered-r-small" src="/help/assets/overview/abv-brand-presence-share-of-voice16by9.png" alt="What's new in Adobe Brand Visibility"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -236,7 +236,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Optimize at Edge and AI Visibility
+## Optimize at Edge
 
 <!--
 CARDS
