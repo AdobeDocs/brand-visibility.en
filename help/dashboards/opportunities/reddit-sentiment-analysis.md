@@ -128,7 +128,7 @@ Clicking **Details** on any topic opens a drill-down panel with two tabs:
 
 See the Reddit Sentiment Analysis opportunity in action by using the Frescopa demo environment.
 
-[View Reddit Sentiment Analysis in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[View Reddit Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Frequently asked questions
 

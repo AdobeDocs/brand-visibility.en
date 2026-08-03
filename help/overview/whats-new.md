@@ -34,7 +34,7 @@ If you have a trial or paid account, log in at abv.adobe.com with your Adobe ID.
 
 ### Is there a way to try Adobe Brand Visibility without an account?
 
-Yes - you can explore the public demo at play.abv.now, no login required.
+Yes - you can explore the public demo at play.bv.now, no login required.
 
 ### Are there any metrics I track in LLM Optimizer that change in Adobe Brand Visibility?
 

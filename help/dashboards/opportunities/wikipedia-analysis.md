@@ -107,7 +107,7 @@ It includes:
 
 See the Wikipedia Analysis opportunity in action using the Frescopa demo environment.
 
-[View Wikipedia Analysis in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/wikipedia-analysis/f4d0aa61-61e0-416f-a265-0cfddf17c3aa?siteId=frescopa-demo)
+[View Wikipedia Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/wikipedia-analysis/f4d0aa61-61e0-416f-a265-0cfddf17c3aa?siteId=frescopa-demo)
 
 ## Frequently asked questions
 

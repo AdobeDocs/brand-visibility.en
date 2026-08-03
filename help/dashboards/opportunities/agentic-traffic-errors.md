@@ -103,8 +103,8 @@ The fix depends on the error type:
 
 See the Agentic Traffic Errors opportunity in action by using the Frescopa demo environment.
 
-- [View 404 Errors in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/agentic-traffic-4xxs)
-- [View 5xx Errors in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/agentic-traffic-5xxs)
+- [View 404 Errors in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/agentic-traffic-4xxs)
+- [View 5xx Errors in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/agentic-traffic-5xxs)
 
 ## Frequently asked questions
 

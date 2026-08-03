@@ -84,7 +84,7 @@ If you have not yet onboarded, clicking **Deploy optimizations** will direct you
 
 See the Enrich Product Detail Pages opportunity in action using the Frescopa demo environment.
 
-[View Enrich Product Detail Pages in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/commerce-product-page-enrichment/4e8b0428-0893-4864-a00e-fc1d77fb3372?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
+[View Enrich Product Detail Pages in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/commerce-product-page-enrichment/4e8b0428-0893-4864-a00e-fc1d77fb3372?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
 
 ## Frequently asked questions
 

@@ -102,4 +102,4 @@ When the operation finishes, a **Successfully Rolled Back** summary appears; clo
 
 ## Try it in the demo
 
-Explore the Add Relevant FAQs workflow in the [Frescopa demo](https://play.llmo.now/org/demo-org).
+Explore the Add Relevant FAQs workflow in the [Frescopa demo](https://play.bv.now/org/demo-org).
