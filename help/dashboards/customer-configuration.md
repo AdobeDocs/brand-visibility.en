@@ -37,7 +37,7 @@ topic_v2:
 
 >[!WARNING]
 >
->This page is kept live for legacy reference only. Most of its functionality has moved to the [Brands Management](/help/dashboards/brands-management.md) dashboard.
+>This page is retained for legacy reference only. Configuration has moved to the [Brands Management](/help/dashboards/brands-management.md) dashboard.
 
 The Customer Configuration Dashboard is a powerful tool that provides insights into your brand's visibility in LLMs. By correctly setting up categories, topics, prompts, you can ensure your brand is well positioned to appear in LLM-generated responses. This setup ensures the platform tailors insights to your business context, enabling accurate visibility, traffic, and opportunity analysis.
 

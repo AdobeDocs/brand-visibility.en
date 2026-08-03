@@ -55,9 +55,9 @@ To access this feature:
 
 To start routing agentic traffic to Edge Optimize:
 
-1. In Adobe Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
+1. Go to **Brands Management** and click the **CDN** label.
 
-   ![Navigate to Customer Configuration](/help/assets/optimize-at-edge/cs-fastly-prereq-customer-config-nav.png)
+   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Locate the **Deploy optimizations to AI agents** section. Click the **Enable** button.
 
@@ -165,7 +165,7 @@ After the routing configuration is complete, you can optionally verify that AI b
 
 4. **Check routing status in Adobe Brand Visibility**
 
-   You can also confirm routing in the Adobe Brand Visibility UI. Open **Customer configuration** and select the **CDN configuration** tab. When routing is active, the **Deploy optimizations to AI agents** section shows **Completed**.
+   You can also confirm routing in the Adobe Brand Visibility UI. Go to **Brands Management** and click the **CDN** label. When routing is active, the **Deploy optimizations to AI agents** section shows **Completed**.
 
    ![Deploy optimizations to AI agents — completed](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

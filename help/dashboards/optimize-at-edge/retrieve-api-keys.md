@@ -33,9 +33,9 @@ Before configuring your CDN, retrieve your Edge Optimize API keys from Adobe Bra
 
 ## Production API key
 
-1. In Adobe Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
+1. Go to **Brands Management** and click the **CDN** label.
 
-   ![Navigate to Customer Configuration](/help/assets/optimize-at-edge/prereq-customer-config-nav.png)
+   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 2. Locate the **Deploy optimizations to AI agents** section. Tick the **Enable optimization engine** checkbox.
 
@@ -65,7 +65,7 @@ To validate the routing in a lower environment before enabling production routin
 
 **Steps**
 
-1. In Adobe Brand Visibility, open **Customer configuration** and select the **CDN configuration** tab.
+1. Go to **Brands Management** and click the **CDN** label.
 2. Under **Deploy optimizations to AI agents**, select **Add stage domain** (or **Stage domain** if a staging domain is already configured).
 3. Enter the full staging URL including `https://` and select **Set Domain**.
 4. Copy the **staging** API key from the confirmation dialog.
