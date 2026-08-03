@@ -7,7 +7,8 @@ autotag-review: '2026-07-30T20:08:00.803Z'
 TQID: 'https://experienceleague.adobe.com/6U9z42S6oCyMI3Jg8rgUGmpbTxgaOw10jAe7HyaC9l8'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-    internal-label: LLM Optimizer
+    internal-label: "LLM Optimizer"
+usetq: true
 feature_v2:
   - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
     internal-label: Getting started
