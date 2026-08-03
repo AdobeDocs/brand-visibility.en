@@ -73,3 +73,4 @@ Suggestions are grouped by audience persona and include:
 Grouping prompts by persona helps you understand which audience segments are already covered and where additional monitoring may be beneficial.
 
 ![Prompt Strategy queue filtered by Synthetic Personas, showing a coverage gap card grouped by audience persona](/help/dashboards/assets/synthetic-personas-suggestions.png)
+
