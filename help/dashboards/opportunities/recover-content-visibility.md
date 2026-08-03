@@ -87,7 +87,7 @@ Once you have reviewed the suggestions and selected the URLs to optimize, click 
 
 See the Recover Content Visibility opportunity in action using the Frescopa demo environment.
 
-[View Recover Content Visibility in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/prerender/75729489-756a-4c2b-9905-155b1715da5c)
+[View Recover Content Visibility in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/prerender/75729489-756a-4c2b-9905-155b1715da5c)
 
 ## Frequently asked questions
 

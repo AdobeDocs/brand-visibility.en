@@ -217,9 +217,15 @@ Follow the steps presented below to integrate and use the Google Search Console 
 
 Before using this feature you need to integrate your Google Search Console account with LLM optimizer.
 
-1. Open the **Customer Configuration** dashboard (classic navigation) or **Brands Management** (Brand Centric experience), then go to the Google Search Console integration (GSC tag in the Brand Centric experience).
-1. Navigate to the Google Search Console tab and click **Connect Account**.
-   ![Google Search Console](/help/dashboards/assets/google-console.png)
+1. Open **Brands Management** and click the **GSC** label on the brand you want to connect.
+
+   ![Brands Management with the GSC label on a brand card](/help/dashboards/assets/brands-management-gsc-label.png)
+
+   This opens the Google Search Console integration under the **Google Search Console** tab.
+
+   ![Google Search Console tab in Brands Management](/help/dashboards/assets/google-console.png)
+
+1. Click **Connect Account**.
 1. Sign in with a Google account that has access to the desired Search Console property.
    ![Google Account](/help/dashboards/assets/google-account.png)
 1. Choose the property you want to connect.

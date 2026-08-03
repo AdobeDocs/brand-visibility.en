@@ -111,7 +111,7 @@ Clicking **Details** on any topic opens a drill-down with an analysis summary an
 
 ## Try it in the demo
 
-See the Cited Sentiment Analysis opportunity in action by using the Frescopa demo environment - [View Cited Sentiment Analysis in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+See the Cited Sentiment Analysis opportunity in action by using the Frescopa demo environment - [View Cited Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Frequently asked questions
 

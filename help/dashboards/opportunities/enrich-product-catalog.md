@@ -85,7 +85,7 @@ Because enrichments are applied directly to the Adobe Commerce catalog, the upda
 
 See the Enrich Product Catalog opportunity in action using the Frescopa demo environment.
 
-[View Enrich Product Catalog in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/commerce-product-catalog-enrichment/e5f2a854-7477-421c-820f-74d5dd595647?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
+[View Enrich Product Catalog in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/commerce-product-catalog-enrichment/e5f2a854-7477-421c-820f-74d5dd595647?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
 
 ## Frequently asked questions
 

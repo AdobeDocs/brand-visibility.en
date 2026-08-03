@@ -46,15 +46,13 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 1. Open the **Business Impact** tab.
 
-   ![Referral Traffic dashboard, Business Impact tab](/help/dashboards/assets/ga4-integration-01-business-impact-tab.png)
+   ![Referral Traffic, Business Impact tab with Connect to See Business Impact banner](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Select **Connect to Analytics**. Adobe Brand Visibility routes you to **Customer Configuration > Analytics**. In the Analytics Provider picker, select **Connect Google Analytics 4**.
+1. Select **Connect to Analytics**, which will automatically route you to **Brands Management > Analytics**. In the Analytics Provider picker, select **Connect Google Analytics 4**.
 
-   ![Customer Configuration, Analytics tab with GA4 selected](/help/dashboards/assets/ga4-integration-02-analytics-ga4-picker.png)
+   ![Analytics Provider picker in Brands Management, with Adobe Analytics, Google Analytics 4, and Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. Select **Connect account**. A new browser tab opens to Google's sign-in screen.
-
-   ![Google sign-in for GA4 connection](/help/dashboards/assets/ga4-integration-03-google-sign-in.png)
 
 1. Sign in with the Google account that has access to the GA4 property you want to connect. Approve the `See and download your Google Analytics data` permission (`analytics.readonly` scope) when Google prompts you.
 

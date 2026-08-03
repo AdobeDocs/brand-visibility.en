@@ -95,7 +95,7 @@ Once your `robots.txt` file has been updated and republished, Adobe Brand Visibi
 
 See the Traffic Blocked by robots.txt opportunity in action using the Frescopa demo environment.
 
-[View Traffic Blocked by robots.txt in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/blocked-urls-llm-agents)
+[View Traffic Blocked by robots.txt in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/blocked-urls-llm-agents)
 
 ## Frequently asked questions
 

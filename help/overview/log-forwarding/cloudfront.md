@@ -37,7 +37,7 @@ This page explains how to forward CDN logs from CloudFront to Adobe’s S3 bucke
 
 ## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On the Adobe Brand Visibility page [https://llmo.now/](https://llmo.now/):
+On the Adobe Brand Visibility page [https://abv.adobe.com/](https://abv.adobe.com/):
 
 1. Go to **Brands Management**.
 

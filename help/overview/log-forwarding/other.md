@@ -45,7 +45,7 @@ This method imitates the "continuous forwarding" model: logs are produced and up
 
 ## Step 1: Onboard in Adobe Brand Visibility {#step-1}
 
-On [Adobe Brand Visibility](https://llmo.now/):
+On [Adobe Brand Visibility](https://abv.adobe.com/):
 
 1. Go to **Brands Management**.
 

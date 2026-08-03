@@ -69,8 +69,8 @@ The activation flow differs depending on your Adobe product.
 
 To activate your trial, as an AEM Cloud customer, you can either:
 
-* Navigate to [Experience Hub](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) and use the Product Announcement card to activate Adobe Brand Visibility. After you select **Try Adobe Brand Visibility**, you are redirected to [https://llmo.now](https://llmo.now). Sign in through IMS, then enter a domain and brand name to start the onboarding process.
-* Or go directly to [https://llmo.now](https://llmo.now) and sign in.
+* Navigate to [Experience Hub](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) and use the Product Announcement card to activate Adobe Brand Visibility. After you select **Try Adobe Brand Visibility**, you are redirected to [https://abv.adobe.com](https://abv.adobe.com). Sign in through IMS, then enter a domain and brand name to start the onboarding process.
+* Or go directly to [https://abv.adobe.com](https://abv.adobe.com) and sign in.
 
 ![Adobe Brand Visibility Trial](/help/overview/assets/llm-trial.png)
 
@@ -83,7 +83,7 @@ For Adobe Analytics and Adobe Customer Journey Analytics customers, you will see
 You can activate your trial in one of the following ways:
 
 * Select **Start your Adobe Brand Visibility Trial** in the banner.
-* Go directly to [https://llmo.now](https://llmo.now) and sign in.
+* Go directly to [https://abv.adobe.com](https://abv.adobe.com) and sign in.
 
 Once the trial is active, proceed with onboarding your brand name and domain.
 
@@ -121,7 +121,7 @@ Additionally, configure [CDN log forwarding](#step-4) for traffic analysis. Adob
 
 ### Non-AEM Cloud customers
 
-After your organization finalizes the business agreement, you are onboarded to Adobe Brand Visibility with the domain your organization selected. When onboarding finishes, sign in at [https://llmo.now](https://llmo.now).
+After your organization finalizes the business agreement, you are onboarded to Adobe Brand Visibility with the domain your organization selected. When onboarding finishes, sign in at [https://abv.adobe.com](https://abv.adobe.com).
 
 ## Step 2: Customize Categories, Topics, and Prompts {#step-2-customize-categories-topics-and-prompts}
 

@@ -51,15 +51,13 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 1. Open the [Referral Traffic](/help/dashboards/referral-traffic.md) dashboard. The default view is **Traffic Insights**.
 
-   ![Referral Traffic dashboard, Traffic Insights tab](/help/dashboards/assets/aa-integration-01-referral-traffic-traffic-insights.png)
-
 1. Select the **Business Impact** tab. If no analytics provider is connected, a banner appears: **Connect to See Business Impact**, with **Connect to Analytics**.
 
-   ![Business Impact tab with Connect to Analytics](/help/dashboards/assets/aa-integration-02-business-impact-connect.png)
+   ![Referral Traffic, Business Impact tab with Connect to See Business Impact banner](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Select **Connect to Analytics**. This opens the [Customer Configuration](/help/dashboards/customer-configuration.md) dashboard on the **Analytics** tab.
+1. Select **Connect to Analytics**, which will automatically route you to **Brands Management > Analytics**. In the Analytics Provider picker, select **Connect Adobe Analytics**.
 
-   ![Customer Configuration, Analytics tab](/help/dashboards/assets/aa-integration-03-analytics-tab.png)
+   ![Analytics Provider picker in Brands Management, with Adobe Analytics, Google Analytics 4, and Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. Under **Credentials**, enter the **Client ID** and **Client Secret**, then select **Verify & Continue**. Please note the following:
 
@@ -67,24 +65,16 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
    * After a successful verification, the report suites are loaded.
    * Use the **Client ID** and **Client Secret** of a [technical account](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/) that has access to the report suite you need.
 
-   ![Analytics credentials and Verify & Continue](/help/dashboards/assets/aa-integration-04-credentials.png)
-
 1. Under **Configuration**, choose a **Report Suite**.
 
    When a report suite is selected, Adobe Brand Visibility loads the **Page URL Dimension** options available for that suite.
-
-   ![Report suite selected and dimensions loading](/help/dashboards/assets/aa-integration-05-report-suite.png)
 
 1. Choose a **Page URL Dimension** (suite-specific dimension list), then select **Save & Enable**.
 
    * **Page URL Dimension** stays disabled until a report suite is selected and dimensions have loaded.
    * **Save & Enable** is available only after you select a page URL dimension.
 
-   ![Page URL dimension and Save & Enable](/help/dashboards/assets/aa-integration-06-page-url-dimension.png)
-
-1. After saving, the configuration should show the  **Connected** status. You can return to the Referral Traffic dashboard with **Go to Referral Traffic Dashboard**. In **Referral Traffic** on the **Business Impact** tab, the status should appear as **Connected to Adobe Analytics**.
-
-   ![Connected to Adobe Analytics in configuration and Business Impact](/help/dashboards/assets/aa-integration-07-connected.png)
+1. After saving, the configuration should show the **Connected** status. You can return to the Referral Traffic dashboard with **Go to Referral Traffic Dashboard**. In **Referral Traffic** on the **Business Impact** tab, the status should appear as **Connected to Adobe Analytics**.
 
 ### After you connect {#after-connect}
 

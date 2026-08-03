@@ -138,7 +138,7 @@ The **Topics** table appears in the same Performance view as the Videos table, s
 
 See the YouTube Sentiment Analysis opportunity in action by using the Frescopa demo environment.
 
-[View YouTube Sentiment Analysis in the Frescopa demo](https://play.llmo.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[View YouTube Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Frequently asked questions
 
