@@ -174,3 +174,4 @@ After you provide information for CDN Log Forwarding, you can access the desired
 * Export data and collaborate your team or invite your co-worker to use the product.
 
 Finally, to fully understand the capabilities of Adobe Brand Visibility, you should explore all available [dashboards](/help/dashboards/dashboards-overview.md).
+
