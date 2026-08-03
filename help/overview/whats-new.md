@@ -54,7 +54,7 @@ Yes, likely different. Share of Voice now reflects your visibility weighted by s
 
 ### Do my mentions or citation counts look different?
 
-Yes, likely higher. Adobe Brand Visibility now has a more granular approach by counting every mention and citation within an answer, not just whether they appeared.
+Yes, and likely higher. The enhanced experience introduces two new metrics - Mentions and Citations - that count every occurrence of your brand or website within an AI-generated response, not just whether they appeared. Your existing Brand Mentions and Citations metrics have been renamed to Responses with Mentions and Responses with Citations, and continue to use the same methodology as before - each response is counted once. For the closest comparison to your historical data, use those renamed metrics and focus on overall trends rather than direct comparisons.
 
 ### Does anything change with my existing opportunities?
 
