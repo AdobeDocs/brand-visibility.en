@@ -90,7 +90,7 @@ Once the trial is active, proceed with onboarding your brand name and domain.
 >[!NOTE]
 >
 > * **Free trial:** AEM Cloud and Adobe Analytics/Customer Journey Analytics customers can use the free trial version of Adobe Brand Visibility.
-> * **Customers who activate the trial on or after April 1, 2026** can use up to 100 prompts, one domain, and can deploy optimizations across up to 10 URLs for a single opportunity type.
+> * **Customers who activate the trial on or after April 1, 2026** can use up to 100 prompts, one domain, and can deploy optimizations across up to 50 URLs for a single opportunity type.
 > * **Customers who activated the trial before April 1, 2026** continue to have access to up to 200 prompts under their existing terms.
 >
 >Use beyond the included limits requires a separate license agreement. Access is provided on an "as-is" and "as-available" basis, and may be modified, limited or removed at any time. Contact your account representative for more information.
