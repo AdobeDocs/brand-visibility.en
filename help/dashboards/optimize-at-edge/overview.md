@@ -232,9 +232,9 @@ Q: Can Trial customers try out Optimize at Edge?
 
 Yes, Trial customers can access one optimization opportunity and deploy it for up to 10 pages. By default, the opportunity is Recover Content Visibility, which enables AI agents to access the complete version of your page content.
 
-Q. What kind of LLMs do you target with Optimize at Edge?
+Q. Which AI platforms do you target with Optimize at Edge?
 
-The list of user agents to target is defined by you during the onboarding process.
+Optimize at Edge delivers supported opportunities to ChatGPT, Perplexity, and Claude, covering the largest and most impactful share of LLM traffic. As the AI ecosystem evolves, we'll continue to evaluate support for additional platforms where they deliver meaningful customer value.
 
 <!--
 Q. What does "Edge" in Optimize at Edge mean?
