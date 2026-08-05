@@ -6,7 +6,7 @@ product_v2:
     internal-label: "Brand Visibility"
 usetq: true
 type: Documentation
-description: LLM Optimizer documentation.
+description: Brand Visibility documentation.
 mini-toc-levels: 2
 feature-set: LLM Optimizer
 git-repo: https://github.com/AdobeDocs/brand-visibility.en
