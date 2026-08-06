@@ -1,6 +1,6 @@
 ---
 cloud: Experience Cloud
-solution: LLM Optimizer
+solution: Brand Visibility
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
     internal-label: "Brand Visibility"
