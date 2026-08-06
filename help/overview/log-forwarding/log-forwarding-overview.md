@@ -6,7 +6,7 @@ autotag-review: '2026-07-15T18:07:52.453Z'
 TQID: 'https://experienceleague.adobe.com/iN1Tm-7j2FTQ1UodWvCZpOSy0FnQEyMkBMZIL9z3t38'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-    internal-label: LLM Optimizer
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
     internal-label: Administration
