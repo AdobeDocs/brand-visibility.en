@@ -184,7 +184,7 @@ Here are steps that you can follow to monitor progress:
     * Analyze prompts where your brand appears and where it doesn't.
     * Compare visibility against others including competitors (in **Others Tracking** in the [Customer Configuration dashboard](/help/dashboards/customer-configuration.md)).
     * Review visibility on user-generated platforms like Reddit, Quora, and Wikipedia. Segment by platform (ChatGPT, Google AI mode, and so on)
-    * Monitor agentic traffic to understand which pages LLMs visit. Agentic traffic often does **not** go to the home page but other pages lower in the hierarchy. See the [Agentic Traffic](/help/assets/overview/agentic-traffic-card.png) dashboard.
+    * Monitor agentic traffic to understand which pages LLMs visit. Agentic traffic often does **not** go to the home page but other pages lower in the hierarchy. See the [Agentic Traffic](/help/assets/overview/agentic-traffic-card0.png) dashboard.
 1. Monitor changes over time.
     * Use time filters to track weekly and monthly shifts.
     * Watch for spikes or drops in visibility score.
