@@ -55,9 +55,9 @@ To access this feature:
 
 To start routing agentic traffic to Edge Optimize:
 
-1. Go to **Brands Management** and click the **CDN** label.
+1. Go to **Customer Configuration** and click the **CDN Configuration** tab.
 
-   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/customer-configurations-cdn.png)
 
 2. Locate the **Deploy optimizations to AI agents** section. Click the **Enable** button.
 
