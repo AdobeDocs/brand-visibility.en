@@ -367,7 +367,9 @@ The response should **not** contain the `x-edgeoptimize-request-id` header. The 
 | `x-edgeoptimize-request-id` | Present — contains a unique request ID | Absent |
 | `x-edgeoptimize-fo` | Present only if failover occurred (value: `1`) | Absent |
 
-{{verify-routing-status-in-ui}}
+The status of the traffic routing can also be checked in the Adobe Brand Visibility UI. Navigate to **Customer configuration** and select the **CDN configuration** tab.
+
+![Deploy optimizations to AI agents — completed](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
 
 **4. Verify logs are flowing correctly**
 
