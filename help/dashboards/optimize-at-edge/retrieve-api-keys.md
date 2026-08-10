@@ -52,7 +52,7 @@ Before configuring your CDN, retrieve your Edge Optimize API keys from Adobe Bra
    >[!NOTE]
    >The dialog may show that setup is not complete. This is expected until routing is verified — you can still copy the API key so your IT or CDN team can finish the configuration.
 
-If you require any help with the above steps, reach out to your Adobe account team or `llmo-at-edge@adobe.com`.
+If you require any help with the above steps, reach out to your Adobe account team or `abv-at-edge@adobe.com`.
 
 ## Staging API key (optional)
 
@@ -74,7 +74,7 @@ To validate the routing in a lower environment before enabling production routin
 
 Deploy the same routing rules on your staging environment using the staging API key.
 
-If you need help, contact `llmo-at-edge@adobe.com`.
+If you need help, contact `abv-at-edge@adobe.com`.
 
 ## Next steps
 
