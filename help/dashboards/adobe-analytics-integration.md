@@ -49,6 +49,15 @@ This integration bridges the gap between AI visibility measurement and business 
 
 The connection flow starts from the [Referral Traffic](/help/dashboards/referral-traffic.md) dashboard as follows:
 
+### Before you start {#before-you-start}
+
+* The Adobe Analytics integration requires the paid Adobe Brand Visibility offer.
+* Sign in with an Adobe account that has access to Adobe Analytics in the same IMS organization as the site you are configuring.
+* Your Adobe Analytics product access must include the report suite you want to connect.
+* You must have permission to manage configuration in Adobe Brand Visibility.
+
+You do not need to create an Adobe Developer Console project or provide a technical account, Client ID, or Client Secret. Adobe Brand Visibility uses your existing Adobe sign-in to discover the Adobe Analytics companies and report suites you already have access to.
+
 1. Open the [Referral Traffic](/help/dashboards/referral-traffic.md) dashboard. The default view is **Traffic Insights**.
 
 1. Select the **Business Impact** tab. If no analytics provider is connected, a banner appears: **Connect to See Business Impact**, with **Connect to Analytics**.
@@ -59,22 +68,33 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
    ![Analytics Provider picker in Brands Management, with Adobe Analytics, Google Analytics 4, and Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. Under **Credentials**, enter the **Client ID** and **Client Secret**, then select **Verify & Continue**. Please note the following:
+1. Select **Connect with Adobe Analytics**. If prompted, sign in with the Adobe account that has access to the site's IMS organization and Adobe Analytics report suites.
 
-   * **Verify & Continue** is available only when both fields are filled.
-   * After a successful verification, the report suites are loaded.
-   * Use the **Client ID** and **Client Secret** of a [technical account](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/) that has access to the report suite you need.
+   ![Adobe Analytics connection step with the Connect with Adobe Analytics button](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. Under **Configuration**, choose a **Report Suite**.
+1. If more than one Adobe Analytics company is available through your account, select the company that owns the report suite you need, then select **Continue**. If only one eligible company is available, Adobe Brand Visibility skips this step.
 
-   When a report suite is selected, Adobe Brand Visibility loads the **Page URL Dimension** options available for that suite.
+   ![Adobe Analytics company picker showing the available companies](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Choose a **Page URL Dimension** (suite-specific dimension list), then select **Save & Enable**.
+1. Review the suggested **Report Suite** and **Page URL Dimension**, then select **Save & Enable**. Please note the following:
 
-   * **Page URL Dimension** stays disabled until a report suite is selected and dimensions have loaded.
-   * **Save & Enable** is available only after you select a page URL dimension.
+   * Adobe Brand Visibility preselects recommended values when possible; you can change either selection.
+   * The standard **Page** dimension is available as the default.
+   * If you choose a different report suite, Adobe Brand Visibility loads that suite's available page-dimension options.
 
-1. After saving, the configuration should show the **Connected** status. You can return to the Referral Traffic dashboard with **Go to Referral Traffic Dashboard**. In **Referral Traffic** on the **Business Impact** tab, the status should appear as **Connected to Adobe Analytics**.
+   ![Report suite and Page URL dimension review screen with Save & Enable](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. After saving, the configuration shows the **Connected** status. You can return to the Referral Traffic dashboard with **Go to Referral Traffic Dashboard**. In **Referral Traffic** on the **Business Impact** tab, the status should appear as **Connected to Adobe Analytics**.
+
+   ![Adobe Analytics configuration showing the Connected status, report suite, and page URL dimension](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### If your company or report suite is missing {#troubleshooting}
+
+The connection flow reflects the signed-in user's existing Adobe Analytics access; it does not grant additional access.
+
+* Confirm that you signed in with the correct Adobe account and IMS organization.
+* Ask an Adobe Analytics Product Admin or System Admin to verify your product assignment, product-profile permissions, and report-suite access.
+* After access changes, sign out and sign back in if needed, then select **Connect with Adobe Analytics** again.
 
 ### After you connect {#after-connect}
 
