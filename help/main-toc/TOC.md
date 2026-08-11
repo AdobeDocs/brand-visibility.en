@@ -69,6 +69,7 @@ nudge: purple
   + [Access control](/help/dashboards/access-control.md)
   + [Adobe Analytics integration](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics integration](/help/dashboards/google-analytics-integration.md)
+  + [Customer Journey Analytics integration](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrush Suggestions](/help/dashboards/semrush-suggestions.md)
   + [Citation Attempt](/help/dashboards/citation-attempt.md)
   + [Synthetic Personas](/help/dashboards/synthetic-personas.md)
