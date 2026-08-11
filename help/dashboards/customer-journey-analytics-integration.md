@@ -48,6 +48,8 @@ The connection flow starts from the [Referral Traffic](/help/dashboards/referral
 
 1. If prompted, select **Sign in** and authenticate with the Adobe ID that has CJA access in the site's IMS organization, then select **Connect**. Adobe Brand Visibility discovers the CJA data views available through your existing Adobe access and groups them by CJA connection when that information is available.
 
+   ![Customer Journey Analytics connection step with the Connect button](/help/dashboards/assets/brands-management-cja-connect.png)
+
 1. Review the suggested **Data View**. Adobe Brand Visibility preselects a recommended data view when possible; you can select a different one.
 
    ![Data view picker grouped by CJA connection](/help/dashboards/assets/brands-management-cja-select-data-view.png)
