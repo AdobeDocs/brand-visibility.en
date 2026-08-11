@@ -36,6 +36,11 @@ Navigate to **Referral Traffic** and select the site for which you want to view 
 >[!NOTE]
 >By default, this dashboard builds traffic insights from **CDN logs**. If your organization is on a paid offer, you can connect **Adobe Analytics** or **Google Analytics 4**(GA4) to add data that measures AI-driven discovery and site engagement. This data is available in the **Business Impact** tab. Please note that without integration to Adobe Analytics or GA4, the tab is not populated. As such, see [Adobe Analytics Integration](/help/dashboards/adobe-analytics-integration.md) or [Google Analytics Integration](/help/dashboards/google-analytics-integration.md) for more details.
 
+<!-- -->
+
+>[!NOTE]
+>You can also connect **Customer Journey Analytics** (CJA) to populate the **Business Impact** tab, once CJA has been enabled for your organization. See [Customer Journey Analytics Integration](/help/dashboards/customer-journey-analytics-integration.md) for more details.
+
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
 This page details the following:
