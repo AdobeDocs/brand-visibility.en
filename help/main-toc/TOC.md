@@ -73,3 +73,5 @@ nudge: purple
   + [Semrush Suggestions](/help/dashboards/semrush-suggestions.md)
   + [Citation Attempt](/help/dashboards/citation-attempt.md)
   + [Synthetic Personas](/help/dashboards/synthetic-personas.md)
++ {hide-from-toc} [Hidden use v1](hidden-use-v1.md)
++ {hide-from-toc} [Hidden use v2](hidden-use-v2.md)
