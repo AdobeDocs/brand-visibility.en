@@ -136,7 +136,7 @@ Set the cache key variable `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` to `LLMCLIENT=TRUE;X
 ### 5. Modify Incoming Request Headers
 
 Set the following incoming request headers:
-`x-edgeoptimize-api-key` to the API Key retrieved from LLMO
+`x-edgeoptimize-api-key` to the API Key retrieved from Adobe Brand Visibility
 `x-edgeoptimize-config` to `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` to `{{builtin.AK_URL}}`
 
