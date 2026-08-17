@@ -252,8 +252,12 @@ If you click **Deploy optimizations** before completing the required setup, noth
 
 Q: What happens when the content is updated at source?
 
-We serve the optimized version of your page from cache as long as the underlying source page has not changed. However, when the source does change for **Recover Content Visibility**, our system automatically refreshes so AI agents always receives the most up-to-date content. This is because we use low cache time to live (TTL) settings (by order of minutes) so that any content update on your site triggers a new optimization within that window. For content opportunities like **Add LLM-Friendly Summaries**, Adobe Brand Visibility monitors the source page for changes. If a change is detected, we pause the optimization and flag it for human review to prevent content drift between the agent-visible page and human-visible page.
+We serve the optimized version of your page from cache as long as the underlying source page has not changed. However, when the source does change for **Recover Content Visibility**, our system automatically refreshes so AI agents always receives the most up-to-date content. This is because we use low cache time to live (TTL) settings (by order of minutes) so that any content update on your site triggers a new optimization within that window. For content opportunities like **Add LLM-Friendly Summaries**, Adobe Brand Visibility monitors the source page for changes. If a change is detected, we pause the optimization and flag it for human review to prevent content drift between the agent-visible page and human-visible page. To detect updates, Adobe Brand Visibility relies on the `Last-Modified` HTTP response header of the source page. Each time an optimization is served for a page, this header is checked to determine whether the source content has changed since the suggestion was deployed. If the `Last-Modified` header is absent, the optimization is skipped, since there is no reliable signal to detect that the page has been updated.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
+
+Q: Do I need to purge my CDN cache to allow optimizations?
+
+In general, no. Purging is only required if a cache policy at your CDN level is forcing stale content to be served, bypassing the Optimize at Edge service. In that case, once the suggestion is deployed, purge the CDN cache only for LLM traffic.
 
 Q. Is Optimize at Edge only for sites using Adobe Edge Delivery Service (EDS)?
 
