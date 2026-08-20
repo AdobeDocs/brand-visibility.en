@@ -71,10 +71,11 @@ Opportunities that can improve the agentic web experience are supported with Opt
 
 Start the onboarding process in your Adobe Brand Visibility account:
 
-1. Go to **Customer Configuration** and click the **CDN Configuration** tab and complete the configuration.
+1. Go to **Brands Management**.
 
-   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/customer-configurations-cdn.png)
-
+   ![Brands Management — CDN log forwarding](/help/assets/brand-centric-experience/brands-management-cdn.png)
+   
+1. Click the **CDN** label and complete the configuration.
 1. For AEM Cloud Service managed Fastly customers, the routing setup is self-serve and can be completed directly in the Adobe Brand Visibility UI. For customers using other CDN providers, your IT/CDN team needs to complete the required setup and prerequisites. You can also refer to the example CDN guides provided below for additional guidance.
 
 >[!NOTE]
