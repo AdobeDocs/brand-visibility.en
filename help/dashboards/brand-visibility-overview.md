@@ -69,10 +69,8 @@ The following table summarizes how Brand Presence metrics have changed in the en
 | Trial | Enhanced | Notes |
 |---|---|---|
 | **Visibility Score** | **Brand Visibility** | Renamed. Brand Visibility measures the percentage of prompts where your brand is mentioned. |
-| **Brand Mentions** | **Responses with Mentions** | Renamed. Calculated using the same methodology as the trial experience - each response is counted once if your brand is mentioned. |
-| **Citations** | **Responses with Citations** | Renamed. Calculated using the same methodology as the trial experience - each response is counted once if your website is cited. |
-| - | **Mentions** | **New.** Counts every occurrence of your brand within AI-generated responses. |
-| - | **Citations** | **New.** Counts every citation occurrence within AI-generated responses. |
+| **Brand Mentions** | **Mentions** | Renamed. Calculated using the same methodology as the trial experience - each response is counted once if your brand is mentioned. |
+| **Citations** | **Citations** | Renamed. Calculated using the same methodology as the trial experience - each response is counted once if your website is cited. |
 | - | **Source Visibility** | **New.** Measures how often your website is used as a source in AI-generated responses. |
 | **Popularity** | **Topic Volume** | Replaced with the actual search volume for a topic instead of a High, Medium, or Low classification. |
 | **Share of Voice** | **Share of Voice** | Updated methodology that incorporates search demand and ranking position to provide a more representative measure of your brand's visibility. |
@@ -89,4 +87,4 @@ Prompt organization has also been updated in the enhanced experience.
 
 >[!NOTE]
 >
->Some metrics in the enhanced experience use updated methodologies and additional data sources. As a result, values may differ from those shown during the trial experience. When comparing historical performance, use **Responses with Mentions** and **Responses with Citations** for the closest comparison to the trial metrics, and focus on overall trends rather than direct one-to-one metric comparisons.
+>Some metrics in the enhanced experience use updated methodologies and additional data sources. As a result, values may differ from those shown during the trial experience. When comparing historical performance, use **Mentions** and **Citations** for the closest comparison to the trial metrics, and focus on overall trends rather than direct one-to-one metric comparisons.
