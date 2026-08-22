@@ -111,17 +111,6 @@ Set routing for the following user agents:
 >
 >Apply the Optimize at Edge routing rule only to agentic HTML page traffic. A common setup is to use request-side criteria such as **File Extension** to match `html` and `EMPTY_STRING` for extensionless page URLs. If your site serves HTML from other URL patterns, or includes extensionless non-page routes such as API endpoints, refine the rule with additional path-based criteria.
 
-Combine the following criteria on the routing rule using **Match All**:
-
-* **Hostname** is one of your site hostnames.
-* **User Agent** is one of the agents listed above.
-* **File Extension** is one of `html` and `EMPTY_STRING`.
-* **Request Header** `x-edgeoptimize-request` **does not exist**.
-
->[!IMPORTANT]
->
->Do not add a **Request Header** criterion for `x-edgeoptimize-api-key`. That header is injected by this same rule, so if the request is re-evaluated later in the delivery path — for example at a parent server in a tiered distribution — the criterion no longer matches and the request is sent to your default origin instead of Edge Optimize. Use the `x-edgeoptimize-request` criterion together with the Advanced XML snippet in step 9 instead.
-
 ![Set routing criteria](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
 ### 2. Set Origin and SSL behavior
@@ -179,22 +168,17 @@ Set `x-forwarded-host` header to `{{builtin.AK_HOST}}`
 
 ### 9. Site Failover
 
-The Site Failover configuration has two parts: a failover behavior inside the main Optimize at Edge routing rule and a sibling rule that adds a response header when fallback occurs.
+The Site Failover configuration has two parts: the failover behavior (configured inside the main optimize-at-edge routing rule) and a separate failover test header rule.
 
-#### 9a. Configure the Site Failover behavior
+#### 9a. Site Failover Behavior (inside the main optimize-at-edge routing rule)
 
-Inside the main Optimize at Edge routing rule, create a child rule named **Site Failover Behavior**. Set it to **Match Any** and add these criteria:
-
-* **Response Status Code** is in the range `400` through `599`.
-* **Origin Timeout** is `Yes`.
+Inside the main routing rule, configure the Site Failover behavior and the Advanced XML snippet as follows:
 
 >[!IMPORTANT]
 >
 >The XML snippet in this step requires the **Advanced** behavior. In some Akamai environments, this behavior is not available for self-service editing. If you do not see the **Advanced** option, contact your Akamai account team or Akamai support to enable the required configuration.
 
 ![Site Failover](/help/assets/optimize-at-edge/akamai-step9-failover.png)
-
-![Configure the Site Failover behavior](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
 Add the request header `x-edgeoptimize-request` with value `fo` through Advanced XML:
 
@@ -210,20 +194,19 @@ Add the request header `x-edgeoptimize-request` with value `fo` through Advanced
 
 ![Failover Behaviors](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9b. Configure the failover response header rule
+#### 9b. Failover Test Header rule (sibling rule)
 
 >[!IMPORTANT]
 >
 >Create the **EdgeOptimize Failover - Test Header** rule as a **sibling** (at the same level) of the routing rules — **not** nested inside them. In the Akamai Property Manager rule tree, the hierarchy should look like:
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->  ▼ Optimize at Edge Routing               ← routing child
->    Site Failover Behavior                 ← nested child
->  EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Parent Rule
+>  ▶ Optimize at Edge Routing     ← routing rule
+>    EdgeOptimize Failover - Test Header       ← sibling, same level
 >```
 >
->The sibling rule is evaluated when Akamai recreates the failed request for the original hostname. The Advanced XML snippet in step 9a tags that request with `x-edgeoptimize-request: fo`, and the `x-edgeoptimize-request` criterion on the routing rule prevents it from being sent to Edge Optimize again.
+>This ensures the failover test header rule evaluates for **all** routing rules, not just one.
 >
 >Also ensure the **Optimize at Edge Routing** rule is not overridden by any later matching rule that changes the origin, caching behavior, or cache ID for the same requests. If another matching rule resets these behaviors, Optimize at Edge routing or caching may not work as expected.
 
@@ -231,12 +214,12 @@ If the request header `x-edgeoptimize-request` value is `fo`, then set the outgo
 
 ![Failover Rules](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
 
-Site Failover ensures that if Edge Optimize returns an error or times out, Akamai recreates the request for your original hostname so the visitor still receives the site's normal response.
+Site Failover ensures that if Edge Optimize returns a `4XX` or `5XX` error, the request is automatically routed back to your default origin so the end-user still receives a response.
 
 | Scenario | Behavior |
 | --- | --- |
-| Edge Optimize returns `2XX` or `3XX` | The optimized response is served. `x-edgeoptimize-request-id` is present. |
-| Edge Optimize returns `4XX`–`5XX`, or the origin times out | The request is recreated for the original hostname. The response includes `x-edgeoptimize-fo: true`. |
+| Edge Optimize returns `2XX` | Optimized response is served to the client. |
+| Edge Optimize returns `4XX` or `5XX` | Request is routed back to the default origin. |
 
 ## Verify the setup
 
