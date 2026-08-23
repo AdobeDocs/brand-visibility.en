@@ -172,7 +172,12 @@ The Site Failover configuration has two parts: the failover behavior (configured
 
 #### 9a. Site Failover Behavior (inside the main optimize-at-edge routing rule)
 
-Inside the main routing rule, configure the Site Failover behavior and the Advanced XML snippet as follows:
+Inside the main Optimize at Edge routing rule, create a child rule named **Site Failover Behavior**. Set it to **Match Any** and add these criteria:
+
+* **Response Status Code** is in the range `400` through `599`.
+* **Origin Timeout** is `Yes`.
+
+Add the Site Failover behavior and the Advanced XML snippet to that child rule.
 
 >[!IMPORTANT]
 >
@@ -201,9 +206,10 @@ Add the request header `x-edgeoptimize-request` with value `fo` through Advanced
 >Create the **EdgeOptimize Failover - Test Header** rule as a **sibling** (at the same level) of the routing rules — **not** nested inside them. In the Akamai Property Manager rule tree, the hierarchy should look like:
 >
 >```
->▼ Parent Rule
->  ▶ Optimize at Edge Routing     ← routing rule
->    EdgeOptimize Failover - Test Header       ← sibling, same level
+>▼ Optimize at Edge                          ← parent rule
+>  ▼ Optimize at Edge Routing                ← routing rule
+>      Site Failover Behavior                ← child of the routing rule
+>  EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
 >This ensures the failover test header rule evaluates for **all** routing rules, not just one.
