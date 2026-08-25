@@ -65,7 +65,7 @@ There are two ways to configure CloudFront for Optimize at Edge:
 
 >[!NOTE]
 >
->Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>Guided setup is available as an early access feature for eligible accounts. For onboarding assistance, contact your Adobe account team or email [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manual setup
 

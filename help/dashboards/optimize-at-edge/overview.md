@@ -79,7 +79,7 @@ Start the onboarding process in your Adobe Brand Visibility account:
 1. For AEM Cloud Service managed Fastly customers, the routing setup is self-serve and can be completed directly in the Adobe Brand Visibility UI. For customers using other CDN providers, your IT/CDN team needs to complete the required setup and prerequisites. You can also refer to the example CDN guides provided below for additional guidance.
 
 >[!NOTE]
->Please refer to the step by step guides below that cover the full onboarding flow. For issues not resolved by the guides, you can reach out to `llmo-at-edge@adobe.com`.
+>Please refer to the step by step guides below that cover the full onboarding flow. For issues not resolved by the guides, you can reach out to `abv-at-edge@adobe.com`.
 
 Requirements for your IT/CDN team:
 
@@ -112,7 +112,7 @@ To guide the setup process, select your CDN provider below and follow the corres
 
 >[!NOTE]
 >
->If your CDN provider is not listed above, or if you do not find your domain or email in the Adobe Brand Visibility UI, please reach out to `llmo-at-edge@adobe.com` for onboarding assistance. Once the setup configurations are complete, you can deploy suggestions for Optimize at Edge opportunities in Adobe Brand Visibility.
+>If your CDN provider is not listed above, or if you do not find your domain or email in the Adobe Brand Visibility UI, please reach out to `abv-at-edge@adobe.com` for onboarding assistance. Once the setup configurations are complete, you can deploy suggestions for Optimize at Edge opportunities in Adobe Brand Visibility.
 
 Each CDN setup guide above includes detailed verification steps at the end to confirm that agentic traffic is being routed correctly and that human traffic remains unaffected.
 
@@ -248,7 +248,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 Q. What happens if I'm not onboarded to Optimize at Edge yet?
 
-If you click **Deploy optimizations** before completing the required setup, nothing will be applied to your site. Instead, a pop-up dialog prompts you to contact our team at `llmo-at-edge@adobe.com` for onboarding assistance. Until onboarding is complete, you can still explore the detected opportunities and suggestions, but the one-click deployment workflow will remain inactive.
+If you click **Deploy optimizations** before completing the required setup, nothing will be applied to your site. Instead, a pop-up dialog prompts you to contact our team at `abv-at-edge@adobe.com` for onboarding assistance. Until onboarding is complete, you can still explore the detected opportunities and suggestions, but the one-click deployment workflow will remain inactive.
 
 Q: What happens when the content is updated at source?
 

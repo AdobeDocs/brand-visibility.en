@@ -77,7 +77,7 @@ To start routing agentic traffic to Edge Optimize:
 
    To disable routing at any time, return to the **Deploy optimizations to AI agents** section in the **CDN configuration** tab and click **Disable**.
 
-Additionally, if you require any help with the above steps, reach out to your Adobe account team or `llmo-at-edge@adobe.com`.
+Additionally, if you require any help with the above steps, reach out to your Adobe account team or `abv-at-edge@adobe.com`.
 
 ## Troubleshooting
 
@@ -123,7 +123,7 @@ Use the list below to identify the error and follow the directions.
 
    **Recommendation:** Log out of Adobe Brand Visibility and log back in, then try enabling routing again.
 
-If the issue persists, reach out to your Adobe account team or `llmo-at-edge@adobe.com`.
+If the issue persists, reach out to your Adobe account team or `abv-at-edge@adobe.com`.
 
 ## (Optional) Verify the Setup
 
