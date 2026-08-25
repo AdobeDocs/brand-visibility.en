@@ -48,10 +48,12 @@ Before setting up the CloudFront configuration, ensure you have:
 
 There are two ways to configure CloudFront for Optimize at Edge:
 
-* [**Option 1: Guided setup in Adobe Brand Visibility (recommended)**](#option-1-guided-setup-in-adobe-brand-visibility) — Use Adobe Brand Visibility to deploy the routing configuration.
-* [**Option 2: Manual setup**](#option-2-manual-setup) — Configure the routing in the AWS console.
+* [**Option 1: Guided setup in Adobe Brand Visibility (recommended)**](#option-1-guided-setup-in-adobe-brand-visibility) - Use Adobe Brand Visibility to deploy the routing configuration.
+* [**Option 2: Manual setup**](#option-2-manual-setup) - Configure the routing in the AWS console.
 
 ## Option 1: Guided setup in Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
