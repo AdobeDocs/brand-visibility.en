@@ -50,6 +50,8 @@ There are two ways to configure Akamai for Optimize at Edge:
 
 ## Option 1: Guided setup in Adobe Brand Visibility
 
+>[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+
 Guided setup requires an Akamai EdgeGrid API client in your own Akamai account, with **Property Manager (PAPI) — READ-WRITE** access to the target property's group and contract and permission to activate property versions on Akamai Staging and Production. Adobe Brand Visibility uses these credentials only for the setup and does not store them.
 
 ### Prepare the Akamai EdgeGrid API client
