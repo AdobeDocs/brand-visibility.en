@@ -136,7 +136,7 @@ Set the cache key variable `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` to `LLMCLIENT=TRUE;X
 ### 5. Modify Incoming Request Headers
 
 Set the following incoming request headers:
-`x-edgeoptimize-api-key` to the API Key retrieved from LLMO
+`x-edgeoptimize-api-key` to the API Key retrieved from Adobe Brand Visibility
 `x-edgeoptimize-config` to `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` to `{{builtin.AK_URL}}`
 
@@ -265,6 +265,8 @@ The response should **not** contain the `x-edgeoptimize-request-id` header. The 
 | `x-edgeoptimize-request-id` | Present — contains a unique request ID | Absent |
 | `x-edgeoptimize-fo` | Present only if failover occurred (value: `true`) | Absent |
 
-{{verify-routing-status-in-ui}}
+The status of the traffic routing can also be checked in the Adobe Brand Visibility UI. Navigate to **Customer configuration** and select the **CDN configuration** tab.
+
+![Deploy optimizations to AI agents — completed](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-akamai.png)
 
 {{return-to-overview}}
