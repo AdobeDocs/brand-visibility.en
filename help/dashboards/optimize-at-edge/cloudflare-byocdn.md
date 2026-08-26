@@ -84,6 +84,8 @@ For the manual setup, you must manually link the Worker to your domain. See [Add
 
 ## Option 1: Guided setup in Adobe Brand Visibility
 
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+
 1. Open **CDN Configuration** for the URL you want to configure.
 2. In **Deploy Optimizations to AI Agents**, select **Enable** if needed.
 3. Select **Deploy routing in Cloudflare**.
