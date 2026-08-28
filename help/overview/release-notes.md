@@ -5,7 +5,7 @@ description: Review the release notes for Adobe Brand Visibility, including new 
 
 # Release Notes
 
-Adobe Brand Visibility is updated regularly with new features, enhancements, and bug fixes. Review the release notes below, listed in reverse chronological order, to learn what's changed in each release.
+Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
 ## 2026-08-20
 
