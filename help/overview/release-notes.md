@@ -1,0 +1,243 @@
+---
+title: Release Notes
+description: Review the release notes for Adobe Brand Visibility, including new features, enhancements, and bug fixes for each release.
+---
+
+# Release Notes
+
+Adobe Brand Visibility is updated regularly with new features, enhancements, and bug fixes. Review the release notes below, listed in reverse chronological order, to learn what's changed in each release.
+
+## 2026-08-20
+
+**What's new:**
+
+* **Simplified Mentions and Citations Metrics for Paying Customers** - The metrics **Responses with Mentions** and **Responses with Citations** are renamed to **Mentions** and **Citations**. Individual occurrence counting is removed in favor of simpler, response-based counts.
+
+## 2026-08-04
+
+**What's new:**
+
+* **Adobe Brand Visibility is now Generally Available** - LLM Optimizer is rebranded as Adobe Brand Visibility, with a unified enterprise workflow. See [What's New in Adobe Brand Visibility](/help/overview/whats-new.md).
+* **[AI Visibility](/help/dashboards/ai-visibility.md)** - Real-time brand presence across AI search, powered by Semrush Enterprise AIO data, with competitive benchmarking.
+* **Self-Service Brand & Domain Onboarding** - Manage multiple brands as a paying customer, or a single domain as a trial user. See [Quickstart](/help/overview/quick-start.md).
+* **Prompt Strategy** - High-impact prompts sourced from Semrush, Google Search Console, Synthetic Personas, and Citation Attempts. See [Prompt Management](/help/dashboards/prompt-management.md).
+* **[Brand Presence](/help/dashboards/brand-visibility-overview.md)** - Continuous monitoring of Share of Voice, Brand Visibility, and Source Visibility metrics.
+* **[Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md)** - Organize optimization strategy with deployment tracking and lifecycle management.
+* **[Impact Measurement Engine](/help/dashboards/opportunities/impact-measurement-engine.md)** - Measure the effectiveness of Recover Content Visibility optimizations by tracking citation rate changes.
+
+## 2026-08-01
+
+**What's new:**
+
+* Announced the Adobe Brand Visibility launch on August 3, with upgraded [AI Visibility](/help/dashboards/ai-visibility.md), Prompt Strategy, Brand Presence metrics, and [Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md) features.
+
+## 2026-06-05
+
+**What's new:**
+
+* **[Referral Traffic](/help/dashboards/referral-traffic.md) Insights Enhancements** - Model and platform changes are now visualized with vertical markers and hover tooltips, including a marker for the May 7 ChatGPT linking update.
+* **[Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md): Claude Support** - Content optimization workflows now support Claude models.
+* **CDN Onboarding Enhancements** - Fastly support expanded for [AEM Cloud Service Managed CDN](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md) with WAF-protected domains, using 1-click onboarding.
+
+## 2026-05-22
+
+**What's new:**
+
+* **Preview Mode Enhancements** - Locked [opportunities](/help/dashboards/opportunities-overview.md) display experience previews across all opportunity types.
+* **PDF Export Expansion** - PDF export is now available for [Reddit](/help/dashboards/opportunities/reddit-sentiment-analysis.md), [YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md), and [Cited Analysis](/help/dashboards/opportunities/cited-sentiment-analysis.md) opportunities.
+* **Prompting Strategy Checklist** - A five-step guided setup covering CDN, Google Search Console, web analytics, manual prompt upload, and prompt suggestions. See [Quickstart](/help/overview/quick-start.md).
+* **[Customer Configuration](/help/dashboards/customer-configuration.md) Improvements** - Automatic brand market addition during CSV upload, a new CSV preview step, and AWS region selection for [BYOCDN log forwarding](/help/overview/log-forwarding/log-forwarding-overview.md).
+
+## 2026-05-09
+
+**What's new:**
+
+* **[Google Analytics integration](/help/dashboards/google-analytics-integration.md)** - Now generally available for paying customers to measure [Referral Traffic](/help/dashboards/referral-traffic.md).
+* **[Brand Presence](/help/dashboards/brand-visibility-overview.md) Enhancements** - Sentiment Movers now includes a Region column, Insights Tables are reordered by metric value, the Market Landscape legend is filtered, and data outage periods are visualized.
+* **[Opportunities](/help/dashboards/opportunities-overview.md): CSV Export** - Export 4xx/5xx/403 error opportunity data grouped by URL and User Agent.
+
+## 2026-04-25
+
+**What's new:**
+
+* **Brand-Centric Experience Enhancements** - A list view for brands with sortable columns, Category Management with search and inline editing, and an improved primary URL selection and onboarding wizard. See [Brand Centric experience](/help/overview/quick-start.md#brand-centric-experience).
+* **[Agentic Traffic](/help/dashboards/agentic-traffic.md) Support** - Bot taxonomy expanded to include OAI-AdsBot and Google Action Agent variants.
+* **Optimize at Edge for Adobe Managed CDN** - 1-click setup now available in the UI for [AEM Cloud Service Fastly CDN](/help/dashboards/optimize-at-edge/aemcs-managed-cdn.md) customers.
+* **Chrome extension for [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) Validator** - Released an extension to validate routing, check failover headers, and verify human traffic bypass.
+* **AI Content Visibility Checker** - Updated extension with clearer action paths, guided next steps, downloadable reports, and shareable insights.
+* **[Wikipedia Opportunity](/help/dashboards/opportunities/wikipedia-analysis.md)** - Export recommendations as structured PDFs with performance benchmarks and visual indicators.
+
+**Bug fixes:**
+
+* Fixed owned citation count deduplication and display in [Brand Presence](/help/dashboards/brand-visibility-overview.md).
+* Fixed handling of non-ASCII characters in brand aliases and topic names in [Customer Configuration](/help/dashboards/customer-configuration.md).
+
+## 2026-04-03
+
+**What's new:**
+
+* **Brand-Centric Experience - Now Generally Available** - New customers default to the brand-first UI with onboarding-driven setup. See [Brand Centric experience](/help/overview/quick-start.md#brand-centric-experience).
+* **[Adobe Analytics integration](/help/dashboards/adobe-analytics-integration.md) - Now Generally Available** - Paying customers can connect Adobe Analytics to measure referral traffic and business impact.
+* **Updated Trial Experience** - A guided path for deploying optimizations across 10 URLs for one opportunity type; other opportunities are blurred for paying customers. See [Quickstart](/help/overview/quick-start.md).
+* **Notifications** - An in-app bell notification alerts you when optimizations go live.
+
+## 2026-03-14
+
+**What's new:**
+
+* **CDN Configuration Redesign** - A modular, task-card layout with support for staging and production environments. See [BYOCDN Log Forwarding Overview](/help/overview/log-forwarding/log-forwarding-overview.md).
+* **[Brand Presence](/help/dashboards/brand-visibility-overview.md) Enhancements** - Multi-select topic filtering with aggregated insights, a gated User Intent column, and improved Share of Voice filtering.
+* **Regional & Platform Support** - UAE and Kuwait region support added.
+
+## 2026-03-06
+
+**What's new:**
+
+* **Overview Progress Banner** - A five-step onboarding banner with completion tracking and a guided step flow. See [Quickstart](/help/overview/quick-start.md).
+* **Google Search Console Prompt Table Redesign** - Checkbox selection with bulk "Add selection" and "Ignore selection" actions. See [Prompt Management](/help/dashboards/prompt-management.md).
+* **LLM Optimizer Icon in Adobe Experience Cloud** - A new icon added for paying customers' easy access.
+
+## 2026-03-03
+
+**What's new:**
+
+* **Market Expansion (Hong Kong)** - Hong Kong added to the country code map for market selection.
+* **Unified Popularity Model Support** - Both AI and human prompts now use LLM-based popularity estimation, with improved tooltips. See [Best Practices for Categories, Topics, Prompts, and Others to Track](/help/overview/best-practices-topics-prompts.md).
+* **Markdown Filter Support** - Added .md content type filtering with improved URL extension detection in [URL Inspector](/help/dashboards/url-inspector.md).
+* **Tooltip Enhancements** - Truncated names and column headers now display full text on hover.
+
+## 2026-02-21
+
+**What's new:**
+
+* **LLMO University** - A curated video library for learning Adobe Brand Visibility features and GEO best practices. See [Best Practices](/help/tutorials/best-practices.md).
+* **Citation Readability Banner** - The Overview page now shows content readability for AI models, with a [Recover Content Visibility](/help/dashboards/opportunities/recover-content-visibility.md) call-to-action.
+* **Opportunity Suggestions Improvements** - Consistent summarization ordering, selectable FAQ suggestions, corrected Wikipedia warnings, and an Optimized checkmark that replaces the citability score. See [Opportunities Overview](/help/dashboards/opportunities-overview.md).
+
+**Bug fixes:**
+
+* Fixed the [URL Inspector](/help/dashboards/url-inspector.md) Market column disappearing when a filter is applied.
+* Fixed an infinite refresh loop in [Referral Traffic](/help/dashboards/referral-traffic.md) at 110% browser zoom.
+* Fixed a visual flash in the CDN Configuration panel during loading. See [BYOCDN Log Forwarding Overview](/help/overview/log-forwarding/log-forwarding-overview.md).
+
+## 2026-02-16
+
+**What's new:**
+
+* **Google Search Console Integration - Now Generally Available** - Direct integration with Google Search Console for suggested prompts based on search queries. See [Best Practices for Categories, Topics, Prompts, and Others to Track](/help/overview/best-practices-topics-prompts.md).
+* **Ignore Suggested Prompts from Google Search Console** - Mark Google Search Console-suggested prompts as ignored to focus your workspace. See [Prompt Management](/help/dashboards/prompt-management.md).
+* **Global (WW) Region Support Update** - Global region configuration now automatically defaults to the US region.
+* **S3 Credential Rotation for CDN Log Forwarding** - Fastly and Akamai CDN users can rotate S3 credentials directly from [Customer Configuration](/help/dashboards/customer-configuration.md).
+
+**Bug fixes:**
+
+* Fixed [URL Inspector](/help/dashboards/url-inspector.md) filter application to cited domains data.
+* Fixed [Brand Presence](/help/dashboards/brand-visibility-overview.md) Market badge cutoff in flex containers.
+* Resolved a stack overflow error on the [Overview](/help/dashboards/dashboards-overview.md) page with large Brand Presence datasets.
+
+## 2026-02-07
+
+**What's new:**
+
+* **Weekly Email Digest with Key Metrics** - An optional weekly summary highlighting key Adobe Brand Visibility metrics.
+* **In-Product Bite-Sized Video Tutorials** - Contextual videos added across the product for quick learning.
+* **UI Terminology Update: "Region" to "Market"** - Updated terminology throughout the UI.
+* **Automatic CDN Configuration Checks** - Verification of page access blocking, with guided recommendations. See [BYOCDN Log Forwarding Overview](/help/overview/log-forwarding/log-forwarding-overview.md).
+* **Smarter Device Type Filtering for LLM Referral Traffic** - Filters now dynamically adjust based on available data. See [Referral Traffic](/help/dashboards/referral-traffic.md).
+* **Contextual Help Tooltips for [Referral Traffic](/help/dashboards/referral-traffic.md)** - Inline help tooltips added for quick explanations.
+* **New Wikipedia Analysis Experience (Offsite Optimization)** - A dedicated UI for improving Wikipedia presence, with Article Details, Market Comparison, and Suggestions tabs. See [Wikipedia Analysis](/help/dashboards/opportunities/wikipedia-analysis.md).
+* **Basic Access Control (Paid Customers Only)** - Access control using IMS user profiles, available to paying customers upon request. See [Access control](/help/dashboards/access-control.md).
+
+## 2026-01-23
+
+**What's new:**
+
+* **Taiwan Region Support for Categories** - Categories now support Taiwan as a selectable region.
+* **AI-Generated Content for the LLM-Friendly Summaries Opportunity** - The [Add LLM-friendly Summaries](/help/dashboards/opportunities/add-llm-friendly-summaries.md) opportunity now includes AI-generated summary suggestions for review and editing.
+* **In-Product "What's New" Dialog** - A dialog appears when release notes are published, to notify users of new capabilities. See [What's New in Adobe Brand Visibility](/help/overview/whats-new.md).
+* **Improved Custom Week Selection** - A multi-select picker for easier date selection as historical data coverage expands.
+
+## 2026-01-06
+
+**What's new:**
+
+* **Prompt Library Download Now Available** - Download a curated Prompt Library from the [Customer Configuration](/help/dashboards/customer-configuration.md) page, based on research with industry experts and analysis of 6,000+ customers.
+* **URL-Level Optimization Opportunities** - Visual indicators in [URL Inspector](/help/dashboards/url-inspector.md) surface URLs with optimization opportunities, and a URL Details dialog provides deeper insights.
+* **Enhanced "Other BYOCDN" Onboarding** - Support expanded for any customer CDN configuration. See [Other (Manual Upload)](/help/overview/log-forwarding/other.md).
+* **Execution Counts in URL Details** - View execution counts for both topics and prompts in the [URL Inspector](/help/dashboards/url-inspector.md) URL Details dialog.
+* **Unique Agents in [Agentic Traffic](/help/dashboards/agentic-traffic.md) Insights** - A new Unique Agents column displays agent counts and names via popovers.
+* **Google AI Mode Support in Germany** - [Brand Presence](/help/dashboards/brand-visibility-overview.md) tracking now includes Google AI Mode support in Germany.
+* **Enhanced Brand Presence Export** - The Data Insights export now includes trend data for Visibility Score, Mentions, and Owned Citations. See [Brand Visibility Overview](/help/dashboards/brand-visibility-overview.md).
+* **Topic Rationale Popovers Added** - Popovers explain why topics are popular or categorized in specific ways. See [Prompt Management](/help/dashboards/prompt-management.md).
+
+## 2025-12-15
+
+**What's new:**
+
+* **Cited Domains insight** - A new insight in [URL Inspector](/help/dashboards/url-inspector.md) rolls up citations to the domain level, to identify external domains influencing your brand narrative.
+
+## 2025-12-03
+
+**What's new:**
+
+* **Citation Attempts insight** - Available for owned URLs, showing when LLMs fetch pages as potential sources; excludes training bot traffic. See [Citation Attempt](/help/dashboards/citation-attempt.md).
+* **Agentic Traffic filtering** - You can now filter by Media fetchers and Action Agents in [Agentic Traffic](/help/dashboards/agentic-traffic.md). Action Agent hits indicate task attempts, and Media fetchers retrieve visual assets.
+* **Total prompt executions** - Shown in the [URL Inspector](/help/dashboards/url-inspector.md) URL details dialog, with aggregate execution counts at the Topics level.
+
+## 2025-12-01
+
+**What's new:**
+
+* **[Customer Configuration](/help/dashboards/customer-configuration.md) audit trail** - Full timestamps and user attribution across all entries.
+* **Category and brand alias editing** - Edit existing categories and brand aliases for greater flexibility in [Customer Configuration](/help/dashboards/customer-configuration.md).
+* **Visual change indicators** - Blue dots highlight newly added or modified prompts, categories, brand aliases, and other brands.
+* **Market Comparison chart enhancement** - Other brands configured in [Customer Configuration](/help/dashboards/customer-configuration.md) are now selectable in the Market Comparison chart.
+* **LLM Readability column** - Added to URL Performance Analysis in the [Agentic Traffic](/help/dashboards/agentic-traffic.md) view to show page content visibility to bots.
+
+## 2025-11-24
+
+**What's new:**
+
+* **[Overview](/help/dashboards/dashboards-overview.md) page** - A high-level insights view with direct navigation; shareable and exportable to PDF.
+* **[Customer Configuration](/help/dashboards/customer-configuration.md) enhancement** - Displays all prompts (user-added and auto-generated) as centralized Topics and prompts tracking.
+* **Aggregated prompt executions** - Displayed at the Topics level for a clearer view of frequently executed topics. See [Prompt Management](/help/dashboards/prompt-management.md).
+* **Accessibility improvements** - Multiple enhancements made to improve accessibility.
+
+## 2025-11-14
+
+**What's new:**
+
+* **Improved login experience** - An in-app IMS Org selector for easy switching.
+* **Automated refresh on [Customer Configuration](/help/dashboards/customer-configuration.md)** - Displays generated categories during onboarding.
+* **Topics and Prompts counts** - Added to the Topics Filter and Prompts count for each Topic in the Data Insights Table. See [Prompt Management](/help/dashboards/prompt-management.md).
+* **[Agentic Traffic](/help/dashboards/agentic-traffic.md) Insights** - Global Trend view added to the Agentic Traffic Trend chart for comparison with global trends.
+* **User Agent filter** - Added to [Agentic Traffic](/help/dashboards/agentic-traffic.md) for deeper traffic source analysis.
+* **Unique agents in exported results** - Clearer insights into unique agents hitting each URL in [Agentic Traffic](/help/dashboards/agentic-traffic.md).
+
+**Bug fixes:**
+
+* Fixed mobile rendering issues with disappearing charts.
+* Fixed platform-specific query caching that could produce incorrect execution data.
+
+## 2025-10-30
+
+**What's new:**
+
+* **[Brand Presence](/help/dashboards/brand-visibility-overview.md)** - AI-generated prompts are now available during site onboarding, and auto-generated during the next execution cycle for existing sites.
+* **[Agentic Traffic](/help/dashboards/agentic-traffic.md) Insights** - A Global Trend view in the Agentic Traffic Trend chart enables brand comparison with global trends.
+* **[Customer Configuration](/help/dashboards/customer-configuration.md)** - Map exact URLs or URL prefixes when creating categories.
+
+**Bug fixes:**
+
+* Fixed encoding issues in CSV import and export for prompts, to ensure full character support.
+
+## 2025-10-14
+
+**General Availability:**
+
+* **Adobe LLM Optimizer** - General availability announcement for understanding and improving brand visibility in AI-powered search. See [Adobe Brand Visibility Overview](/help/overview/overview.md).
+* **[Brand Presence](/help/dashboards/brand-visibility-overview.md)** - Track brand appearance across LLMs with mentions, citation, sentiment, and share of voice insights.
+* **[Agentic](/help/dashboards/agentic-traffic.md) & [Referral Traffic](/help/dashboards/referral-traffic.md) Insights** - Understand LLM interactions with your content and how citations drive user visits.
+* **[URL Inspector](/help/dashboards/url-inspector.md)** - Analyze page performance in AI-driven search and competitive citation visibility.
+* **[Optimization Opportunities](/help/dashboards/opportunities-overview.md)** - Prescriptive recommendations to boost brand visibility.
+* **[Collaboration](/help/dashboards/collaboration.md)** - Invite teammates and export insights as CSV for deeper analysis.
