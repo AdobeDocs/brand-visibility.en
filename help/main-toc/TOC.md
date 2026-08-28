@@ -14,6 +14,7 @@ color: red
   + [Quickstart](/help/overview/quick-start.md)
   + [Best Practices](/help/tutorials/best-practices.md)
   + [Best Practices for Categories, Topics, Prompts, and Others to Track](/help/overview/best-practices-topics-prompts.md)
+  + [Release Notes](/help/overview/release-notes.md)
 + Dashboards{#dashboards}
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
   + [AI Visibility](/help/dashboards/ai-visibility.md)
