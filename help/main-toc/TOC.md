@@ -23,6 +23,7 @@ color: red
     + [Brand Visibility Overview](/help/dashboards/brand-visibility-overview.md)
     + [Brand Presence (powered by Semrush)](/help/dashboards/brand-presence-semrush.md)
     + [Brand Presence (Trial)](/help/dashboards/brand-presence-trial.md)
+    + [Brand Claims](/help/dashboards/brand-claims.md)
   + [Agentic Traffic](/help/dashboards/agentic-traffic.md)
   + [Referral Traffic](/help/dashboards/referral-traffic.md)
   + [URL Inspector](/help/dashboards/url-inspector.md)
