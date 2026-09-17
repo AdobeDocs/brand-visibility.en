@@ -277,7 +277,7 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-&nbsp;
+<div style="height: 2.5rem;"></div>
 
 >[!NOTE]
 >
