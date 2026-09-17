@@ -277,8 +277,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-<div style="height: 2.5rem;"></div>
+## More resources
 
->[!NOTE]
->
->For short, practical video tutorials on AI search and earning brand visibility in AI answers, visit [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
+For short, practical video tutorials on AI search and earning brand visibility in AI answers, visit [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
