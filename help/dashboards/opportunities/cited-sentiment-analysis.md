@@ -1,5 +1,5 @@
 ---
-title: Cited Sentiment Analysis
+title: Cited Web Sources Visibility & Reputation Analysis
 description: Learn how Adobe Brand Visibility analyzes top-cited URLs to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Insights
 ---
 
-# Cited Sentiment Analysis
+# Cited Web Sources Visibility & Reputation Analysis
 
 When AI systems answer questions about your brand, they rely on a set of top-cited URLs — third-party web pages that are frequently referenced in AI-generated responses. How your brand is portrayed on those pages directly shapes how AI systems represent it to users.
 
@@ -37,13 +37,12 @@ It surfaces four key metrics:
 - **Overall sentiment (pages)** — Aggregated sentiment toward your brand across analyzed pages.
 
 >[!NOTE]
->Cited Sentiment Analysis is currently in beta. Features and availability may change as the capability continues to develop.
 
 ![Cited Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## How it works
 
-Adobe Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics and generates recommendations to address perception gaps on the pages that matter most to AI systems.
+Adobe Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against other brands in the market, identifies recurring topics and generates recommendations to address perception gaps on the pages that matter most to AI systems.
 
 If no cited URLs are detected for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 
@@ -73,14 +72,14 @@ The **Performance** tab provides a detailed breakdown of how your brand is perfo
 
 ### Market Landscape
 
-Compares your brand's performance against associated brands and market competitors based on mentions across cited pages.
+Benchmarking against other brands in the market based on co-mention frequency.
 
 ![Market Landscape](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 It shows:
 
-- **Brand mentions in pages** — Your share of voice versus associated brands and market competitors.
-- **Market Tracking** — A filterable chart where you can select up to five competitor brands to compare share of voice across analyzed pages.
+- **Brand mentions in pages** — Your share of voice versus associated brands and other brands in the market.
+- **Market Tracking** — A filterable chart where you can select up to five other brands to compare share of voice across analyzed pages.
 
 ### Sentiment Analysis
 
@@ -111,7 +110,7 @@ Clicking **Details** on any topic opens a drill-down with an analysis summary an
 
 ## Try it in the demo
 
-See the Cited Sentiment Analysis opportunity in action by using the Frescopa demo environment - [View Cited Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+See the Cited Web Sources Visibility & Reputation Analysis opportunity in action by using the Frescopa demo environment - [View Cited Web Sources Visibility & Reputation Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Frequently asked questions
 
@@ -135,9 +134,9 @@ Share of voice is your brand's percentage of total brand mentions on a given pag
 
 AI citations show how many AI answers cited a given page. Higher AI citation counts indicate the page is actively being used by AI systems when generating responses about related topics making the sentiment on those pages especially important for your brand's AI representation.
 
-**How are market competitors identified?**
+**How are other brands in the market identified?**
 
-Competitors are identified automatically based on your brand's industry and the brands most frequently co-mentioned across the analyzed pages. You can also manually select up to five brands to compare in the Market Tracking chart.
+Other brands in the market are identified automatically based on your brand's industry and the brands most frequently co-mentioned across the analyzed pages. You can also manually select up to five brands to compare in the Market Tracking chart.
 
 **How often is the analysis updated?**
 

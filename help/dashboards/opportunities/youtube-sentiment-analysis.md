@@ -1,5 +1,5 @@
 ---
-title: YouTube Sentiment Analysis
+title: Cited YouTube Visibility & Reputation Analysis
 description: Learn how Adobe Brand Visibility analyzes YouTube videos and comments to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Content strategy
 ---
 
-# YouTube Sentiment Analysis
+# Cited YouTube Visibility & Reputation Analysis
 
 YouTube is one of the most influential platforms shaping consumer perception and brand reputation. When AI systems respond to prompts about your brand, they increasingly cite YouTube videos as sources, making how your brand is discussed in that content a direct input into AI-generated responses.
 
@@ -39,13 +39,12 @@ It analyzes your brand across six dimensions:
 - **Overall sentiment (comments)** — Aggregated sentiment toward your brand across comments.
 
 >[!NOTE]
->YouTube Sentiment Analysis is currently in beta. Features and availability may change as the capability continues to develop.
 
 ![YouTube Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## How it works
 
-Adobe Brand Visibility monitors YouTube videos cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited videos are detected, it analyzes those videos and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors and associated brands, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
+Adobe Brand Visibility monitors YouTube videos cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited videos are detected, it analyzes those videos and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against other brands in the market and associated brands, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
 
 If no YouTube videos are cited for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 
@@ -74,7 +73,6 @@ The **Sources** table shows the YouTube videos driving the suggestion, with the 
 
 - **Video** — Title and link to the YouTube video.
 - **Channel** — The YouTube channel that published the video.
-- **Engagement** — Engagement level (Low, Medium, High).
 - **Brand Mentions** — Count of your brand mentions versus total mentions in the video.
 - **Share of Voice** — Your brand's share of mentions relative to all brands mentioned.
 - **Top 5 Brands** — The most mentioned brands in the video.
@@ -87,15 +85,15 @@ The **Performance** tab provides a detailed breakdown of how your brand is perfo
 
 ### Market Landscape
 
-Compares your brand's performance against associated brands and market competitors based on mentions.
+Market Landscape: comparison against other brands in the market based on mentions
 
 ![Market Landscape](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 It shows:
 
-- **Brand mentions in videos** — Your share of voice versus associated brands and market competitors.
+- **Brand mentions in videos** — Your share of voice versus associated brands and other brands in the market.
 - **Brand mentions in comments** — The same comparison across comment content.
-- **Market Tracking** — A filterable chart where you can select up to five competitor brands to compare share of voice across videos and comments.
+- **Market Tracking** — A filterable chart where you can select up to five other brands to compare share of voice across videos and comments.
 
 ### Sentiment Analysis
 
@@ -109,7 +107,6 @@ A detailed table of analyzed YouTube videos with the following columns:
 
 - **Video** — Title and link to the YouTube video.
 - **Channel** — The YouTube channel that published the video.
-- **Engagement** — Engagement level (Low, Medium, High).
 - **Brand Mentions** — Count of your brand mentions versus total mentions in the video.
 - **Share of Voice** — Your brand's share of mentions relative to all brands mentioned.
 - **Top 5 Brands** — The most mentioned brands in the video.
@@ -136,9 +133,9 @@ The **Topics** table appears in the same Performance view as the Videos table, s
 
 ## Try it in the demo
 
-See the YouTube Sentiment Analysis opportunity in action by using the Frescopa demo environment.
+See the Cited YouTube Visibility & Reputation Analysis opportunity in action by using the Frescopa demo environment.
 
-[View YouTube Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[View Cited YouTube Visibility & Reputation Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Frequently asked questions
 
@@ -162,9 +159,9 @@ Share of voice is your brand's percentage of total brand mentions within a given
 
 AI citations show how many AI answers cited a given video. Higher AI citation counts indicate the video is actively being used by AI systems when generating responses about related topics — making the sentiment in those videos especially important for your brand's AI representation.
 
-**How are market competitors identified?**
+**How are other brands in the market identified?**
 
-Competitors are identified automatically based on your brand's industry and the brands most frequently co-mentioned in the analyzed content. You can also manually select up to five brands to compare in the Market Tracking chart.
+Other brands in the market are identified automatically based on your brand's industry and the brands most frequently co-mentioned in the analyzed content. You can also manually select up to five brands to compare in the Market Tracking chart.
 
 **How often is the analysis updated?**
 
