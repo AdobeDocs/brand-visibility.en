@@ -34,8 +34,6 @@ It analyzes your brand across four dimensions:
 - **Brand mentions (threads)** — How frequently your brand is mentioned across analyzed threads.
 - **Overall sentiment (threads)** — Aggregated sentiment toward your brand across analyzed threads.
 
->[!NOTE]
-
 ![Reddit Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## How it works

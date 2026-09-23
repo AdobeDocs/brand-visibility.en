@@ -36,8 +36,6 @@ It surfaces four key metrics:
 - **Brand mentions (pages)** — How frequently your brand is mentioned across analyzed pages.
 - **Overall sentiment (pages)** — Aggregated sentiment toward your brand across analyzed pages.
 
->[!NOTE]
-
 ![Cited Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## How it works

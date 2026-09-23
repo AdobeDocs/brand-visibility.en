@@ -38,8 +38,6 @@ It analyzes your brand across six dimensions:
 - **Overall sentiment (videos)** — Aggregated sentiment toward your brand across video content.
 - **Overall sentiment (comments)** — Aggregated sentiment toward your brand across comments.
 
->[!NOTE]
-
 ![YouTube Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## How it works
