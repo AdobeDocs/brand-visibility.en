@@ -1,5 +1,5 @@
 ---
-title: Reddit Sentiment Analysis
+title: Cited Reddit Visibility & Reputation Analysis
 description: Learn how Adobe Brand Visibility analyzes Reddit threads to surface recommendations that improve your brand's perception and visibility in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
@@ -21,11 +21,11 @@ topic_v2:
     internal-label: Insights
 ---
 
-# Reddit Sentiment Analysis
+# Cited Reddit Visibility & Reputation Analysis
 
 Reddit is a critical data source for Large Language Models. When users ask AI assistants about your brand, the responses are influenced by Reddit content sentiment. How your brand is discussed across subreddits directly shapes how AI systems understand and represent it in generated responses.
 
-The Reddit Sentiment Analysis opportunity appears when Reddit threads are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited threads and their comments for sentiment, share of voice and recurring topics. The opportunity then surfaces prioritized recommendations to improve how your brand is perceived and cited by AI systems.
+The Cited Reddit Visibility & Reputation Analysis opportunity appears when Reddit threads are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited threads and their comments for sentiment, share of voice and recurring topics. The opportunity then surfaces prioritized recommendations to improve how your brand is perceived and cited by AI systems.
 
 It analyzes your brand across four dimensions:
 
@@ -34,14 +34,11 @@ It analyzes your brand across four dimensions:
 - **Brand mentions (threads)** — How frequently your brand is mentioned across analyzed threads.
 - **Overall sentiment (threads)** — Aggregated sentiment toward your brand across analyzed threads.
 
->[!NOTE]
->Reddit Sentiment Analysis is currently in beta. Features and availability may change as the capability continues to develop.
-
-![Reddit Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Cited Reddit Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## How it works
 
-Adobe Brand Visibility monitors Reddit threads cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited threads are detected, it analyzes those threads and their comments for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against market competitors, identifies recurring topics driving sentiment and generates recommendations to address perception gaps.
+Adobe Brand Visibility monitors Reddit threads cited by AI systems for prompts in your Brand Presence dashboard prompt set. When cited threads are detected, it analyzes those threads and their comments for brand mentions, sentiment, share of voice and AI citations. It compares brand performance against other brands in the market and identifies sentiment drivers.
 
 If no Reddit threads are cited for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 
@@ -70,7 +67,6 @@ The **Sources** table shows the Reddit threads driving the suggestion, with the 
 
 - **Thread** — Title and link to the Reddit thread.
 - **Subreddit** — The subreddit where the thread was posted.
-- **Engagement** — Engagement level (Low, Medium, High).
 - **Brand Mentions** — Count of your brand mentions versus total mentions in the thread.
 - **Share of Voice** — Your brand's share of mentions relative to all brands mentioned.
 - **Top 5 Brands** — The most mentioned brands in the thread.
@@ -83,14 +79,14 @@ The **Performance** tab provides a detailed breakdown of how your brand is perfo
 
 ### Market Landscape
 
-Compares your brand's performance against associated brands and market competitors based on mentions in threads.
+Market Landscape: compares brand mentions against other brands in the market
 
 ![Market Landscape](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 It shows:
 
-- **Brand mentions in threads** — Your share of voice versus associated brands and market competitors.
-- **Market Tracking** — A filterable chart where you can select up to five competitor brands to compare share of voice across threads.
+- **Brand mentions in threads** — Your share of voice versus associated brands and other brands in the market.
+- **Market Tracking** — A filterable chart where you can select up to five other brands to compare share of voice across threads.
 
 ### Sentiment Analysis
 
@@ -104,7 +100,6 @@ A detailed table of analyzed Reddit threads with the following columns:
 
 - **Thread** — Title and link to the Reddit thread.
 - **Subreddit** — The subreddit where the thread was posted.
-- **Engagement** — Engagement level (Low, Medium, High).
 - **Brand Mentions** — Count of your brand mentions versus total mentions in the thread.
 - **Share of Voice** — Your brand's share of mentions relative to all brands mentioned.
 - **Top 5 Brands** — The most mentioned brands in the thread.
@@ -126,9 +121,9 @@ Clicking **Details** on any topic opens a drill-down panel with two tabs:
 
 ## Try it in the demo
 
-See the Reddit Sentiment Analysis opportunity in action by using the Frescopa demo environment.
+See the Cited Reddit Visibility & Reputation Analysis opportunity in action by using the Frescopa demo environment.
 
-[View Reddit Sentiment Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[View Cited Reddit Visibility & Reputation Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Frequently asked questions
 
@@ -146,15 +141,15 @@ Overall sentiment reflects the aggregated tone of threads where your brand is me
 
 **What is Share of Voice?**
 
-Share of voice is your brand's percentage of total brand mentions within a given thread or across all analyzed threads, relative to all other brands mentioned.
+Your brand's percentage of total brand mentions within a thread relative to other brands in the market.
 
 **What are AI Citations?**
 
 AI citations show how many AI answers cited a given thread. Higher AI citation counts indicate the thread is actively being used by AI systems when generating responses about related topics — making the sentiment in those threads especially important for your brand's AI representation.
 
-**How are market competitors identified?**
+**How are other brands in the market identified?**
 
-Competitors are identified automatically based on your brand's industry and the brands most frequently co-mentioned in the analyzed threads. You can also manually select up to five brands to compare in the Market Tracking chart.
+Other brands in the market are identified automatically based on your brand's industry and the brands most frequently co-mentioned in the analyzed threads. You can also manually select up to five brands to compare in the Market Tracking chart.
 
 **How often is the analysis updated?**
 
