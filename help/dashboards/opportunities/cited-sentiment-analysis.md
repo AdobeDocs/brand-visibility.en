@@ -27,7 +27,7 @@ topic_v2:
 
 When AI systems answer questions about your brand, they rely on a set of top-cited URLs — third-party web pages that are frequently referenced in AI-generated responses. How your brand is portrayed on those pages directly shapes how AI systems represent it to users.
 
-The Cited Sentiment Analysis opportunity analyzes the top-cited URLs detected for prompts in your Brand Presence dashboard prompt set. It evaluates brand mentions, sentiment, share of voice and recurring topics across those pages. Afterwards, it surfaces prioritized recommendations to improve how your brand is perceived on the content AI systems rely on most.
+The Cited Web Sources Visibility & Reputation Analysis opportunity analyzes the top-cited URLs detected for prompts in your Brand Presence dashboard prompt set. It evaluates brand mentions, sentiment, share of voice and recurring topics across those pages. Afterwards, it surfaces prioritized recommendations to improve how your brand is perceived on the content AI systems rely on most.
 
 It surfaces four key metrics:
 
@@ -36,7 +36,7 @@ It surfaces four key metrics:
 - **Brand mentions (pages)** — How frequently your brand is mentioned across analyzed pages.
 - **Overall sentiment (pages)** — Aggregated sentiment toward your brand across analyzed pages.
 
-![Cited Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Cited Web Sources Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## How it works
 

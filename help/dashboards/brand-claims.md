@@ -122,4 +122,4 @@ From Brand Claims, you can investigate these opportunities to better understand 
 
 ![Brand Claims list filtered by the With opportunities preset, showing a claim influenced by cited YouTube videos](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-For example, a claim influenced by high-reach YouTube content may lead to a **YouTube Sentiment Analysis**, where you can review prioritized suggestions, supporting evidence, and recommended actions for addressing the perception.
+For example, a claim influenced by high-reach YouTube content may lead to a **Cited YouTube Visibility & Reputation Analysis**, where you can review prioritized suggestions, supporting evidence, and recommended actions for addressing the perception.

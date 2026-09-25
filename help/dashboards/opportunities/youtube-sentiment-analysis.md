@@ -27,7 +27,7 @@ topic_v2:
 
 YouTube is one of the most influential platforms shaping consumer perception and brand reputation. When AI systems respond to prompts about your brand, they increasingly cite YouTube videos as sources, making how your brand is discussed in that content a direct input into AI-generated responses.
 
-The YouTube Sentiment Analysis opportunity appears when YouTube videos are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited videos and their comments for sentiment, share of voice and recurring topics. It then surfaces prioritized recommendations to improve how your brand is perceived and represented in AI-generated responses.
+The Cited YouTube Visibility & Reputation Analysis opportunity appears when YouTube videos are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited videos and their comments for sentiment, share of voice and recurring topics. It then surfaces prioritized recommendations to improve how your brand is perceived and represented in AI-generated responses.
 
 It analyzes your brand across six dimensions:
 
@@ -38,7 +38,7 @@ It analyzes your brand across six dimensions:
 - **Overall sentiment (videos)** — Aggregated sentiment toward your brand across video content.
 - **Overall sentiment (comments)** — Aggregated sentiment toward your brand across comments.
 
-![YouTube Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Cited YouTube Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## How it works
 

@@ -25,7 +25,7 @@ topic_v2:
 
 Reddit is a critical data source for Large Language Models. When users ask AI assistants about your brand, the responses are influenced by Reddit content sentiment. How your brand is discussed across subreddits directly shapes how AI systems understand and represent it in generated responses.
 
-The Reddit Sentiment Analysis opportunity appears when Reddit threads are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited threads and their comments for sentiment, share of voice and recurring topics. The opportunity then surfaces prioritized recommendations to improve how your brand is perceived and cited by AI systems.
+The Cited Reddit Visibility & Reputation Analysis opportunity appears when Reddit threads are detected as citations for prompts in your Brand Presence dashboard prompt set. It analyzes those cited threads and their comments for sentiment, share of voice and recurring topics. The opportunity then surfaces prioritized recommendations to improve how your brand is perceived and cited by AI systems.
 
 It analyzes your brand across four dimensions:
 
@@ -34,7 +34,7 @@ It analyzes your brand across four dimensions:
 - **Brand mentions (threads)** — How frequently your brand is mentioned across analyzed threads.
 - **Overall sentiment (threads)** — Aggregated sentiment toward your brand across analyzed threads.
 
-![Reddit Sentiment Analysis dashboard](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Cited Reddit Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## How it works
 
