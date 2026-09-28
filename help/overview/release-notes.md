@@ -32,6 +32,102 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-09-26
+
+**What's new:**
+
+* **Brand Claims**
+  
+  * Report-level feedback – On a Brand Claims report, a claim cluster, or inline from the Top Claims / All Claims lists, you can now rate a claim thumbs-up/down with a comment, so the claims surfaced get more accurate over time.  
+
+* **AI Visibility**
+  
+  * Persistent model selection – Your chosen AI model now carries across the AI Visibility, Prompt Research, and Competitor Research tabs, so you're not re-selecting it every time you switch views. 
+
+  * Root-domain data indicator – In AI Visibility and Monthly Audience, a "Root domain data" badge appears when you've selected a subdomain or subfolder, so you don't mistake root-level numbers for data scoped to your selection. 
+
+* **URL Inspector**
+
+  * Multi-model platform filter – The platform filter now supports multi-select with an "All models" view so you can compare citation behavior across models. 
+
+  * Platform logos in citation details – Citation detail views show each AI platform's logo instead of a code list, so you can identify a citation's source at a glance. 
+
+  * Offsite opportunities from cited URLs – Third-party URLs cited by AI platforms, shown in URL Inspector's citation list, now surface an optimization badge linking to the matching Offsite Opportunity, so you can act on the gap directly instead of tracking it down separately. 
+
+* **Agentic Traffic**
+
+  * Meta AI and GitHub Copilot platforms – Both are now selectable in the Agentic Traffic platform filter, so their traffic is attributed correctly instead of folding into an "other" bucket. 
+
+* **Prompt Strategy**
+
+  * Optional dismiss reason – When dismissing a suggested prompt in Prompt Suggestions, you can now note why, so future suggestions get better calibrated instead of repeating the same rejected ones. 
+
+  * On-demand Search Console refresh – From Prompt Suggestions, pull a fresh GSC data set on demand instead of waiting on the schedule, with an accurate cooldown timer instead of a hardcoded "10 minutes." 
+
+* **Prompt Library**
+
+  * Unlimited tag nesting – In the Prompt Library's tag filter and picker (including CSV tag import/export), custom tags now support arbitrarily deep nesting, so your taxonomy isn't capped by the tool's structure. 
+
+* **Opportunities & Opportunity Workspace**
+
+  * Add experiment prompts to your library – From an experiment's performance report, promote prompts with a proven citation-rate lift straight into your Prompt Library, so winning prompts get reused instead of staying buried in a one-off report. 
+
+  * Cancel an in-progress optimization – From a running geo experiment, cancel it mid-flight with a confirmation dialog showing what gets rolled back, so a bad experiment doesn't have to run to completion before you can stop it. 
+
+  * Content Opportunities CSV export – The FAQ, Readability, Summarization, and TOC opportunity sections now export suggestion-level CSV, so you can analyze or share recommendations outside the app. 
+
+**Bug fixes:**
+
+* Fixed a case where switching organizations could briefly show the wrong organization's data. 
+
+* Fixed the filter popover Apply button rendering off-screen on short/mobile-height windows. 
+
+* Multiple localization fixes.
+
+* Fixed trial-gated opportunity cards showing fully blurred instead of visible-but-locked, so trial customers can see what they'd unlock before upgrading. 
+
+* Tag creation, renaming, and deletion now automatically retry on a transient server hiccup instead of surfacing an error you had to manually retry. 
+
+* Fixed coverage-gap prompt recommendations loading from the wrong data source and showing up empty. 
+
+* Fixed subfolder-tracked brands incorrectly scoping to the parent domain's data, which was overstating or misattributing visibility for product-line-specific brands. 
+
+## 2026-09-19
+
+**What's new:**
+
+* **Custom Tags in Early Access for paying customers** – Custom tags with bulk operations let paying customers organize large prompt libraries around their own taxonomy instead of the tool's default categories. 
+* **Multi-select platform filter in Agentic and Referral Traffic** – Filter by more than one platform at once across both dashboards.
+
+**Bug fixes:**
+
+* Fixed Brand Claims localization issues.
+
+## 2026-09-12
+
+**What's new:**
+
+* **On-demand Brand Claims for trial customers** – Trial customers can trigger a Brand Claims run themselves.   
+* **Source column in Prompt Library CSV exports** – Prompt exports now include the underlying source value directly, so customers doing downstream analysis don't have to cross-reference the app to know where a prompt came from. 
+* **Expanded agentic bot classification** – Several newly identified bots are now classified, with "Research" merged into "Chatbots," so agentic traffic reporting attributes visits correctly instead of lumping them into a catch-all bucket. 
+
+**Bug fixes:**
+
+* Fixed the Market Comparison "Mentioned" column always showing a static count instead of brands with actual mentions — customers were seeing misleading competitor data. 
+* Fixed the Overview sentiment chart plotting by prompt count instead of mention count.
+* Fixed GSC prompt cards being silently dropped after taxonomy migration — some customers were missing prompts with no indication why.
+* Fixed the error-page country filter showing raw codes instead of full country names.
+* Fixed sub-path sites re-prompting for CDN/Analytics setup instead of inheriting it from the domain root, and a related stuck-spinner bug.
+* Fixed the Brand Presence Citations KPI showing 0 despite valid underlying citations — customers likely assumed their content wasn't being cited at all.
+
+* Fixed the Top URL Performers description always showing a hardcoded count of 10 instead of the real number.
+
+## 2026-09-02
+
+**What's new:**
+
+* **Brand Claims** – Go beyond understanding whether your brand appears in AI-generated responses to uncover what AI systems are actually saying about it. Brand Claims surfaces the perceptions taking shape around your brand, highlights the ones that matter most, and reveals the sources influencing them. From there, you can understand what’s driving the narrative and turn those insights into strategies and opportunities to strengthen how your brand is represented in AI experiences. 
+
 ## 2026-08-20
 
 **What's new:**
