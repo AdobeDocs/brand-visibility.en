@@ -32,6 +32,26 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-10-03
+
+**What's new:**
+
+* **AI Visibility**
+    * **Explicit monthly snapshots** – A month selector replaces rolling date ranges, with month-over-month KPI comparisons and a "Data through" indicator for the current month, so what you select matches how the underlying data is calculated.
+* **Agentic Traffic & Referral Traffic**
+    * **Persistent custom date ranges** – Custom week selections, including partial weeks, now stay intact across refreshes and shared URLs, so a shared link opens to the exact dates you chose.
+* **Opportunities & Opportunity Workspace**
+    * **Clearer optimization checks** – In an experiment's URL list, optimized pages now show a green check and pages not confirmed as optimized show an orange warning with the HTTP status code, so you can see which pages still need attention.
+
+### Bug-fixes
+
+* Fixed removed competitors lingering in AI Visibility; they now disappear immediately from Market Comparison and Historical Comparison, with a loading overlay while metrics refresh.
+* Fixed the Agentic Traffic and Referral Traffic dashboards falling back to stale weeks and unexpectedly selecting Custom Weeks instead of using the current available data.
+* Fixed Prompt Strategy crashing entirely when a competitor domain was missing.
+* Fixed Opportunity Workspace content diff previews failing on stale download links; they now report missing source files.
+* Fixed deployed optimizations being labelled "Not Optimized" when their source content changed or Last-Modified headers were missing; they now stay "Optimized" with an explanatory warning.
+* Multiple localization fixes
+
 ## 2026-09-26
 
 **What's new:**
