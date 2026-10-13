@@ -32,6 +32,21 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-10-09
+
+**What's new:**
+
+* **Brand Claims**
+  * **Search in All Claims** – In Brand Claims, search claim text from the All Claims list, with counts, filters, and pagination staying in sync, so you can jump straight to a specific claim.
+* **AI Visibility**
+  * **Choose prompts before tracking** – When you track a topic in AI Visibility, you can now pick the individual prompts to add instead of adding every prompt automatically, so tracking covers only the prompts you want.
+* **Prompt Strategy**
+  * **Safer suggestion actions** – On Prompt Strategy suggestion cards, Track all now appears ahead of Dismiss, so you're less likely to dismiss a suggestion by accident.
+* **Prompt Library**
+  * **Clearer background progress** – Prompt imports, writes, and deletions now show more reliable status while the work continues in the background, so you can tell whether your changes are still processing or done.
+  * **Safer prompt deletion** – The deletion confirmation now warns that historical data will be permanently removed, and a redesigned feedback card lets you optionally explain why you're deleting, so you know what you're giving up before you confirm
+
+
 ## 2026-10-03
 
 **What's new:**
