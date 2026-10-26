@@ -32,6 +32,24 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-10-23
+
+**What's new:**
+
+* **Prompt Library**
+  * **Custom tags for paying customers** – Custom tags in Prompt Library are now available to all paying Adobe Brand Visibility customers so you can tag prompts to organize large prompt libraries around your own taxonomy.
+* **Opportunities & Opportunity Workspace**
+  * **Experiment completion notifications** – In Opportunity Workspace, you're now notified when an experiment completes, with a link straight to its results, so you don't have to keep checking back.
+
+## Bug-fixes
+
+* Fixed nested tag hierarchies in Prompt Library CSV files being corrupted by spreadsheet encoding.
+* Fixed URL Inspector using the wrong brand for requests from regional sites that share a hostname.
+* Fixed Summarization opportunities showing incorrect High Potential URL filtering and counts, and removed the display cap on the list. Deployment and rollback limits now count unique URLs.
+* Fixed rolled-back suggestions in Opportunity Workspace incorrectly returning to the Fixed status.
+* Multiple localization fixes.
+
+
 ## 2026-10-09
 
 **What's new:**
