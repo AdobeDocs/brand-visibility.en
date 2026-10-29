@@ -38,6 +38,7 @@ color: red
     + [Add Multimedia Transcript Summaries](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
     + [Add Table of Contents](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Simplify Complex Content](/help/dashboards/opportunities/simplify-complex-content.md)
+    + [Content Freshness](/help/dashboards/opportunities/content-freshness.md)
     + [Wikipedia Analysis](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Cited YouTube Visibility & Reputation Analysis](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Cited Reddit Visibility & Reputation Analysis](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
