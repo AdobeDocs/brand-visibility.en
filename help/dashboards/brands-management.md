@@ -205,7 +205,7 @@ Tags belong to a brand. When you create a tag, you choose the brand markets (cou
 
 #### Custom tags compared with categories {#custom-tags-compared-with-categories}
 
-Presentd below is a short comparison between categories and custom tags:
+Presented below is a short comparison between categories and custom tags:
 
 |  | Category and Subcategory | Custom tags |
 |---|---|---|
