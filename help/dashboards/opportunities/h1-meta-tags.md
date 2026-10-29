@@ -25,19 +25,19 @@ topic_v2:
 
 ## Why H1 and meta tags matter
 
-Your H1 heading, page title, and meta description are among the first things search engines and AI answer engines read to understand what a page is about. Clear, well-targeted tags help your pages rank for the searches that matter, earn more clicks from search results, and be represented accurately when AI-generated answers cite your content. When these tags are missing, too long, or vague, even valuable pages can be overlooked. H1 & Meta Tags finds the pages with the most room to improve and suggests a rewrite of all three tags. It supports both SEO (ranking in traditional search) and GEO (generative engine optimization: being understood and cited by AI answer engines).
+Your H1 heading, page title, and meta description are among the first things search engines read to understand what a page is about. Clear, well-targeted tags help your pages rank for the searches that matter and earn more clicks from search results. Rankings can also matter for AI answers: for some prompts, AI answer engines run their own web searches to find sources, so pages that rank well for those searches are easier for them to find. When these tags are missing, too long, or vague, even valuable pages can be overlooked. H1 & Meta Tags finds the pages with the most room to improve and suggests a rewrite of all three tags. It supports both SEO (ranking in traditional search) and GEO (generative engine optimization: being found by AI answer engines when they search the web).
 
 This opportunity is currently in beta. In ABV it appears as **[beta] Optimize H1 & Metatags**.
 
 ## Which pages we focus on
 
-ABV classifies the pages on your site by search intent so effort goes where it has the most impact. H1 & Meta Tags focuses on the pages that drive your revenue. Utility pages and other excluded page types are not included.
+ABV classifies the pages on your site by search intent: conversion, commercial (comparison and evaluation), and informational. H1 & Meta Tags covers all three and tailors each rewrite to the page's intent. Navigational pages and excluded page types, such as utility pages, are not included.
 
 ## How we choose which pages to optimize
 
 1. **Match each page to a keyword cluster.** ABV groups your pages into topic clusters based on the searches they serve, using search data from Semrush. The cluster supplies the page's primary keyword. Brand names (yours or your competitors') are filtered out. A page that doesn't belong to a relevant cluster is skipped rather than given a guessed keyword.
 2. **Pick the best page per keyword.** When several of your pages target the same cluster, only the strongest candidate is optimized, so your own pages don't compete with each other for the same search.
-3. **Check the current ranking.** The page must rank between positions 4 and 100 for its keyword. Pages in positions 4 to 20 are prioritized, because small improvements there can move a page onto the first page of results or higher on it. New pages that don't rank yet are still included, at lower priority. Pages already in the top 3 are left alone.
+3. **Check the current ranking.** ABV looks at pages that rank between positions 4 and 100 for their keyword, and at pages that don't rank for it yet. Pages in positions 4 to 20 are prioritized, because small improvements there can move a page onto the first page of results or higher on it. Pages that don't rank yet are included at lower priority. Pages already in the top 3 are left alone.
 4. **Confirm the page can be indexed.** Before any suggestion is generated, ABV confirms the page loads, is not marked noindex, is not blocked by robots.txt, and does not redirect to another site. A rewrite can't help a page that search engines and AI answer engines can't see.
 5. **Prioritize by opportunity.** Pages are ranked by search volume multiplied by the gap between the click-through rate the page could earn at a better position and the rate it earns today. Your biggest opportunities appear first.
 
@@ -67,7 +67,7 @@ When a tag has no issue but the rewrite is still a clear improvement, the sugges
 - **Page content:** suggestions stay grounded in what the page actually says. Claims, products, or offers that aren't on the page are not added.
 - **Brand guidelines:** when brand guidelines have been provided, they are factored into the rewrite so suggestions stay on-brand. Your existing title format (for example, a brand name after a separator) is kept.
 - **Search intent:** conversion pages get commercial framing that encourages action, while informational pages stay informational.
-- **Page type and locale:** H1 length is tuned to the page type (for example, shorter for a homepage), and spelling follows the page's language and region.
+- **Page type:** H1 length is tuned to the page type (for example, shorter for a homepage). Suggestions are currently generated in English.
 
 ## What you get
 
