@@ -44,6 +44,7 @@ color: red
     + [Cited Web Sources Visibility & Reputation Analysis](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Enrich Product Catalog](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md)
+    + [H1 & Meta Tags](/help/dashboards/opportunities/h1-meta-tags.md)
   + [Brands Management](/help/dashboards/brands-management.md)
   + [Customer Configuration](/help/dashboards/customer-configuration.md)
   + [Collaboration](/help/dashboards/collaboration.md)
