@@ -184,17 +184,17 @@ To create a category:
 
 ## Manage custom tags {#manage-custom-tags}
 
->[!NOTE]
+>[!IMPORTANT]
 >
->Custom tags are available to paying Adobe Brand Visibility customers.
+>Custom tags are available only to paying Adobe Brand Visibility customers.
 
 Custom tags let you label the prompts in your Prompt Library with your own terms. You can then find, filter and manage groups of prompts that matter to your team, beyond the Category and Subcategory that every prompt already has.
 
-You create and maintain tags for each brand in **Brands Management**. You assign them to prompts in the **Prompt Library**, or while you track new prompts from **Visibility Overview**, **Prompt Research** and **Market Comparison**.
+You can create and maintain tags for each brand in **Brands Management**. You assign them to prompts either in the **Prompt Library** or while you track new prompts from **Visibility Overview**, **Prompt Research** and **Market Comparison**.
 
 ### What are custom tags? {#what-are-custom-tags}
 
-A custom tag is a label that you define and attach to prompts. Each prompt can carry several tags, and the same tag can be used on many prompts.
+A custom tag is a label that you define and attach to prompts. Each prompt can carry several tags and the same tag can be used on multiple prompts.
 
 Tags can have two levels:
 
@@ -205,38 +205,36 @@ Tags belong to a brand. When you create a tag, you choose the brand markets (cou
 
 #### Custom tags compared with categories {#custom-tags-compared-with-categories}
 
+Presentd below is a short comparison between categories and custom tags:
+
 |  | Category and Subcategory | Custom tags |
 |---|---|---|
-| **Purpose** | Group prompts by common area of focus. | Label prompts by any dimension your team needs. |
+| **Purpose** | Group prompts by a common area of focus. | Label prompts by any dimension your team needs. |
 | **Required** | Every prompt has one category. The subcategory is optional. | Optional. |
 | **How many per prompt** | One category and at most one subcategory. | Several tags per prompt. |
 | **Where you manage them** | **Categories** tab in Brands Management. | **Tags** tab in Brands Management. |
 
-### Why use custom tags? {#why-use-custom-tags}
-
 Use custom tags to:
 
-* Group prompts in the way that suits your team, independently of their category.
-* Filter the Prompt Library to the prompts that belong to a group.
-* Apply or remove a label on many prompts at once.
+* Group prompts in the way that suits your team (independent of their category).
+* Filter the Prompt Library to the prompts that belong to a specific group.
+* Apply or remove a label on multiple prompts at once.
 * Keep your organization's terms when you import or export prompts as CSV.
 * Label new prompts while you track them, so they are organized from the start.
 
 ### How custom tags work {#how-custom-tags-work}
 
 * An administrator creates the tags and sub-tags for a brand in **Brands Management**.
-* Users assign tags to prompts in the **Prompt Library**: one prompt at a time, in bulk, or through CSV import.
+* Users assign tags to prompts in the **Prompt Library**: one prompt at a time, either in bulk or through CSV import.
 * When you track new prompts from **Visibility Overview**, **Prompt Research** or **Market Comparison**, you can add tags in the same dialog.
-* In the Prompt Library, the **Tags** column shows each prompt's tags, and the **Tags** filter narrows the list to prompts with the tags you choose.
+* In the Prompt Library, the **Tags** column shows each prompt's tags and the **Tags** filter narrows the list to prompts that have the tags you choose.
 
-### Access custom tags {#access-custom-tags}
-
-Custom tags are available in Adobe Brand Visibility.
+Keep in mind the following when working with custom tags:
 
 * To create, edit or delete tags, go to **Configuration** > **Brands Management**, open a brand and select the **Tags** tab.
 * To assign tags to prompts and filter by tag, go to **Prompt Management** > **Prompt Library**.
 
-You need permission to edit the brand configuration to manage tags or change the tags on prompts. Users without this permission can see tags but cannot change them.
+You need permission to edit the brand configuration to manage tags or change the tags on prompts. Users without permission can see tags but cannot change them. 
 
 ### Manage tags in Brands Management {#manage-tags-in-brands-management}
 
@@ -252,6 +250,8 @@ Use the search field above the table to find a tag by name.
 ![Tags tab in Brands Management listing tags and sub-tags with prompt counts, markets, and edit and delete actions](/help/dashboards/assets/brands-management-tags-tab.png)
 
 #### Create a tag {#create-a-tag}
+
+To create a tag:
 
 1. Go to **Configuration** > **Brands Management**.
 1. Select the edit icon on the brand.
@@ -272,12 +272,16 @@ Follow the steps to create a tag, and in **Parent tag** select the tag that the 
 
 #### Tag name rules {#tag-name-rules}
 
+When adding a tag name, be aware of the following rules: 
+
 * A name can be up to 100 characters long.
 * Names can contain letters, numbers, spaces and these characters: `. & - $ + ' # , ?`
-* Any other character is replaced with a space. If this changes your name, the dialog shows how it will be saved, for example `Will be saved as "Espresso Ristretto"`.
+* Any other character is replaced with a space. If this changes the name, the dialog shows how it will be saved, for example `Will be saved as "Espresso Ristretto"`.
 * Some names are reserved for built-in prompt labels and cannot be used: category, tag, intent, origin, type and source.
 
 #### Edit a tag {#edit-a-tag}
+
+To edit a tag:
 
 1. On the **Tags** tab, select the edit icon next to the tag.
 1. Change the **Name**, the **Markets** or the **Parent tag**.
@@ -289,27 +293,31 @@ When you rename a tag, the prompts that use it keep the tag and show the new nam
 
 >[!IMPORTANT]
 >
->If you clear a market in **Markets**, the tag and its sub-tags are permanently deleted in that market. Prompts in that market lose the tag. Adobe Brand Visibility asks you to confirm before it removes the market.
+>If you clear a market in **Markets**, the tag and its sub-tags are permanently deleted in that market. Prompts in that market lose the tag. Adobe Brand Visibility will ask you to confirm before removing the market.
 
 ![Edit tag dialog showing a name that will be saved with a slash replaced by a space](/help/dashboards/assets/brands-management-tags-edit-tag.png)
 
 #### Delete a tag {#delete-a-tag}
 
+To delete a tag:
+
 1. On the **Tags** tab, select the delete icon next to the tag.
 1. Review the confirmation message. It lists the markets the tag is deleted from, any sub-tags that are deleted with it and the number of prompts that use it.
 1. Select **Delete**.
 
-Deleting a tag removes it from all prompts that use it. The prompts themselves are not deleted, and they keep their other tags. Deleting a tag also deletes all of its sub-tags.
+Deleting a tag removes it from all prompts that use it. The prompts themselves are not deleted and they keep their other tags. Deleting a tag also deletes all of its sub-tags.
 
 ![Delete tag confirmation dialog listing the market and the number of prompts that use the tag](/help/dashboards/assets/brands-management-tags-delete-tag.png)
 
 ### Assign tags in the Prompt Library {#assign-tags-in-the-prompt-library}
 
-Go to **Prompt Management** > **Prompt Library** and select the brand and market. The **Tags** column shows the tags on each prompt. When a prompt has more tags than fit in the column, select **+ more** to see them all.
+To assign tags in the Prompt Library, go to **Prompt Management** > **Prompt Library** and select the brand and market. The **Tags** column shows the tags on each prompt. When a prompt has more tags than fit in the column, select **+ more** to see them all.
 
 ![Prompt Library with a Tags column, a Tags filter, and Assign tags and Remove tags buttons](/help/dashboards/assets/brands-management-tags-prompt-library.png)
 
 #### Add tags to one prompt {#add-tags-to-one-prompt}
+
+To add tags to a specific prompt:
 
 1. In the prompt's row, select **Edit**.
 1. In **Tags**, search for a tag and select it. Repeat to add more tags.
@@ -343,13 +351,15 @@ Use **Assign tags** and **Remove tags** to change the tags on many prompts in on
 1. The dialog confirms how many prompts the change applies to. Select the tags to add or remove.
 1. Select **Assign** or **Remove**.
 
-When the update finishes, the dialog shows how many prompts were updated, unchanged or failed, and lists any failed prompts with the reason. If the whole update fails, select **Try again**.
+When the update finishes, the dialog shows how many prompts were updated, unchanged or failed and lists any failed prompts with the reason. If the whole update fails, select **Try again**.
 
 ![Assign tags dialog with a tag selected for 4 prompts](/help/dashboards/assets/brands-management-tags-assign-tags.png)
 
 ![Tags updated dialog showing the number of prompts updated, unchanged, and failed](/help/dashboards/assets/brands-management-tags-assign-tags-result.png)
 
 #### Filter prompts by tag {#filter-prompts-by-tag}
+
+To filter prompts by tag:
 
 1. In the Prompt Library, open the **Tags** filter.
 1. Select one or more tags.
@@ -368,7 +378,7 @@ In the **tags** column:
 
 For example: `Product line > Espresso; Campaign > Holiday 2026`
 
-If a tag in the file does not exist yet, it is created during the import.
+If a tag in the file does not exist yet, it will be created during the import.
 
 ### Assign tags when you track prompts {#assign-tags-when-you-track-prompts}
 
@@ -387,7 +397,7 @@ When you track a topic from **Visibility Overview**, **Prompt Research** or **Ma
 
 Keep these points in mind:
 
-* The selected tags are applied to **all** the prompts you add in that step. To give prompts different tags, track them separately, or change their tags later in the Prompt Library.
+* The selected tags are applied to **all** the prompts you add in that step. To give prompts different tags, either track them separately or change their tags later in the Prompt Library.
 * Tags are specific to a brand and market. If you change the brand or market in the dialog, the selected tags are cleared.
 * If a prompt you track is already in your Prompt Library, its tags are replaced with the tags you select in the dialog. If you select no tags, its existing custom tags are removed.
 
