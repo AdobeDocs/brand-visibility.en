@@ -7,7 +7,7 @@ description: Learn how the Impact Measurement Engine validates the real-world im
 
 The Impact Measurement Engine validates whether an optimization deployed through Opportunity Workspace actually improved your AI visibility, turning a deployed recommendation into a measurable, verified outcome.
 
-For supported opportunity types, such as **Recover Content Visibility, Add Table of Contents, and Add LLM-friendly Summaries,** Impact Measurement Engine automatically measures optimization performance and surfaces key outcomes in Opportunity Workspace. When an eligible optimization is deployed, Adobe Brand Visibility:
+For supported opportunity types, such as **Recover Content Visibility, Add Table of Contents and Add LLM-friendly Summaries,** Impact Measurement Engine automatically measures optimization performance and surfaces key outcomes in Opportunity Workspace. When an eligible optimization is deployed, Adobe Brand Visibility:
 
 1. Captures the baseline performance before deploying the optimization.
 1. Deploys the optimization to the selected URLs.
@@ -43,17 +43,17 @@ No. You can optimize any pages. However, deployments that include *High Potentia
 
 **How does Impact Measurement Engine measure optimization impact?**
 
-When you deploy a supported opportunity like Recover Content Visibility, Impact Measurement Engine automatically generates a dedicated set of measurement prompts tailored to the selected URLs. These prompts measure the current performance of the pages before they are optimized, and are then rerun throughout the post-optimization period to quantify changes in AI responses.
+When you deploy a supported opportunity like Recover Content Visibility, Impact Measurement Engine automatically generates a dedicated set of measurement prompts tailored to the selected URLs. These prompts measure the current performance of the pages before they are optimized and are then rerun throughout the post-optimization period to quantify changes in AI responses.
 
 **Where can I view the measurement prompts? Do these count towards my Prompt quota?**
 
 Measurement prompts used for the experiment are available in the corresponding Strategy within Opportunity Workspace. These prompts are created specifically for the experiment and remain active only during the measurement period.
 
-To ensure an unbiased assessment, they are kept separate from your Prompt Library, do not count towards your Prompt quota, and automatically retire when the measurement period ends. This ensures your ongoing Brand Presence metrics remain unaffected by the experiments.
+To ensure an unbiased assessment, they are kept separate from your Prompt Library, do not count towards your Prompt quota and automatically retire when the measurement period ends. This ensures your ongoing Brand Presence metrics remain unaffected by the experiments.
 
 **What kind of insights does Impact Measurement Engine provide?**
 
-For supported opportunities, Impact Measurement Engine primarily reports changes in Citation Rate, along with additional insights such as top-performing URLs, newly cited URLs, and prompts that showed improved performance. These insights are available in the corresponding Strategy created in Opportunity Workspace.
+For supported opportunities, Impact Measurement Engine primarily reports changes in Citation Rate, along with additional insights such as top-performing URLs, newly cited URLs and prompts that showed improved performance. These insights are available in the corresponding Strategy created in Opportunity Workspace.
 
 **Does the impact analysis provide insights on every URL in the deployment?**
 
@@ -67,7 +67,7 @@ No. Impact Measurement Engine evaluates a fixed set of measurement prompts befor
 
 Impact analysis is generated only for eligible deployments. To qualify, a deployment should:
 
-* Include at least 20 URLs from the *High Potential URLs* filter in a single deployment
+* Include at least 20 URLs from the *High Potential URLs* filter in a single deployment.
 * Be for a supported opportunity, such as Recover Content Visibility, Add Table of Contents, and Add LLM-friendly Summaries.
 
 If these criteria aren't met, your pages will still be optimized but the corresponding Strategy with impact analysis may not be generated in Opportunity Workspace.
