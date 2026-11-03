@@ -55,7 +55,7 @@ The Content AI service analyzes publicly available content to build a knowledge 
 #### Configuration requirements
 
 * Add the `Spacecat/1.0` user agent to the allowlist in your site's robots.txt file or bot-traffic management rules.
-* Allowlist the IP addresses and CIDR ranges listed below in your CDN, firewall, or bot-traffic management configuration to enable Adobe Brand Visibility services to access your public-facing pages.
+* Allowlist the IP addresses and CIDR ranges listed below in your CDN, firewall or bot-traffic management configuration to enable Adobe Brand Visibility services to access your public-facing pages.
 * Ensure that public-facing pages are not blocked at the domain or CDN level. Restricted access can prevent Adobe Brand Visibility from analyzing content and generating insights and optimization recommendations.
 
 #### IP addresses to allowlist
@@ -87,11 +87,9 @@ To ensure that Adobe Brand Visibility can access your public-facing content, all
 
 #### Troubleshooting access issues
 
-If content visibility appears low in the dashboard or expected recommendations are missing, verify that Adobe Brand Visibility has access to your public-facing pages.
+If content visibility appears low in the dashboard or expected recommendations are missing, verify that Adobe Brand Visibility has access to your public-facing pages.Restricted access is a common cause of incomplete indexing and can affect capabilities such as FAQ opportunities, Brand Claims fact-checking and content recommendations.
 
-Restricted access is a common cause of incomplete indexing and can affect capabilities such as FAQ opportunities, Brand Claims fact-checking, and content recommendations.
-
-Ensure that the `Spacecat/1.0` user agent and the IP addresses listed above are permitted by your site's applicable access-control configurations.
+Also, ensure that the `Spacecat/1.0` user agent and the IP addresses listed above are permitted by your site's applicable access-control configurations.
 
 ## Step 1: Onboard your brand name and domain {#step-1-onboard-your-domain}
 
