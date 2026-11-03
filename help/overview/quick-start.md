@@ -48,14 +48,50 @@ The onboarding process starts with onboarding your domain and your brand name. E
 
 ### Allowing Adobe Brand Visibility to access public pages
 
-To deliver accurate content and technical recommendations, Adobe Brand Visibility requires access to your public-facing pages. This is achieved through a secure internal crawler (Spacecat/1.0 user agent).
+To deliver accurate content and technical recommendations, Adobe Brand Visibility requires access to your public-facing pages. This is achieved through a secure internal crawler (Spacecat/1.0 user agent) and the Content AI service.
 
-Configuration requirements:
+The Content AI service analyzes publicly available content to build a knowledge base that powers capabilities such as FAQ opportunities, Brand Claims fact-checking, and content recommendations.
 
-* Add the Spacecat/1.0 user agent to the Allowlist in your site's robots.txt file or bot-traffic management rules.
-* Ensure that pages are not blocked either at the domain or CDN level. Blocked pages cannot be indexed, which means optimization tasks and insights cannot be generated for them.
+#### Configuration requirements
 
-If content visibility appears low in the dashboard, verify that the crawler has access to your domains. Restricted access is a common cause of incomplete indexing.
+* Add the `Spacecat/1.0` user agent to the allowlist in your site's robots.txt file or bot-traffic management rules.
+* Allowlist the IP addresses and CIDR ranges listed below in your CDN, firewall, or bot-traffic management configuration to enable Adobe Brand Visibility services to access your public-facing pages.
+* Ensure that public-facing pages are not blocked at the domain or CDN level. Restricted access can prevent Adobe Brand Visibility from analyzing content and generating insights and optimization recommendations.
+
+#### IP addresses to allowlist
+
+To ensure that Adobe Brand Visibility can access your public-facing content, allowlist the following IP addresses and CIDR ranges:
+
+* `20.14.237.169`
+* `20.14.237.68`
+* `20.14.237.145`
+* `20.14.237.180`
+* `52.138.118.227`
+* `4.152.82.80/28`
+* `4.153.64.32/28`
+* `4.152.81.16/28`
+* `4.152.81.32/28`
+* `4.152.81.48/28`
+* `4.152.81.64/28`
+* `4.152.81.80/28`
+* `4.152.81.96/28`
+* `4.152.81.112/28`
+* `4.152.81.128/28`
+* `4.152.81.144/28`
+* `4.152.81.160/28`
+* `4.152.81.176/28`
+* `4.152.81.192/28`
+* `4.152.81.208/28`
+* `4.152.81.224/28`
+* `4.152.81.240/28`
+
+#### Troubleshooting access issues
+
+If content visibility appears low in the dashboard or expected recommendations are missing, verify that Adobe Brand Visibility has access to your public-facing pages.
+
+Restricted access is a common cause of incomplete indexing and can affect capabilities such as FAQ opportunities, Brand Claims fact-checking, and content recommendations.
+
+Ensure that the `Spacecat/1.0` user agent and the IP addresses listed above are permitted by your site's applicable access-control configurations.
 
 ## Step 1: Onboard your brand name and domain {#step-1-onboard-your-domain}
 
