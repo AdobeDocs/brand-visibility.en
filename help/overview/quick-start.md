@@ -50,7 +50,7 @@ The onboarding process starts with onboarding your domain and your brand name. E
 
 To deliver accurate content and technical recommendations, Adobe Brand Visibility requires access to your public-facing pages. This is achieved through a secure internal crawler (Spacecat/1.0 user agent) and the Content AI service.
 
-The Content AI service analyzes publicly available content to build a knowledge base that powers capabilities such as FAQ opportunities, Brand Claims fact-checking, and content recommendations.
+The Content AI service analyzes publicly available content to build a knowledge base that powers capabilities such as FAQ opportunities, Brand Claims fact-checking and content recommendations.
 
 #### Configuration requirements
 
