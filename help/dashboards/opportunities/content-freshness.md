@@ -75,3 +75,38 @@ Suggestions are prioritized by search demand for the topic (highest first), then
 
 - **Edit before you deploy:** you can adjust the refreshed paragraph before deploying it. Your edit is saved alongside the original suggestion. To protect your site, an edit can contain text and the suggested links only. Deploy stays disabled for an edit that can't be applied safely, for example when it is too long, contains other formatting, or the suggestion has been regenerated since you made the edit.
 - **Deploy on AEM as a Cloud Service:** both Autofix-ready and Needs review suggestions can be deployed. ABV makes the smallest possible change in AEM, tests it on a copy of your site, and confirms the updated text appears on the rendered page before applying it to your live site.
+
+## Deploying the optimization
+
+Content Freshness applies approved refreshes directly to your page content in Adobe Experience Manager. It updates the content field that contains the opening paragraph, so the refresh becomes part of your authored content rather than a separate version served at the edge.
+
+Deployment is available only for eligible suggestions on sites configured for Adobe Experience Manager as a Cloud Service deployment. You must have the required permissions to update the affected content.
+
+1. Select the suggestions you want to apply.
+2. Select **Deploy optimizations**.
+3. Review the selected updates in the deployment review dialog.
+4. Select **Deploy at source** to submit the updates.
+
+> **Note**
+>
+> Deploying a Content Freshness optimization updates the AEM authoring environment. It does not automatically publish the changes to your live site.
+
+### Reviewing the changes in AEM
+
+Check the deployment result for each selected suggestion. If a suggestion could not be applied, review the reported reason before trying again. Selecting multiple suggestions does not mean every update was successfully deployed.
+
+After a successful deployment, open the affected page in AEM author. Review the refreshed opening paragraph in the context of the full page, including its wording, keyword use, and any product or service link.
+
+### Publishing the updated content
+
+When you are satisfied with the refresh, follow your usual AEM review, approval, and publishing workflow.
+
+Until the updated content is published, the refresh remains in the authoring environment. Once published, it becomes part of the public page. Source-content updates are available to both people and AI agents, rather than being limited to AI agents.
+
+Open the public page to confirm that the refreshed paragraph is visible. Search engines and AI answer engines may take time to discover the published update.
+
+### Reverting a refresh
+
+Reverting a refresh restores the previous content in AEM author. Review the restored paragraph before publishing it.
+
+If the refresh has already been published, publish the restored content through your usual AEM workflow so the change is also reflected on the live site. Restoring content in author alone does not update the published page.
