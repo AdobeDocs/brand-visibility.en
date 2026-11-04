@@ -27,6 +27,16 @@ topic_v2:
 
 Search engines and AI answer engines favor content that is current. When an informational blog post goes months without an update, it can slip in search rankings, get cited less often in AI-generated answers, and send less referral traffic to your site. Content Freshness finds your outdated informational blog posts and gives each one a refresh with GEO improvements, like including the target keyword and a relevant product link, without changing what the post says. It supports both SEO (ranking in traditional search) and GEO (generative engine optimization: being cited by AI answer engines).
 
+## Requirements for using Content Freshness
+
+Content Freshness is currently available to customers who meet **all three** of the following requirements:
+
+- **Website size:** Your website has fewer than 10,000 pages.
+- **Business type:** You operate a non-e-commerce business.
+- **Blog content:** Your website includes a blog.
+
+These requirements determine eligibility for Content Freshness. Within an eligible website, suggestions focus on informational blog pages, as described below.
+
 ## Which pages we focus on
 
 ABV classifies the pages on your site by search intent so effort goes where it has the most impact. Content Freshness focuses on informational blog pages: posts written to answer a question or explain a topic. These are the pages people and AI answer engines turn to for information, so keeping them current matters most for visibility. Product pages, landing pages, and utility pages such as author and category listings are not included.
