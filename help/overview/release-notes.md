@@ -32,6 +32,28 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-10-30
+
+**What's new:**
+
+* **Overview**
+  * A dedicated Getting Started page now brings setup progress and the tutorial library together, replacing the setup banner on Overview, so you can track setup and find tutorials in one place.
+* **Prompt Library**
+  * **Tracked CSV imports** – Prompt CSV imports now run as a tracked background job for every organization, and previously accepted imports can be recovered, so accepted imports aren't lost mid-way.
+  * **Optional categories** – Categories are now optional when adding, editing, and importing prompts, so you can add prompts without assigning one first.
+* **Prompt Strategy**
+  * **Redesigned Topic intent alignment card** – The card now shows minimum-data requirements and more actionable gap assessments, with drilldowns to the prompts behind each result, so you can see why a topic scores the way it does and what to add.
+* **Opportunity Workspace**
+  * **Extended experiment reporting** – Experiment reports now show progress for automatic measurement extensions, with selectable reports, window-specific results, and PDF export.
+  * **Improved prompts CSV** – You can now download all improved prompts as a CSV from performance reports, so you can review or reuse them outside the app.
+  * **Impact Measurement for TOC and Summaries** – In Opportunity Workspace, the Impact Measurement Engine now measures TOC and Summaries optimizations, tracking citation-rate changes after deployment, so you can see whether those optimizations are improving your AI visibility.
+
+## Bug-fixes
+
+* Fixed AI Visibility showing as a percentage or a share of other models' scores; it now displays as a 0–100 score with changes in points.
+* Fixed a crash when creating a tag inside Add Prompts in Prompt Library.
+* Multiple localization fixes.
+
 ## 2026-10-23
 
 **What's new:**
