@@ -29,6 +29,13 @@ Your H1 heading, page title, and meta description are among the first things sea
 
 This opportunity is currently in beta. In ABV it appears as **[beta] Optimize H1 & Metatags**.
 
+## Requirements for using H1 & Meta Tags
+
+H1 & Meta Tags is currently available to customers who meet **both** of the following requirements:
+
+- **Website size:** Your website has fewer than 10,000 pages.
+- **Business type:** Your business is not an e-commerce business.
+
 ## Which pages we focus on
 
 ABV classifies the pages on your site by search intent: conversion, commercial (comparison and evaluation), and informational. H1 & Meta Tags covers all three and tailors each rewrite to the page's intent. Navigational pages and excluded page types, such as utility pages, are not included.
@@ -83,3 +90,47 @@ For each page, the suggestions table shows the **Page**, its **Issues**, and its
 - **Edit before you deploy:** use **Edit suggestion** to adjust any suggested value. You can also use **Open in AEM Editor** to view or edit the page in your author instance.
 - **Deploy at the source:** select the suggestions you want and choose **Deploy optimizations**. ABV writes the change to your content source. On AEM as a Cloud Service, the H1, title, and meta description can all be updated. On Edge Delivery Services, the title and meta description can be updated, but the H1 cannot. Each change is tested before it is applied to your live site, and deployed suggestions move to the Fixed tab. If your site isn't connected to an AEM author instance or Edge Delivery Services content source, choosing Deploy optimizations lets you contact Adobe to set it up.
 - **Manage suggestions:** choose **Mark as Fixed** if you've made the change yourself, or **Ignore Suggestions** to set suggestions aside. Ignored suggestions are kept in the **Ignored Suggestions** tab.
+
+## Deploying the optimization
+
+H1 & Meta Tags applies approved heading and metadata updates directly to your content source. The changes become part of your authored content rather than a separate version of the page served at the edge.
+
+Deployment is available only for eligible suggestions on sites with a connected, supported content source. You must have the required permissions to update the affected content.
+
+| Content source | Supported updates |
+|---|---|
+| Adobe Experience Manager as a Cloud Service | H1 heading, page title, and meta description |
+| Edge Delivery Services with a supported Google Docs source | Page title and meta description in the page's Metadata block. H1 deployment is not supported through this document-based workflow. |
+
+1. Select the suggestions you want to apply.
+2. Select **Deploy optimizations**.
+3. Review the selected updates in the deployment review dialog.
+4. Select **Deploy at source** to submit the updates.
+
+**Note:** Deploying an optimization updates the content source. It does not automatically publish the changes to your live site.
+
+### Reviewing the source changes
+
+Check the deployment result for each selected suggestion. If a suggestion could not be applied, review the reported reason before trying again. Selecting multiple suggestions does not mean every update was successfully deployed.
+
+For AEM as a Cloud Service, open the affected page in AEM author and review the updated heading and metadata.
+
+For supported Google Docs-based Edge Delivery Services sites, review the title and description in the source document's Metadata block. Generate or refresh the page preview through your usual workflow, then check the updated values before publishing.
+
+**Note:** Some AEM templates use the same source field for the H1 heading and page title. Changing one can also change the other. Review any shared-field information in the suggestion and check both values when reviewing the update.
+
+### Publishing the updated content
+
+When you are satisfied with the changes, follow your usual review, approval, and publishing workflow.
+
+For AEM as a Cloud Service, publish the updated content from AEM author. For supported Google Docs-based Edge Delivery Services sites, review the updated preview and publish the page through your usual Edge Delivery Services workflow.
+
+Until the content is published, the changes remain in the authoring or preview environment. Once published, they become part of the public page and are available to both people and AI agents.
+
+Check the public page's H1 heading, browser-tab title, and meta description. The meta description is part of the page's metadata and is not usually visible in the page body. Search engines and AI answer engines may take time to discover the published updates.
+
+### Reverting an optimization
+
+To undo an optimization, restore the previous heading or metadata values in the content source using your usual content-management workflow. For AEM as a Cloud Service, restore the values in AEM author. For supported Google Docs-based Edge Delivery Services sites, restore the metadata values in the source document.
+
+Review the restored values before publishing them. If the optimization has already been published, publish the restored content so the change is also reflected on the live site. Restoring content in the source alone does not update the published page.
