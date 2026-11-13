@@ -39,25 +39,25 @@ These requirements determine eligibility for Content Freshness. Within an eligib
 
 ## Which pages we focus on
 
-ABV classifies the pages on your site by search intent so effort goes where it has the most impact. Content Freshness focuses on informational blog pages: posts written to answer a question or explain a topic. These are the pages people and AI answer engines turn to for information, so keeping them current matters most for visibility. Product pages, landing pages, and utility pages such as author and category listings are not included.
+Adobe Brand Visibility classifies the pages on your site by search intent so effort goes where it has the most impact. Content Freshness focuses on informational blog pages: posts written to answer a question or explain a topic. These are the pages people and AI answer engines turn to for information, so keeping them current matters most for visibility. Product pages, landing pages, and utility pages such as author and category listings are not included.
 
 ## How we decide a page is outdated
 
-1. **Find the last real update.** ABV reads multiple "last updated" signals your site publishes to determine the most reliable date:
+1. **Find the last real update.** Adobe Brand Visibility reads multiple "last updated" signals your site publishes to determine the most reliable date:
    - Dates on the page itself: structured data (schema.org dateModified), meta tags, and visible "Updated on" dates in the body of the post. Dates in sidebars, related-post lists, and footers are ignored.
    - The Last-Modified date your web server reports.
    - The lastmod date in your XML sitemap.
 
-   ABV uses the most reliable source available. If that source shows more than one date, the oldest one is used, so a minor tweak elsewhere on the page doesn't hide outdated content. If a page shows only its original publish date, that date is used.
+   Adobe Brand Visibility uses the most reliable source available. If that source shows more than one date, the oldest one is used, so a minor tweak elsewhere on the page doesn't hide outdated content. If a page shows only its original publish date, that date is used.
 2. **Ignore site-wide republishes.** When most of your site appears to have been updated at once (at least 70% of the pages in your sitemap within the same 30-day window), that usually means a CMS republish or migration rather than real content updates. In that case the server and sitemap dates are set aside, so a bulk republish can't make outdated pages look fresh.
 3. **Flag outdated pages.** A page is considered outdated when its last real update is more than 90 days old. Pages with no date at all are not flagged, unless a site-wide republish erased their dates. Those pages are still flagged so they get reviewed.
-4. **Choose what to refresh.** ABV refreshes the opening paragraph of the post, which sets the context for readers, search engines, and AI answer engines.
+4. **Choose what to refresh.** Adobe Brand Visibility refreshes the opening paragraph of the post, which sets the context for readers, search engines, and AI answer engines.
 
 ## What shapes each refresh
 
-- **Primary keyword:** ABV groups your pages into topic clusters based on the searches they serve. The cluster a post belongs to supplies its primary keyword, so the refresh reinforces the topic the page is already relevant for. Brand names (yours or your competitors') and low-quality terms are filtered out. If a post doesn't belong to a topic cluster, it is skipped rather than given a guessed keyword.
+- **Primary keyword:** Adobe Brand Visibility groups your pages into topic clusters based on the searches they serve. The cluster a post belongs to supplies its primary keyword, so the refresh reinforces the topic the page is already relevant for. Brand names (yours or your competitors') and low-quality terms are filtered out. If a post doesn't belong to a topic cluster, it is skipped rather than given a guessed keyword.
 - **Search intent:** on conversion pages, such as product and landing pages, a refreshed opening paragraph is not what moves the needle, so those pages are not refreshed. Content Freshness focuses on informational blog pages instead. There, current content matches what searchers and AI answer engines expect, and the added product link guides readers toward the pages that convert.
-- **Internal product link:** ABV adds a link from the refreshed paragraph to one of your relevant product or service pages, connecting informational content to the pages that convert. It picks the link based on topic fit first, then business value and search demand, then how naturally the link reads in the sentence. If the paragraph already links to a suitable product page, that link is kept. Each link is labeled relevant or needs review.
+- **Internal product link:** Adobe Brand Visibility adds a link from the refreshed paragraph to one of your relevant product or service pages, connecting informational content to the pages that convert. It picks the link based on topic fit first, then business value and search demand, then how naturally the link reads in the sentence. If the paragraph already links to a suitable product page, that link is kept. Each link is labeled relevant or needs review.
 
 ## What you get
 
@@ -74,7 +74,7 @@ Suggestions are prioritized by search demand for the topic (highest first), then
 ## Review and deploy
 
 - **Edit before you deploy:** you can adjust the refreshed paragraph before deploying it. Your edit is saved alongside the original suggestion. To protect your site, an edit can contain text and the suggested links only. Deploy stays disabled for an edit that can't be applied safely, for example when it is too long, contains other formatting, or the suggestion has been regenerated since you made the edit.
-- **Deploy on AEM as a Cloud Service:** both Autofix-ready and Needs review suggestions can be deployed. ABV makes the smallest possible change in AEM, tests it on a copy of your site, and confirms the updated text appears on the rendered page before applying it to your live site.
+- **Deploy on AEM as a Cloud Service:** both Autofix-ready and Needs review suggestions can be deployed. Adobe Brand Visibility makes the smallest possible change in AEM, tests it on a copy of your site, and confirms the updated text appears on the rendered page before applying it to your live site.
 
 ## Deploying the optimization
 
@@ -87,9 +87,9 @@ Deployment is available only for eligible suggestions on sites configured for Ad
 3. Review the selected updates in the deployment review dialog.
 4. Select **Deploy at source** to submit the updates.
 
-> **Note**
+>[!NOTE]
 >
-> Deploying a Content Freshness optimization updates the AEM authoring environment. It does not automatically publish the changes to your live site.
+>Deploying a Content Freshness optimization updates the AEM authoring environment. It does not automatically publish the changes to your live site.
 
 ### Reviewing the changes in AEM
 
