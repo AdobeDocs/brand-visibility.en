@@ -25,10 +25,6 @@ topic_v2:
 
 Your H1 heading, page title and meta description are among the first things search engines read to understand what a page is about. Clear, well-targeted tags help your pages rank for the searches that matter and earn more clicks from search results. Rankings can also matter for AI answers: for some prompts, AI answer engines run their own web searches to find sources, so pages that rank well for those searches are easier to find. When these tags are either missing or too long and vague, then even valuable pages can be overlooked. H1 & Meta Tags finds the pages with the most room for improvement and suggests rewrites for the tags. It supports both SEO (ranking in traditional search) and GEO (generative engine optimization: being discovered by AI answer engines when they search the web).
 
->[!NOTE]
->
->This opportunity is currently in beta. In Adobe Brand Visibility it appears as **[Beta] Optimize H1 & Metatags**.
-
 ## Requirements for using H1 & Meta Tags
 
 H1 & Meta Tags is currently available to customers who meet **both** of the following requirements:
