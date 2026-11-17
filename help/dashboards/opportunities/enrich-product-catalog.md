@@ -36,10 +36,6 @@ It surfaces two key metrics at a glance:
 
 ![Enrich Product Catalog dashboard](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
 
->[!NOTE]
->
->This opportunity is currently in Beta and can be activated by Adobe Commerce customers. Please reach out to your Account Manager to get access to the beta.
-
 ## How it works
 
 The Adobe Commerce Catalog Agent reads your product catalog data and analyzes each product SKU — including all its technical attributes, category context, variants and existing name and description. It identifies products where the current name or description fails to communicate shopper-relevant value, and generates an enriched alternative that translates technical details into clear, intent-aligned language.
@@ -77,7 +73,7 @@ Because enrichments are applied directly to the Adobe Commerce catalog, the upda
 
 >[!NOTE]
 >
->Catalog Enrichment requires Adobe Brand Visibility to be connected to Adobe Commerce. If your Commerce instance is not yet connected to Adobe Brand Visibility, you will be directed to the connection setup before enrichments can be applied.
+>Catalog Enrichment requires Adobe Brand Visibility to be connected to Adobe Commerce. If your Commerce instance is not yet connected to Adobe Brand Visibility, you will be directed to the connection setup before enrichments can be applied. [Learn more](../adobe-commerce-integration.md) about how to connect Adobe Commerce on Cloud or Adobe Commerce Optimizer to Adobe Brand Visibility.
 
 ![Apply enrichments dialog](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 

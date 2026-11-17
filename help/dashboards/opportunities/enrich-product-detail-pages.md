@@ -74,7 +74,7 @@ The optimization is delivered exclusively to AI user agents via the CDN edge lay
 >
 >Deploying optimizations requires (1) connecting Adobe Brand Visibility to Adobe Commerce and (2) completing the Optimize at Edge onboarding process.
 
-If your Commerce instance is not yet connected to Adobe Brand Visibility, you will be directed to the connection setup before enrichments can be applied.
+If your Commerce instance is not yet connected to Adobe Brand Visibility, you will be directed to the connection setup before enrichments can be applied. [Learn more](../adobe-commerce-integration.md) about how to connect Adobe Commerce on Cloud or Adobe Commerce Optimizer to Adobe Brand Visibility.
 
 If you have not yet onboarded, clicking **Deploy optimizations** will direct you to the onboarding process. For full details on how Optimize at Edge works, supported CDN providers, and the onboarding process, see the [Optimize at Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) page.
 
