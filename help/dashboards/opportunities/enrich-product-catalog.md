@@ -69,7 +69,7 @@ Suggestions are organized into three views: **Current Suggestions**, **Fixed Sug
 
 Once you have reviewed and optionally edited the suggestions for your selected products, click **Deploy Optimizations** to publish the updated product name and description to your Adobe Commerce catalog. A confirmation dialog shows the selected products and the changes being applied. After confirmation, a results screen confirms which products were successfully updated.
 
-Because enrichments are applied directly to the Adobe Commerce catalog, the updated product names and descriptions are immediately available across all channels that use your catalog — including your storefronts, advertisement feeds, and any direct LLM product integrations. This ensures that every surface where your product appears communicates consistent and high-quality information.
+Because enrichments are applied directly to the Adobe Commerce catalog, the updated product names and descriptions are immediately available across all channels that use your catalog — including your storefronts, advertisement feeds, and any direct LLM product integrations. This ensures that every surface where your product appears communicates consistent and high-quality information. See the [Adobe Commerce documentation](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/enrich-products/enrich-product-catalog) to learn more about catalog enrichment in the Commerce Admin.
 
 >[!NOTE]
 >
