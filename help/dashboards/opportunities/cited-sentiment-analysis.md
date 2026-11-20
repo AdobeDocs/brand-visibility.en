@@ -1,6 +1,6 @@
 ---
 title: Cited Web Sources Visibility & Reputation Analysis
-description: Learn how Adobe Brand Visibility analyzes top-cited URLs to surface recommendations that improve your brand's perception and visibility in AI search results.
+description: Learn how Adobe Brand Visibility analyzes top-cited URLs to surface recommendations and briefs that improve your brand's visibility, reputation and authority in AI search results.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
@@ -25,48 +25,80 @@ topic_v2:
 
 # Cited Web Sources Visibility & Reputation Analysis
 
-When AI systems answer questions about your brand, they rely on a set of top-cited URLs — third-party web pages that are frequently referenced in AI-generated responses. How your brand is portrayed on those pages directly shapes how AI systems represent it to users.
+When AI systems answer questions about your brand, they rely on a set of top-cited URLs — third-party web pages that are frequently referenced in AI-generated responses. How your brand is portrayed on those pages can influence how AI systems represent it to users.
 
-The Cited Web Sources Visibility & Reputation Analysis opportunity analyzes the top-cited URLs detected for prompts in your Brand Presence dashboard prompt set. It evaluates brand mentions, sentiment, share of voice and recurring topics across those pages. Afterwards, it surfaces prioritized recommendations to improve how your brand is perceived on the content AI systems rely on most.
+The Cited Web Sources Visibility & Reputation Analysis opportunity analyzes the top-cited URLs detected for prompts in your Brand Presence dashboard prompt set. It evaluates brand mentions, sentiment, share of voice and recurring topics across those pages. Afterwards, it surfaces prioritized recommendations to help improve your brand's visibility, reputation and authority across those cited pages.
 
-It surfaces four key metrics:
+The **Analytics** tab surfaces four key metrics:
 
 - **Pages analyzed** — Number of cited web pages examined for brand mentions and sentiment.
 - **Pages skipped** — Number of pages that could not be analyzed (for example, due to access restrictions).
 - **Brand mentions (pages)** — How frequently your brand is mentioned across analyzed pages.
 - **Overall sentiment (pages)** — Aggregated sentiment toward your brand across analyzed pages.
 
-![Cited Web Sources Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Cited Web Sources Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/cited-sentiment-analytics.png)
+
+Screenshots show Frescopa, a fictitious brand in the demo.
 
 ## How it works
 
-Adobe Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against other brands in the market, identifies recurring topics and generates recommendations to address perception gaps on the pages that matter most to AI systems.
+Adobe Brand Visibility identifies the top-cited URLs appearing in AI-generated responses for prompts in your Brand Presence dashboard prompt set. It analyzes those pages for brand mentions, sentiment, share of voice and AI citations. It compares your brand's performance against other brands in the market, identifies recurring topics and generates recommendations to address visibility, reputation and authority opportunities across the cited pages.
 
 If no cited URLs are detected for the prompts in your prompt set, this opportunity will not appear in your dashboard.
 
-The results are displayed across two tabs: **Suggestions** and **Performance**.
+The results are displayed across two tabs: **Recommendations** and **Analytics**.
 
-## Suggestions
+>[!NOTE]
+>
+>If you see the earlier suggestions experience, the analysis tab is labeled **Performance**.
 
-This tab shows recommendations for improving your brand's perception across top-cited URLs. Suggestions are organized into three sub-tabs: **Current Suggestions**, **Fixed Suggestions**, and **Ignored Suggestions**.
+## Recommendations
 
-![Suggestions tab](/help/dashboards/opportunities/assets/cited-sentiment-suggestions.png)
+This tab shows recommendations to help improve your brand's visibility, reputation and authority across top-cited pages. They draw on signals such as brand mentions, sentiment, share of voice, recurring topics and citations. Each recommendation includes a summary, priority and the number of related briefs.
 
-The suggestions table includes the following columns:
+Recommendation intent families group recommendations by goal: **Visibility**, **Reputation** or **Authority**. A card can show specific intents, such as **Establish Visibility** or **Defend Reputation**, and can belong to more than one family. An unavailable classification can appear as **Unclassified**.
 
-- **Suggestion** — The recommended improvement to address a perception gap.
-- **Priority** — Urgency level (Critical, High, Medium, Low).
-- **Action Items** — Opens a panel with specific steps to implement the recommendation, including the teams responsible.
+![Recommendations tab](/help/dashboards/opportunities/assets/cited-sentiment-recommendations.png)
 
-Expanding a suggestion reveals an **AI Analysis** section with:
+Use **Intent family** to filter recommendations and **Brief type** to focus on matching briefs. Select **View briefs** on a recommendation to review its briefs. Use the recommendation rationale control, when available, to see why it matters.
 
-- **Why this needs improvement** — An explanation of the perception gap identified, including which cited URLs are under-representing your brand and competitive context.
-- **How to improve** — Specific guidance on outreach, content creation or partnership actions to address the gap.
-- **Expected Outcome** — The anticipated result of implementing the recommendation.
+### Review briefs
 
-## Performance
+A brief turns a recommendation into a proposed deliverable, such as an outreach brief to a publisher. Each recommendation's briefs are grouped by status. The brief table includes:
 
-The **Performance** tab provides a detailed breakdown of how your brand is performing across top-cited pages. It is organized into four sections.
+- **Brief** — The proposed deliverable.
+- **Rationale** — How the brief supports the recommendation.
+- **Type** — The kind of deliverable or activity, such as content or outreach.
+- **Owner** — The suggested owner for the brief.
+- **Priority** — The suggested urgency: High, Medium or Low.
+- **Sources** — Opens the evidence associated with the brief, when available.
+
+![Briefs table](/help/dashboards/opportunities/assets/cited-sentiment-briefs.png)
+
+Select the **Sources** icon (**View sources for this brief**) to see the cited web pages behind the brief. The table includes:
+
+- **Page** — URL of the analyzed page.
+- **Share of Voice** — Your brand's share of mentions relative to all brands mentioned, shown with the count of brand mentions and total mentions.
+- **Top 5 Brands** — The most mentioned brands on the page.
+- **Sentiment** — Overall sentiment toward your brand on the page.
+- **AI Citations** — Number of AI answers that cited this page.
+
+![Brief sources](/help/dashboards/opportunities/assets/cited-sentiment-brief-sources.png)
+
+### Work with briefs
+
+- Select **Open brief** to review its owner, deliverables, rationale and detailed specification.
+- In the brief, scroll down to **Copy brief** or **Download brief**. These actions are also available in the brief table.
+- When status controls are available, select one or more briefs and use **Change status** to move them between **Pending**, **In progress**, **Done** and **Dismissed**.
+- When prompted, provide feedback for a dismissal. To return a dismissed brief to **Pending**, select it in **Dismissed** and use **Restore**.
+
+![Brief detail](/help/dashboards/opportunities/assets/cited-sentiment-brief-detail.png)
+
+Status changes track the brief in Brand Visibility; they do not automatically implement the proposed work on a third-party site. Some briefs may not support status changes.
+
+## Analytics
+
+The **Analytics** tab provides a detailed breakdown of how your brand is performing across top-cited pages. It includes the following sections.
 
 ### Market Landscape
 
@@ -76,7 +108,7 @@ Benchmarking against other brands in the market based on co-mention frequency.
 
 It shows:
 
-- **Brand mentions in pages** — Your share of voice versus associated brands and other brands in the market.
+- **Brand mentions in pages** — Your brand mentions compared with associated brands and other brands in the market.
 - **Market Tracking** — A filterable chart where you can select up to five other brands to compare share of voice across analyzed pages.
 
 ### Sentiment Analysis
@@ -89,12 +121,14 @@ Tracks brand perception across analyzed pages with a **Sentiment Distribution** 
 
 A detailed table of analyzed cited web pages with the following columns:
 
+- **Suggestions** — The number of linked suggestions. Select a nonzero count to open **Recommendations**.
 - **Page** — URL of the analyzed page.
-- **Brand Mentions** — Count of your brand mentions versus total mentions on the page.
-- **Share of Voice** — Your brand's share of mentions relative to all brands mentioned.
+- **Share of Voice** — Your brand's share of mentions relative to all brands mentioned, shown with the count of brand mentions and total mentions.
 - **Top 5 Brands** — The most mentioned brands on the page.
 - **Sentiment** — Overall sentiment toward your brand on the page.
 - **AI Citations** — Number of AI answers that cited this page.
+
+![Pages table](/help/dashboards/opportunities/assets/cited-sentiment-pages.png)
 
 ### Topics
 
@@ -106,15 +140,43 @@ A table of recurring topics identified across analyzed pages, showing:
 
 Clicking **Details** on any topic opens a drill-down with an analysis summary and the contributing source pages.
 
+## Earlier experience
+
+The earlier **Recommendations** view shows suggestions grouped into **Current Suggestions**, **Fixed Suggestions** and **Ignored Suggestions**. The table lists the suggestion, priority, action items and evidence where available. Expand a suggestion to review why it needs improvement, how to improve and the expected outcome. The brief controls above apply to the newer recommendations and briefs experience.
+
 ## Try it in the demo
 
-See the Cited Web Sources Visibility & Reputation Analysis opportunity in action by using the Frescopa demo environment - [View Cited Web Sources Visibility & Reputation Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+See the Cited Web Sources Visibility & Reputation Analysis opportunity in action by using the Frescopa demo environment - [View Cited Web Sources Visibility & Reputation Analysis in the Frescopa demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/788beb58-37e2-5d28-bd2d-c868f1c54a17?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3).
 
 ## Frequently asked questions
 
+**What are recommendation intent families and intents?**
+
+An intent family describes the kind of goal a recommendation addresses. An intent describes a more specific goal within that family. Examples include:
+
+- **Visibility** — Build, grow or protect brand presence in cited sources, with intents such as Establish Visibility, Amplify Visibility and Defend Visibility.
+- **Reputation** — Extend favorable coverage or address unfavorable framing, with intents such as Amplify Reputation and Defend Reputation.
+- **Authority** — Correct inaccurate information or strengthen your brand's presence on authoritative sources, with intents such as Correct Authority and Amplify Authority.
+
+A recommendation can have several intents or families. When a classification is unavailable, it can appear as **Unclassified**.
+
+**What is a brief?**
+
+A brief is a proposed work item associated with a recommendation. It describes a specific deliverable and can include a suggested owner, type, priority, rationale, specification and links to supporting sources. One recommendation can have multiple briefs.
+
+**How do I act on and share a brief?**
+
+Open the brief to review its specification and suggested owner, and inspect its linked sources when available. Select **Download brief** to save the specification as a Markdown (.md) file, or use **Copy brief** to copy the text and share it with your team. When status controls are available, use them to track progress. Your team is responsible for carrying out the work.
+
+**Can I use a brief with Adobe CX Enterprise Coworker?**
+
+If you have access to Coworker, you can provide the brief as context in a chat. Select **+** and **Attach file** to upload the downloaded Markdown file if that format is supported in your environment; otherwise, paste the copied brief text. Ask Coworker to help with one deliverable, for example: "Use this brief to draft a publisher outreach message." Review its output and relevant platform rules before taking action.
+
+Available capabilities and file formats depend on your organization's access and configuration. This is a manual handoff: uploading a brief does not by itself carry out the work or update its status in Brand Visibility. See [Get started with Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+
 **Why do top-cited URLs matter for AI search?**
 
-Top-cited URLs are the third-party pages AI systems most frequently reference when generating responses about your brand. The sentiment and framing on those pages has a direct and outsized influence on how AI represents your brand, more so than pages that are rarely cited. Improving how your brand is portrayed on those specific pages is one of the highest-leverage actions you can take for AI visibility.
+Top-cited URLs are the third-party pages AI systems most frequently reference when generating responses about your brand. The sentiment and framing on those pages can inform how AI represents your brand. Understanding how your brand is portrayed on those pages can help you identify visibility opportunities.
 
 **Why is this opportunity not showing in my dashboard?**
 
@@ -130,7 +192,7 @@ Share of voice is your brand's percentage of total brand mentions on a given pag
 
 **What are AI Citations?**
 
-AI citations show how many AI answers cited a given page. Higher AI citation counts indicate the page is actively being used by AI systems when generating responses about related topics making the sentiment on those pages especially important for your brand's AI representation.
+AI citations show how many AI answers cited a given page. Higher counts reflect citations in the analyzed answers, not a guarantee of future citations.
 
 **How are other brands in the market identified?**
 
