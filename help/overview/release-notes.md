@@ -32,6 +32,29 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-11-20
+
+**What's new:**
+
+* **Opportunities**
+  * **Execution Briefs for Offsite Opportunities** – Offsite recommendations for Reddit, YouTube, and cited third-party sources now come with execution briefs covering what to do and why it matters with supporting evidence for Community and PR team. Briefs can be copied or downloaded to share with the teams doing the work.
+  * **Content Freshness Opportunity** – Refresh outdated content with target keywords and links to relevant product pages, and deploy updates with Optimize at Source.
+  * **H1 & Metatags Opportunity** – Optimize H1s, meta titles and meta descriptions around target keywords for clearer content discovery and deploy updates with Optimize at Source.
+* **Agentic Traffic**
+  * **Personal agent tracking** – Customers using Adobe managed CDN (Fastly) now get insights into traffic from personal agents, including ChatGPT Agent and Meta Muse, providing visibility into which website pages these agents access, traffic volumes, and request success rates to help brands understand agent activity.
+* **Integrations**
+  * **Easier analytics connections** – Google Search Console and GA4 connection flows open sign-in tabs reliably and provide clearer connection errors.
+* **Prompt Library and Prompt Strategy**
+  * **Market-specific recommendations** – Prompt Strategy now groups and filters suggestions by generation market, keeps accept/dismiss decisions market-specific where supported, and aligns Prompt Library health tiles with the selected market.
+  * **Default markets** – Users with brand configuration permissions can star a default market, which opens automatically unless a different market is explicitly selected.
+* **AI Visibility**
+  * **Site-only visibility** – Eligible domains can exclude subdomains from supported AI Visibility analyses and exports, with root-domain-only metrics clearly labeled and unsupported scopes explained.
+  * **Selective topic exports** – AI Visibility, Market Comparison, and Prompt Research now let you collect topics across pages and export only the selected topics.
+
+## Bug-fixes
+
+* Multiple localization fixes.
+
 ## 2026-10-30
 
 **What's new:**
