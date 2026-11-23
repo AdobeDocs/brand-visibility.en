@@ -62,6 +62,11 @@ The Content AI service analyzes publicly available content to build a knowledge 
 
 To ensure that Adobe Brand Visibility can access your public-facing content, allowlist the following IP addresses and CIDR ranges:
 
+* `18.232.5.47`
+* `3.94.219.54`
+* `34.205.100.249`
+* `44.218.57.115`
+* `54.87.205.187`
 * `20.14.237.169`
 * `20.14.237.68`
 * `20.14.237.145`
