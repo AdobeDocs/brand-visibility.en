@@ -81,7 +81,7 @@ To remove a store view configuration, open its entry and click **[!UICONTROL Del
 - Verify that connected **sandbox** projects are not mixed with **production** Commerce data, unless  this is intentional.
 - Align **user roles** in Experience Cloud and Commerce so the people who approve deploy actions have the right permissions on both sides.
 
-Approved catalog enrichments are stored in [!DNL Adobe Commerce Optimizer] as a layer. Optimize at Edge delivers PDP optimizations to AI agents at the storefront.
+Approved catalog enrichments are applied directly to your [!DNL Adobe Commerce] catalog. Optimize at Edge delivers PDP optimizations to AI agents at the storefront.
 
 ## Connect your Adobe Commerce Optimizer or third-party commerce catalog
 
