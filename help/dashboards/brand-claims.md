@@ -107,7 +107,7 @@ At the top of the page, you can review the number of fact-checked claims identif
 
 You can:
 
-* **Review recommendation** for prioritized claims to understand why they matter and what actions you can take.
+* **Review recommendations** for prioritized claims to understand why they matter and what actions you can take.
 * **View claims** associated with offsite opportunities to investigate how external sources may be influencing your brand's representation.
 
 ### Top claims {#top-claims}
