@@ -62,13 +62,11 @@ Adobe Brand Visibility provides a set of preconfigured views to help you get sta
 | Sentiment Analysis | Analyze sentiment percentages, mention distribution, trends and brand comparisons. |
 | Competitor Performance | Compare share of voice, visibility, position and mentions across brands. |
 
-Select a preconfigured view to explore its metrics and visualizations.
-
-You can also duplicate a preconfigured view and customize the copy to meet your reporting needs.
+Select a preconfigured view to explore its metrics and visualizations. You can also duplicate a preconfigured view and customize the copy to meet your reporting needs.
 
 ## Create a custom view {#create-view}
 
-You can create a custom view from scratch and add widgets to build your dashboard.
+You can create a custom view from scratch and add widgets to build your dashboard. 
 
 To create a custom view:
 
@@ -80,9 +78,7 @@ To create a custom view:
 
 ![Create view dialog with Name and Description fields](/help/dashboards/assets/custom-views-create-view.png)
 
-The newly created view opens with an empty dashboard.
-
-Select **Add widget** to add your first visualization.
+The newly created view opens with an empty dashboard. Select **Add widget** to add your first visualization.
 
 ![Empty custom view with the Export, Edit view, Annotations, and Add widget buttons](/help/dashboards/assets/custom-views-empty-view.png)
 
@@ -105,9 +101,7 @@ To add a widget:
 
 ### Select metrics {#select-metrics}
 
-Use the **Metric** selector to browse and select the metrics you want to include in a widget.
-
-Metrics are organized by category. Use **Search Metric** to find a specific metric.
+Use the **Metric** selector to browse and select the metrics you want to include in a widget. Metrics are organized by category. Use **Search Metric** to find a specific metric.
 
 For example, Brand Presence metrics include:
 
@@ -120,9 +114,7 @@ For example, Brand Presence metrics include:
 
 ### Select a visualization type {#select-visualization}
 
-Use the **Visualization** selector to choose how the selected metrics are displayed.
-
-The available visualization types include:
+Use the **Visualization** selector to choose how the selected metrics are displayed. The available visualization types include:
 
 | Visualization | Description |
 |---|---|
@@ -140,15 +132,13 @@ Depending on the selected visualization, additional configuration options may be
 
 ### Group data {#group-data}
 
-Use the **Group by** selector to break down the selected metrics by available dimensions.
-
-The available grouping dimensions depend on the selected metric.
+Use the **Group by** selector to break down the selected metrics by available dimensions. The available grouping dimensions depend on the selected metric.
 
 For example, when visualizing Share of Voice, you can group the data by Competitor to compare share of voice across competing brands.
 
 ### Apply widget filters {#widget-filters}
 
-Select **Add filter** within the widget builder to refine the data displayed in the widget.
+Select **Add filter** within the widget builder to refine the data displayed in the widget. 
 
 Available filters depend on the selected metrics and widget configuration.
 
@@ -171,9 +161,7 @@ Select **Add filter** to apply additional filters supported by the widgets in th
 
 ## Add annotations {#annotations}
 
-Annotations enable you to mark significant dates on the time-series charts in a custom view.
-
-For example, you can add annotations for campaign launches or product changes to review performance trends alongside these events.
+Annotations enable you to mark significant dates on the time-series charts in a custom view. For example, you can add annotations for campaign launches or product changes to review performance trends alongside these events.
 
 To add an annotation:
 
@@ -208,9 +196,7 @@ From the Custom Views list, select the ellipsis (...) next to a view to access i
 
 ### Edit a custom view {#edit}
 
-Open a custom view and select **Edit view** to modify the view.
-
-You can also access the Edit action from the Custom Views list.
+Open a custom view and select **Edit view** to modify the view. You can also access the Edit action from the Custom Views list.
 
 ### Duplicate a view {#duplicate}
 
@@ -225,19 +211,13 @@ Use the duplicated view as a starting point for your own dashboard.
 
 ### Add a view to favorites {#favorites}
 
-Select the star icon next to a view to mark it as a favorite.
+Select the star icon next to a view to mark it as a favorite. You can mark a view as a favorite from the Custom Views list or from within the view.
 
-You can mark a view as a favorite from the Custom Views list or from within the view.
-
-To access your favorite views, navigate to the **Favorites** tab.
-
-Select the star icon again to remove a view from your favorites.
+To access your favorite views, navigate to the **Favorites** tab. Select the star icon again to remove a view from your favorites.
 
 ## Import and export views {#import-export}
 
-Custom Views supports importing and exporting views.
-
-To import a view, navigate to **Custom Views** and select **Import**.
+Custom Views supports importing and exporting views.To import a view, navigate to **Custom Views** and select **Import**.
 
 To export a view, use either of the following options:
 
