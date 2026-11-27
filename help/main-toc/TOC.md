@@ -46,6 +46,7 @@ color: red
     + [Enrich Product Catalog](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1 and Meta Tags](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [Custom Views](/help/dashboards/custom-views.md)
   + [Brands Management](/help/dashboards/brands-management.md)
   + [Customer Configuration](/help/dashboards/customer-configuration.md)
   + [Collaboration](/help/dashboards/collaboration.md)
