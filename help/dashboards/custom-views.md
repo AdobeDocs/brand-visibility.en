@@ -1,13 +1,13 @@
 ---
 title: Custom Views
-description: Learn how to use Custom Views in Adobe Brand Visibility to create personalized dashboards with the metrics, visualizations, and filters that matter to your brand.
+description: Learn how to use Custom Views in Adobe Brand Visibility to create personalized dashboards with the metrics, visualizations and filters that matter to your brand.
 ---
 
 # Custom Views {#custom-views}
 
 Custom Views in Adobe Brand Visibility enable you to create personalized dashboards that bring together the metrics and visualizations relevant to your brand.
 
-You can use preconfigured views as a starting point or build your own views by selecting metrics, visualization types, dimensions, and filters.
+You can use preconfigured views as a starting point or build your own views by selecting metrics, visualization types, dimensions and filters.
 
 Use Custom Views to:
 
@@ -19,13 +19,13 @@ Use Custom Views to:
 * Save frequently used views as favorites.
 * Import and export views.
 
-## Access Custom Views {#access}
+## How to access Custom Views {#access}
 
 1. Sign in to Adobe Brand Visibility.
 1. Navigate to **Custom Views**.
 1. Select the brand and site you want to analyze.
 
-The Custom Views page provides access to preconfigured views and views you create.
+The Custom Views page provides access to both preconfigured views and views you create.
 
 ![Custom Views page showing the All and Favorites tabs, the Search views field, and the list of preconfigured views](/help/dashboards/assets/custom-views-list.png)
 
@@ -54,13 +54,13 @@ Adobe Brand Visibility provides a set of preconfigured views to help you get sta
 
 | View | Description |
 |---|---|
-| Overview | Provides a consolidated view of brand visibility, agentic traffic, referral traffic, sentiment, and competitive performance. |
+| Overview | Provides a consolidated view of brand visibility, agentic traffic, referral traffic, sentiment and competitive performance. |
 | Brand Presence | Explore where, how often, and in which topics your brand is mentioned in AI-generated answers. |
 | Agentic Traffic | Monitor AI agent interactions and automated traffic patterns. |
-| Referral Traffic | Analyze referral traffic sources, referral patterns, and conversion metrics. |
-| Opportunities | Review existing opportunities, identified issues, and projected traffic figures. |
-| Sentiment Analysis | Analyze sentiment percentages, mention distribution, trends, and brand comparisons. |
-| Competitor Performance | Compare share of voice, visibility, position, and mentions across brands. |
+| Referral Traffic | Analyze referral traffic sources, referral patterns and conversion metrics. |
+| Opportunities | Review existing opportunities, identified issues and projected traffic figures. |
+| Sentiment Analysis | Analyze sentiment percentages, mention distribution, trends and brand comparisons. |
+| Competitor Performance | Compare share of voice, visibility, position and mentions across brands. |
 
 Select a preconfigured view to explore its metrics and visualizations.
 
