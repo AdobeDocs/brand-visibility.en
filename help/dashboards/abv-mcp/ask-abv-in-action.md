@@ -5,13 +5,13 @@ description: Learn how to use Ask ABV in Adobe Brand Visibility to get quick ans
 
 # Ask ABV in action {#ask-abv-in-action}
 
-Ask ABV helps you understand your brand's AI visibility, investigate performance, identify opportunities for improvement, and evaluate the impact of your optimization efforts through natural language.
+Ask ABV helps you understand your brand's AI visibility, investigate performance, identify opportunities for improvement and evaluate the impact of your optimization efforts through natural language.
 
 From answering a quick question to exploring a complex business problem, Ask ABV enables you to interact with your Adobe Brand Visibility data without having to navigate multiple dashboards.
 
 ## Get quick answers about your brand {#get-quick-answers}
 
-Ask questions about your brand's performance, monitored prompts, AI traffic, citations, and optimization activity.
+Ask questions about your brand's performance, monitored prompts, AI traffic, citations and optimization activity.
 
 | I want to understand | Try asking Ask ABV |
 |---|---|
@@ -29,11 +29,11 @@ Ask questions about your brand's performance, monitored prompts, AI traffic, cit
 
 ## Explore insights and solve business problems {#explore-insights}
 
-Go beyond individual metrics by asking follow-up questions, investigating findings, and exploring opportunities relevant to your business goals.
+Go beyond individual metrics by asking follow-up questions, investigating findings and exploring opportunities relevant to your business goals.
 
 ### Use-case 1: Prepare for a business review {#use-case-1}
 
-Try this conversation to help prepare for a monthly business review to share how your brand is performing across AI platforms, what has changed, and where your team should focus.
+Try this conversation to help you prepare for a monthly business review where you share how your brand is performing across AI platforms, what has changed and where your team should focus.
 
 1. How is my brand doing in AI search over the last 30 days?
 
