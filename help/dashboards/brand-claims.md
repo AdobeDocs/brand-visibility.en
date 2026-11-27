@@ -5,9 +5,9 @@ description: Learn how Brand Claims in Adobe Brand Visibility reveals what AI sy
 
 # Brand Claims {#brand-claims}
 
-Brand Claims helps you understand how AI systems describe your brand, products, and services in AI-generated responses.
+Brand Claims helps you understand how AI systems describe your brand, products and services in AI-generated responses.
 
-AI-generated responses can contain factual statements, comparisons, opinions, and other assertions about your brand. Brand Claims identifies and organizes these statements, helping you understand brand perceptions, identify claims that require attention, and determine appropriate actions.
+AI-generated responses can contain factual statements, comparisons, opinions and other assertions about your brand. Brand Claims identifies and organizes these statements, helping you understand brand perceptions, identify claims that require attention and determine appropriate actions.
 
 Brand Claims also evaluates selected claims against evidence from your own content and external sources through **Fact Checking**. This helps you understand whether the retrieved evidence supports or contradicts the claims AI systems make about your brand.
 
@@ -16,23 +16,23 @@ Brand Claims complements **Brand Presence**. Brand Presence focuses on whether a
 Use Brand Claims to:
 
 * Understand the claims and perceptions AI systems associate with your brand.
-* Identify favorable, unfavorable, and neutral perceptions.
+* Identify favorable, unfavorable and neutral perceptions.
 * Prioritize claims that may require attention.
 * Understand the sources shaping your brand's representation.
-* Identify claims that are supported or contradicted by available evidence.
+* Identify claims that are either supported or contradicted by available evidence.
 * Review fact-check evidence and the associated sources.
 * Review recommended actions for addressing important claims.
 * Connect claims to optimization strategies and relevant offsite opportunities.
 
 >[!NOTE]
 >
->Not all claims identified by Brand Claims are fact-checked. A fact-check verdict reflects only the evidence retrieved for the claim and does not guarantee that the claim is true or false. Review the associated responses, sources, and evidence when evaluating a claim and determining the appropriate action.
+>Not all claims identified by Brand Claims are fact-checked. A fact-check verdict reflects only the evidence retrieved for the claim and does not guarantee that the claim is true or false. Review the associated responses, sources and evidence when evaluating a claim and determining the appropriate action.
 
 ## How Brand Claims works {#how-it-works}
 
 Brand Claims analyzes AI-generated responses collected through the prompts you track in **Brand Presence** and identifies individual assertions about your brand.
 
-AI-generated responses may contain information beyond the subject of the original prompt. For example, a response to a product-related prompt may also discuss pricing, sustainability, warranty, or other product attributes. Brand Claims identifies these statements when they appear in the analyzed responses.
+AI-generated responses may contain information beyond the subject of the original prompt. For example, a response to a product-related prompt may also discuss pricing, sustainability, warranty or other product attributes. Brand Claims identifies these statements when they appear in the analyzed responses.
 
 Brand Claims does not identify claims about subjects that are absent from the analyzed responses. Maintaining relevant prompt coverage in Brand Presence is therefore important for understanding the perceptions AI systems associate with your brand.
 
@@ -58,7 +58,7 @@ For each claim it evaluates, Fact Checking compares the claim with evidence from
 
 >[!NOTE]
 >
->Fact Checking is available to paying customers who have access to Brand Claims.
+>Fact Checking is available only to paying customers who have access to Brand Claims.
 
 Fact Checking uses two types of sources:
 
@@ -70,7 +70,7 @@ Fact Checking uses two types of sources:
 For each claim selected for fact-checking, Adobe Brand Visibility:
 
 * Searches the web for relevant pages. Search results are used to identify potential sources and are not used as evidence on their own. A limited number of pages is evaluated for each claim.
-* Reads the pages and evaluates whether their content supports, refutes, or is not relevant to the claim.
+* Reads the pages and evaluates whether their content supports, refutes or is not relevant to the claim.
 * Retains evidence that can be supported by direct quotations from the source page. For contradicted claims, Fact Checking also attempts to confirm whether the source page states the claim.
 * Combines evidence from company and external sources to determine a verdict.
 
@@ -112,7 +112,7 @@ You can:
 
 ### Top claims {#top-claims}
 
-**Top claims** highlights prioritized claims about your brand. Each claim can include contextual information such as its category, sentiment, and fact-check verdict, where available.
+**Top claims** highlights prioritized claims about your brand. Each claim can include contextual information such as its category, sentiment and fact-check verdict, where available.
 
 Select **Details** to investigate an individual claim.
 
@@ -126,7 +126,7 @@ Use this information to understand the overall brand perception reflected in the
 
 The **Fact-check summary** card provides a consolidated view of fact-check results for evaluated claims.
 
-![Fact-check summary card showing the number and percentage of supported, contradicted, and not verified claims, the total evaluated, and the View contradicted claims button](/help/dashboards/assets/brand-claims-fact-check-summary.png)
+![Fact-check summary card showing the number and percentage of supported, contradicted, and not verified claims, the total evaluated and the View contradicted claims button](/help/dashboards/assets/brand-claims-fact-check-summary.png)
 
 The card displays:
 
@@ -164,7 +164,7 @@ For each claim, you can review:
 
 | Field | Description |
 |---|---|
-| Claim | The statement or perception identified about your brand, along with applicable classifications such as category, sentiment, and fact-check verdict, where available. |
+| Claim | The statement or perception identified about your brand, along with applicable classifications such as category, sentiment and fact-check verdict, where available. |
 | Evidence | Indicates how frequently the claim appears and whether citations are associated with it, where applicable. |
 | Top sources | Identifies a source associated with the claim. |
 | Actions | Select **Details** to investigate the claim further. |
@@ -330,7 +330,7 @@ Use these opportunities to investigate how external content influences AI-genera
 
 ![Brand Claims list filtered by the With opportunities preset, showing a claim influenced by cited YouTube videos](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-For example, a claim influenced by YouTube content may be associated with a **Cited YouTube Visibility & Reputation Analysis**. You can review the prioritized suggestions, supporting evidence, and recommended actions associated with the opportunity.
+For example, a claim influenced by YouTube content may be associated with a **Cited YouTube Visibility & Reputation Analysis**. You can review the prioritized suggestions, supporting evidence and recommended actions associated with the opportunity.
 
 ## Fact Checking — limits and good practice {#fact-checking-limits}
 
@@ -345,7 +345,9 @@ Keep the following considerations in mind when reviewing and acting on fact-chec
 * **Results can change.** The search for evidence is repeated when claims are refreshed. Changes to available web content may result in different fact-check verdicts.
 * **Review evidence before acting.** Always review the evidence and associated source pages before changing content or contacting external sources.
 
-Fact Checking is not a substitute for legal, regulatory, or compliance review.
+>[!NOTE]
+>
+>Fact Checking is not a substitute for legal, regulatory or compliance review.
 
 ## Frequently asked questions {#faq}
 
