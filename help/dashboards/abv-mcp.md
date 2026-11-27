@@ -1,48 +1,46 @@
 ---
-title: ABV MCP
+title: Adobe Brand Visibility MCP
 description: Learn how to use the Adobe Brand Visibility (ABV) Model Context Protocol (MCP) Server to access ABV insights from Ask ABV, CX Enterprise Coworker, and external AI assistants.
 ---
 
-# ABV MCP {#abv-mcp}
-
-## Overview {#overview}
+# Adobe Brand Visibility MCP {#abv-mcp}
 
 The Adobe Brand Visibility (ABV) Model Context Protocol (MCP) Server brings Adobe Brand Visibility intelligence and capabilities directly into your preferred AI assistant.
 
-Using natural language, customers can:
+Using natural language, you can:
 
-* Understand how their brand appears in AI-generated answers.
+* Understand how your brand appears in AI-generated answers.
 * Analyze competitive performance and identify market opportunities.
-* Understand how AI platforms represent their brand and which sources influence AI-generated answers.
-* Build and refine their prompt monitoring strategy.
+* Understand how AI platforms represent your brand and which sources influence AI-generated answers.
+* Build and refine your prompt monitoring strategy.
 * Identify opportunities to improve AI visibility and deploy supported optimizations.
-* Understand how AI bots and agents access their website and how AI platforms drive referral traffic.
-* Upload documents, PDFs, and images to provide additional context for your questions and combine your own information with Adobe Brand Visibility insights.
+* Understand how AI bots and agents access your website and how AI platforms drive referral traffic.
+* Upload documents, PDFs and images to provide additional context for your questions and combine your own information with Adobe Brand Visibility insights.
 
-Responses are grounded in Adobe Brand Visibility data and, where applicable, include links back to relevant views within the product, allowing customers to validate findings and continue their analysis.
+Responses use Adobe Brand Visibility data and, where applicable, include links back to relevant views within the product, so you can validate findings and continue your analysis.
 
 >[!NOTE]
 >
->ABV MCP is available to paying ABV customers.
+>Adobe Brand Visibility MCP is available only to paying ABV customers.
 
-## Accessing ABV through conversational experiences {#conversational-experiences}
+## Accessing Adobe Brand Visibility through conversational experiences {#conversational-experiences}
 
-Adobe Brand Visibility enables customers to interact with ABV using natural language across multiple conversational experiences.
+You can interact with Adobe Brand Visibility using natural language across multiple conversational experiences.
 
 ### Ask ABV {#ask-abv}
 
 Ask ABV is the native conversational experience within Adobe Brand Visibility.
 
-Customers can ask questions about their brand's AI visibility, investigate performance trends, explore competitive insights, and identify opportunities to improve their brand's AI visibility without having to navigate individual dashboards.
+You can ask questions about your brand's AI visibility, investigate performance trends, explore competitive insights and identify opportunities to improve your brand's AI visibility without having to navigate individual dashboards.
 
-Ask ABV also supports uploading documents, PDFs, and images, enabling customers to bring their own business context into the conversation and combine it with Adobe Brand Visibility intelligence.
+Ask ABV also lets you upload documents, PDFs and images, so you can bring your own business context into the conversation and combine it with Adobe Brand Visibility intelligence.
 
 **Getting started**
 
 1. Sign in to Adobe Brand Visibility at [https://abv.adobe.com](https://abv.adobe.com).
 1. Open **Ask ABV**.
 1. Ask a question about your brand's AI visibility.
-1. Optionally, upload a document, PDF, or image to provide additional context for your question.
+1. Optionally, upload a document, PDF or image to provide additional context for your question.
 1. Ask follow-up questions to explore insights and refine your analysis.
 
 For example:
@@ -67,11 +65,11 @@ Ask ABV can use the information in your uploaded files alongside Adobe Brand Vis
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Adobe Brand Visibility is natively integrated with CX Enterprise Coworker, enabling customers to access ABV insights and supported actions directly within the Coworker experience.
+Adobe Brand Visibility integrates natively with CX Enterprise Coworker, so you can access Adobe Brand Visibility insights and supported actions directly within the Coworker experience.
 
-Customers can also leverage ABV intelligence alongside other connected Adobe product capabilities to support cross-product workflows.
+You can also use Adobe Brand Visibility intelligence alongside other connected Adobe product capabilities to support cross-product workflows.
 
-The ABV MCP Server is integrated with the Coworker Gateway and included in the default Coworker manifests. Customers in enabled organizations using the default configuration do not need to manually register, connect, or configure the ABV MCP Server.
+The Adobe Brand Visibility MCP Server integrates with the Coworker Gateway, and the default Coworker manifests include it. If your organization is enabled and uses the default configuration, you do not need to manually register, connect or configure the ABV MCP Server.
 
 **Getting started**
 
@@ -87,19 +85,19 @@ For example:
 
 >[!NOTE]
 >
->Access to Adobe Brand Visibility capabilities is governed by existing product entitlements and user permissions.
+>Your existing product entitlements and user permissions govern access to Adobe Brand Visibility capabilities.
 
 ### External AI assistants {#external-ai-assistants}
 
-Customers can connect Adobe Brand Visibility to compatible external AI assistants through the Adobe Brand Visibility MCP Server.
+You can connect Adobe Brand Visibility to compatible external AI assistants through the Adobe Brand Visibility MCP Server.
 
-This enables customers to access ABV insights and supported actions within their preferred AI assistant and combine ABV intelligence with other connected applications and data sources.
+This lets you access Adobe Brand Visibility insights and supported actions within your preferred AI assistant and combine Adobe Brand Visibility intelligence with other connected applications and data sources.
 
 For enterprise AI assistant deployments, an administrator may need to configure the connector centrally before individual users can connect using their Adobe accounts.
 
 #### Compatible AI assistants {#compatible-ai-assistants}
 
-The Adobe Brand Visibility MCP Server can be connected to the following applications:
+You can connect the Adobe Brand Visibility MCP Server to the following applications:
 
 * Anthropic Claude
 * OpenAI ChatGPT
@@ -120,7 +118,7 @@ External AI assistants require an initial connection and authentication setup. S
 | | Ask ABV | CX Enterprise Coworker | External AI assistants |
 |---|---|---|---|
 | **Where you access it** | Within Adobe Brand Visibility | Within CX Enterprise Coworker | Within your preferred AI assistant |
-| **Primary benefit** | Conversational analysis within ABV | Cross-product Adobe workflows | ABV intelligence within existing customer workflows |
+| **Primary benefit** | Conversational analysis within ABV | Cross-product Adobe workflows | ABV intelligence within your existing workflows |
 | **Setup required** | None | None for enabled organizations using default configurations | Initial MCP connection and authentication |
 | **Access permissions** | Existing ABV permissions | Existing ABV permissions | Existing ABV permissions and client-specific controls |
 
@@ -128,7 +126,7 @@ External AI assistants require an initial connection and authentication setup. S
 
 This section describes how to connect external AI assistants to the Adobe Brand Visibility MCP Server.
 
-Customers using Ask ABV or CX Enterprise Coworker with the default configuration do not need to follow these connection instructions.
+If you use Ask ABV or CX Enterprise Coworker with the default configuration, you do not need to follow these connection instructions.
 
 ### Before you begin {#before-you-begin}
 
@@ -153,28 +151,28 @@ In business and enterprise workspaces, an administrator may need to add the conn
 | Authentication | OAuth 2.0 |
 | Sign-in | Existing Adobe account |
 
-The server is hosted by Adobe and accessible over the public internet. No customer-side firewall configuration, VPN, or IP allowlisting is required.
+Adobe hosts the server and makes it accessible over the public internet. You do not need to configure a firewall, VPN or IP allowlist.
 
-Automatic OAuth client registration is supported. Most AI assistants do not require customers to configure a client ID, client secret, or API key.
+The server supports automatic OAuth client registration. Most AI assistants do not require you to configure a client ID, client secret or API key.
 
 Certain clients, such as Microsoft 365 Copilot federated connectors, require additional OAuth configuration.
 
 >[!NOTE]
 >
->The following connection instructions reflect each provider's documentation as of October 2026. Menu names, subscription requirements, and supported functionality may change.
+>The following connection instructions reflect each provider's documentation as of October 2026. Menu names, subscription requirements and supported functionality may change.
 
 ### Anthropic Claude {#anthropic-claude}
 
-Supported plans: Free, Pro, Max, Team, and Enterprise. Free plans are limited to one custom connector.
+Supported plans: Free, Pro, Max, Team, and Enterprise. Free plans are limited to only one custom connector.
 
-Once configured, the connector is available across [claude.ai](http://claude.ai), Claude Desktop, Cowork, and Claude mobile applications. New connectors cannot be added from mobile.
+Once you configure the connector, you can use it across [claude.ai](http://claude.ai), Claude Desktop, Cowork and Claude mobile applications. You cannot add new connectors from mobile.
 
 #### Individual plans — Free, Pro, and Max {#claude-individual-plans}
 
 1. Navigate to **Customize** > **Connectors**.
 1. Select **+ Add**, then **Add custom connector**.
 1. Enter `Adobe Brand Visibility` as the connector name.
-1. Enter the ABV MCP Server URL and select **Continue**.
+1. Enter the Adobe Brand Visibility MCP Server URL and select **Continue**.
 1. Review the automatically detected authentication settings.
 1. Select **Continue**, then **Add**.
 1. Select **Connect** next to Adobe Brand Visibility.
@@ -189,7 +187,7 @@ An authorized organization owner or administrator must first add the connector.
 1. Navigate to **Organization settings** > **Connectors**.
 1. Select **Add** > **Custom** > **Web**.
 1. Enter `Adobe Brand Visibility` as the connector name.
-1. Enter the ABV MCP Server URL.
+1. Enter the Adobe Brand Visibility MCP Server URL.
 1. Review the detected authentication settings.
 1. Under **Authentication**, select **Sign in when needed** (recommended) or **Sign in now**.
 1. Leave **Request headers** empty.
@@ -204,7 +202,7 @@ An authorized organization owner or administrator must first add the connector.
 
 **Using ABV in a conversation**
 
-Select the **+** button in the chat input, open **Connectors**, and ensure Adobe Brand Visibility is enabled.
+Select the **+** button in the chat input, open **Connectors** and enable Adobe Brand Visibility.
 
 ### OpenAI ChatGPT {#openai-chatgpt}
 
@@ -212,7 +210,7 @@ Supported plans: Plus, Pro, Business, Enterprise, and Edu, according to the Octo
 
 Supported surface: ChatGPT on the web.
 
-Supported actions vary by subscription plan. Personal plans may be limited to read and fetch operations, while Business, Enterprise, and Edu support additional actions subject to administrator configuration.
+Supported actions vary by subscription plan. Personal plans may support only read and fetch operations, while Business, Enterprise and Edu support additional actions that depend on administrator configuration.
 
 #### Personal plans — Plus and Pro {#chatgpt-personal-plans}
 
@@ -234,7 +232,7 @@ An authorized workspace administrator or owner must create and publish the conne
 
 1. Navigate to **Workspace settings** > **Apps** > **Create**.
 1. Enable **Developer mode** when prompted.
-1. Enter the connector name, description, server URL, and OAuth authentication.
+1. Enter the connector name, description, server URL and OAuth authentication.
 1. Select **Scan Tools**.
 1. Authenticate using your Adobe account.
 1. Select **Create**.
@@ -255,17 +253,17 @@ Workspace members can then locate Adobe Brand Visibility in their Apps settings 
 >
 >**Administrator note**
 >
->When new ABV MCP capabilities become available, administrators may need to refresh the published connection under **Workspace settings** > **Apps** > **Action control** > **Refresh**. Newly discovered actions may require explicit enablement.
+>When new Adobe Brand Visibility MCP capabilities become available, administrators may need to refresh the published connection under **Workspace settings** > **Apps** > **Action control** > **Refresh**. Newly discovered actions may require explicit enablement.
 
 **Using ABV in a conversation**
 
-Start a new conversation and select Adobe Brand Visibility from the tools menu, or mention Adobe Brand Visibility directly in your message.
+Start a new conversation and either select Adobe Brand Visibility from the tools menu or mention Adobe Brand Visibility directly in your message.
 
-For follow-up questions requiring additional ABV data, select or mention the connector again where necessary.
+For follow-up questions requiring additional ABV data, either select or mention the connector again where necessary.
 
 ### Microsoft Copilot Studio {#microsoft-copilot-studio}
 
-Microsoft Copilot Studio enables customers to build custom agents that use Adobe Brand Visibility data and supported actions. These agents can be published to channels such as Microsoft Teams and Microsoft 365 Copilot.
+Microsoft Copilot Studio lets you build custom agents that use Adobe Brand Visibility data and supported actions. You can publish these agents to channels such as Microsoft Teams and Microsoft 365 Copilot.
 
 **Prerequisites**
 
@@ -295,16 +293,16 @@ Administrators can disable capabilities that modify data if a read-only agent is
 
 Microsoft 365 administrators can make Adobe Brand Visibility available through a custom federated connector.
 
-Federated connectors are designed for read-only access. Customers requiring write actions should consider Microsoft Copilot Studio instead.
+Federated connectors are designed for read-only access. If you require write actions, consider Microsoft Copilot Studio instead.
 
 **Prerequisites**
 
 * Global Administrator or AI Administrator permissions.
 * Microsoft 365 Copilot licenses.
 * Access to the Teams Developer Portal.
-* OAuth configuration details provided by Adobe.
+* OAuth configuration details from Adobe.
 
->[!IMPORTANT]
+>[!NOTE]
 >
 >Contact your Adobe Customer Success Engineer before configuring this connection.
 
@@ -353,7 +351,7 @@ Alternatively, add the following configuration to your workspace's `.vscode/mcp.
 1. Navigate to **Customize** > **MCP** > **Add custom server**.
 1. Select **HTTPS**.
 1. Enter `Adobe Brand Visibility` as the title.
-1. Enter the ABV MCP Server URL.
+1. Enter the Adobe Brand Visibility MCP Server URL.
 1. Select **Save**.
 1. Sign in using your Adobe account when prompted.
 
@@ -369,7 +367,7 @@ claude mcp add --transport http adobe-brand-visibility https://mcp.adobeaemcloud
 
 Add `--scope user` to make the connection available across all projects.
 
-Start Claude Code, enter `/mcp`, select `adobe-brand-visibility`, and choose **Authenticate** to sign in using your Adobe account.
+Start Claude Code, enter `/mcp`, select `adobe-brand-visibility` and choose **Authenticate** to sign in using your Adobe account.
 
 ### Cursor {#cursor}
 
@@ -432,8 +430,8 @@ Alternatively, configure the server in `~/.gemini/settings.json`:
 
 To connect:
 
-1. Locate the option to add a custom connector, MCP server, or tool.
-1. Enter the ABV MCP Server URL.
+1. Locate the option to add a custom connector MCP server, or tool.
+1. Enter the Adobe Brand Visibility MCP Server URL.
 1. Select OAuth authentication or use the automatically detected settings.
 1. Sign in using your Adobe account.
 

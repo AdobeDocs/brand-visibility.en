@@ -19,7 +19,7 @@ color: red
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
   + [AI Visibility](/help/dashboards/ai-visibility.md)
   + [Prompt Management](/help/dashboards/prompt-management.md)
-  + ABV MCP{#abv-mcp-section}
+  + ABV MCP{#mcp}
     + [ABV MCP](/help/dashboards/abv-mcp.md)
     + [Ask ABV in action](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + Brand Visibility{#brand-visibility}
