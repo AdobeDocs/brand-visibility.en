@@ -50,7 +50,7 @@ Claims can be analyzed by using the following signals:
 
 These signals help distinguish individual statements from recurring perceptions that may require attention.
 
-### How Fact Checking works {#how-fact-checking-works}
+## How Fact Checking works {#how-fact-checking-works}
 
 Fact Checking helps you understand whether the claims AI systems make about your brand are backed by evidence.
 
