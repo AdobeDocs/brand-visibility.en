@@ -20,6 +20,9 @@ color: red
   + [AI Visibility](/help/dashboards/ai-visibility.md)
   + [Prompt Management](/help/dashboards/prompt-management.md)
   + [Overview Dashboard](/help/dashboards/overview-dashboard.md)
+  + ABV MCP{#mcp}
+    + [ABV MCP](/help/dashboards/abv-mcp.md)
+    + [Ask ABV in action](/help/dashboards/abv-mcp/ask-abv-in-action.md)
   + Brand Visibility{#brand-visibility}
     + [Brand Visibility Overview](/help/dashboards/brand-visibility-overview.md)
     + [Brand Presence (powered by Semrush)](/help/dashboards/brand-presence-semrush.md)
@@ -47,6 +50,7 @@ color: red
     + [Enrich Product Catalog](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md)
     + [H1 and Meta Tags](/help/dashboards/opportunities/h1-meta-tags.md)
+  + [Custom Views](/help/dashboards/custom-views.md)
   + [Brands Management](/help/dashboards/brands-management.md)
   + [Customer Configuration](/help/dashboards/customer-configuration.md)
   + [Collaboration](/help/dashboards/collaboration.md)
