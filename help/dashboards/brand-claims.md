@@ -7,11 +7,11 @@ description: Learn how Brand Claims in Adobe Brand Visibility reveals what AI sy
 
 Brand Claims helps you understand how AI systems describe your brand, products and services in AI-generated responses.
 
-AI-generated responses can contain factual statements, comparisons, opinions and other assertions about your brand. Brand Claims identifies and organizes these statements, helping you understand brand perceptions, identify claims that require attention and determine appropriate actions.
+AI-generated responses can contain factual statements, comparisons, opinions and other assertions about your brand. Brand Claims identifies and organizes these statements, helping you clarify brand perceptions, identify claims that require attention and determine appropriate actions.
 
-Brand Claims also evaluates selected claims against evidence from your own content and external sources through **Fact Checking**. This helps you understand whether the retrieved evidence supports or contradicts the claims AI systems make about your brand.
+Brand Claims also evaluates selected claims against evidence from your own content and external sources through **Fact Checking**. This lets you identify whether the retrieved evidence supports or contradicts the claims AI systems make about your brand.
 
-Brand Claims complements **Brand Presence**. Brand Presence focuses on whether and how your brand appears in AI-generated responses, while Brand Claims focuses on what AI systems say about your brand.
+Brand Claims complements **Brand Presence**. Brand Presence focuses on how your brand appears in AI-generated responses, while Brand Claims focuses on what AI systems say about your brand.
 
 Use Brand Claims to:
 
@@ -24,7 +24,7 @@ Use Brand Claims to:
 * Review recommended actions for addressing important claims.
 * Connect claims to optimization strategies and relevant offsite opportunities.
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >Not all claims identified by Brand Claims are fact-checked. A fact-check verdict reflects only the evidence retrieved for the claim and does not guarantee that the claim is true or false. Review the associated responses, sources and evidence when evaluating a claim and determining the appropriate action.
 
@@ -36,11 +36,11 @@ AI-generated responses may contain information beyond the subject of the origina
 
 Brand Claims does not identify claims about subjects that are absent from the analyzed responses. Maintaining relevant prompt coverage in Brand Presence is therefore important for understanding the perceptions AI systems associate with your brand.
 
-Claims can be analyzed using the following signals:
+Claims can be analyzed by using the following signals:
 
 | Signal | What it helps you understand |
 |---|---|
-| Sentiment | Whether the claim is favorable, unfavorable, or neutral toward your brand. |
+| Sentiment | Whether the claim is favorable, unfavorable or neutral toward your brand. |
 | Category | The area of your brand or business associated with the claim. |
 | Brand relevance | How directly the claim relates to your brand. |
 | Claim type | The type of assertion being made about your brand. |
@@ -357,15 +357,11 @@ Fact Checking is part of Brand Claims. It compares claims made by AI systems abo
 
 ### Why do I not see Fact Checking for my brand? {#faq-not-visible}
 
-Fact Checking is available to paying customers who have access to Brand Claims.
-
-Fact Checking elements appear once at least one claim for your brand has a fact-check result.
+Fact Checking is available to paying customers who have access to Brand Claims. Fact Checking elements appear once at least one claim for your brand has a fact-check result.
 
 ### Does Not verified mean a claim is false? {#faq-not-verified}
 
-No. **Not verified** means that the retrieved evidence does not confirm the claim. The claim may still be accurate.
-
-This result can occur when your own website does not clearly state the information associated with the claim.
+No. **Not verified** means that the retrieved evidence does not confirm the claim. The claim may still be accurate. This result can occur when your own website does not clearly state the information associated with the claim.
 
 ### Why does a claim display No evidence found while the filter displays Not verified? {#faq-no-evidence-found}
 
@@ -375,15 +371,11 @@ These labels represent the same result.
 
 ### Why is a claim Not checked? {#faq-not-checked}
 
-**Not checked** indicates that no conclusive fact check is available for the claim.
-
-The claim may be outside the set of claims selected for fact-checking, or the check may not have been completed. The specific reason is not displayed.
+**Not checked** indicates that no conclusive fact check is available for the claim. The claim may be outside the set of claims selected for fact-checking, or the check may not have been completed. The specific reason is not displayed.
 
 ### What does Contradicted mean, and what should I do? {#faq-contradicted}
 
-**Contradicted** means that retrieved evidence refutes the claim.
-
-Select **Details** to review the evidence and associated source pages. Use the **Recommendations** tab to review the recommended actions for addressing the claim.
+**Contradicted** means that retrieved evidence refutes the claim. Select **Details** to review the evidence and associated source pages. Use the **Recommendations** tab to review the recommended actions for addressing the claim.
 
 ### Which sources are used for Fact Checking? {#faq-sources}
 
@@ -391,15 +383,11 @@ Fact Checking uses content from your own website that is available to Adobe Bran
 
 ### Does a Supported verdict guarantee that a claim is accurate? {#faq-supported}
 
-No. A **Supported** verdict reflects only the evidence retrieved for the claim.
-
-Review the associated evidence and original sources when evaluating the claim.
+No. A **Supported** verdict reflects only the evidence retrieved for the claim. Review the associated evidence and original sources when evaluating the claim.
 
 ### Why can fact-check results change? {#faq-results-change}
 
-Web content changes over time, and the search for evidence is repeated when claims are refreshed.
-
-Different evidence may result in a different fact-check verdict.
+Web content changes over time, and the search for evidence is repeated when claims are refreshed Different evidence may result in a different fact-check verdict.
 
 ### Is Fact Checking a legal or compliance check? {#faq-legal}
 
