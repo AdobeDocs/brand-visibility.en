@@ -5,9 +5,7 @@ description: Learn how to use Custom Views in Adobe Brand Visibility to create p
 
 # Custom Views {#custom-views}
 
-Custom Views in Adobe Brand Visibility enable you to create personalized dashboards that bring together the metrics and visualizations relevant to your brand.
-
-You can use preconfigured views as a starting point or build your own views by selecting metrics, visualization types, dimensions and filters.
+Custom Views in Adobe Brand Visibility enable you to create personalized dashboards that bring together the metrics and visualizations relevant to your brand. You can use preconfigured views as a starting point or build your own views by selecting metrics, visualization types, dimensions and filters.
 
 Use Custom Views to:
 
@@ -15,7 +13,7 @@ Use Custom Views to:
 * Bring together metrics from different areas of Adobe Brand Visibility in a single view.
 * Customize how performance data is visualized.
 * Apply filters to focus your analysis.
-* Annotate significant events, such as campaign launches or product changes, on time-series charts.
+* Annotate significant events, such as campaign launches or product changes on time-series charts.
 * Save frequently used views as favorites.
 * Import and export views.
 
