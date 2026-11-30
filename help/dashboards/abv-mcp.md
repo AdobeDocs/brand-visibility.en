@@ -251,11 +251,9 @@ Workspace members can then locate Adobe Brand Visibility in their Apps settings 
 
 >[!NOTE]
 >
->**Administrator note**
->
->When new Adobe Brand Visibility MCP capabilities become available, administrators may need to refresh the published connection under **Workspace settings** > **Apps** > **Action control** > **Refresh**. Newly discovered actions may require explicit enablement.
+>When new Adobe Brand Visibility MCP capabilities become available, **administrators** may need to refresh the published connection under **Workspace settings** > **Apps** > **Action control** > **Refresh**. Newly discovered actions may require explicit enablement.
 
-**Using ABV in a conversation**
+**Using Adobe Brand Visibility in a conversation**
 
 Start a new conversation and either select Adobe Brand Visibility from the tools menu or mention Adobe Brand Visibility directly in your message.
 
@@ -291,9 +289,7 @@ Administrators can disable capabilities that modify data if a read-only agent is
 
 ### Microsoft 365 Copilot {#microsoft-365-copilot}
 
-Microsoft 365 administrators can make Adobe Brand Visibility available through a custom federated connector.
-
-Federated connectors are designed for read-only access. If you require write actions, consider Microsoft Copilot Studio instead.
+Microsoft 365 administrators can make Adobe Brand Visibility available through a custom federated connector. Federated connectors are designed for read-only access. If you require write actions, consider Microsoft Copilot Studio instead.
 
 **Prerequisites**
 
