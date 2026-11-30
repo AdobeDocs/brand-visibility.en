@@ -1,9 +1,9 @@
 ---
-title: Overview
+title: Overview Dashboard
 description: Learn how to use the Overview dashboard in Adobe Brand Visibility to understand your brand's AI visibility, website traffic, and opportunities for improvement.
 ---
 
-# Overview {#overview-dashboard}
+# Overview Dashboard {#overview-dashboard}
 
 The Overview dashboard in Adobe Brand Visibility provides a consolidated view of your brand's AI visibility, website traffic, and opportunities for improvement.
 

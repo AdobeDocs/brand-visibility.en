@@ -17,9 +17,9 @@ color: red
   + [Release Notes](/help/overview/release-notes.md)
 + Dashboards{#dashboards}
   + [Dashboards Overview](/help/dashboards/dashboards-overview.md)
-  + [Overview](/help/dashboards/overview-dashboard.md)
   + [AI Visibility](/help/dashboards/ai-visibility.md)
   + [Prompt Management](/help/dashboards/prompt-management.md)
+  + [Overview Dashboard](/help/dashboards/overview-dashboard.md)
   + Brand Visibility{#brand-visibility}
     + [Brand Visibility Overview](/help/dashboards/brand-visibility-overview.md)
     + [Brand Presence (powered by Semrush)](/help/dashboards/brand-presence-semrush.md)
