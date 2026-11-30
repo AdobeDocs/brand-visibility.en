@@ -32,6 +32,19 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-11-30
+
+**What's new:**
+* **MCP & Ask ABV**
+  * **ABV MCP Server for paying customers** - Connect Adobe Brand Visibility to external AI assistants such as ChatGPT, Claude, and Microsoft Copilot to access brand visibility insights, analyze performance across AI platforms, identify optimization opportunities, and take action directly within your preferred AI assistant.
+  * **Ask ABV for paying customers** - Introducing an in-product conversational AI assistant that enables users to explore brand visibility data, uncover insights, understand performance drivers, and identify actionable recommendations using natural language. Users can also upload documents, PDFs, and images to provide additional context for their analysis. Save frequently used analyses as private, reusable recipes by asking the assistant to save them, and rerun them by name to streamline recurring analysis workflows.
+* **Enhanced Overview page**
+  * A redesigned Overview dashboard helps customers understand how their brand is performing across AI platforms, what may be driving performance changes, and where to focus next. Customers can explore referral traffic trends alongside optimization deployments and external AI events, investigate performance changes using Ask ABV, and discover recommended actions based on their latest prompt strategy, brand claims, and optimization opportunities.
+* **Custom Dashboards**
+  * Paying customers can build personalized dashboards that bring together metrics across brand presence, sentiment, competitive performance, agentic traffic, referral traffic, and optimization opportunities. Customers can leverage preconfigured dashboards or build their own with customizable visualizations, dimensions, filters, and event annotations to meet their unique analysis and reporting needs.
+* **Brand Claims Fact-checking**
+  * Identify inaccurate or misleading claims made by ChatGPT about your brand. Fact-checking automatically validates claims against brand-owned content and authoritative third-party sources, provides supporting evidence, and surfaces onsite and offsite optimization recommendations to address inaccuracies. Available to paying customers.
+
 ## 2026-11-20
 
 **What's new:**
