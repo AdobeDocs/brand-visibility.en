@@ -29,7 +29,7 @@ Before you connect a catalog, confirm the following:
 - You know whether you are configuring a sandbox or production environment, and the catalog and [!DNL Adobe Brand Visibility] use the intended environment.
 - A Commerce administrator can provide architecture-specific access details. For [!DNL Adobe Commerce Optimizer], coordinate with your Technical Account Manager to complete the tenant connection.
 
-## Connect your Adobe Commerce Cloud or on-premises or [!DNL Adobe Commerce as a Cloud Service] catalog
+## Connect your Adobe Commerce Cloud or on-premises or [!DNL Adobe Commerce as a Cloud Service] catalog {#connect-your-adobe-commerce-cloud-or-on-premises-catalog}
 
 Configure a store view connection so [!DNL Adobe Brand Visibility] can access your [!DNL Adobe Commerce] catalog. Have the store view URL, environment ID, website code, store code, and store view code ready.
 
