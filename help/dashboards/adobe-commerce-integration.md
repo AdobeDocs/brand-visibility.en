@@ -1,6 +1,6 @@
 ---
 title: Adobe Commerce Integration
-description: Learn how to connect Adobe Commerce Cloud or on-premises, Adobe Commerce Optimizer, or a third-party catalog to [!DNL Adobe Brand Visibility].
+description: Learn how to connect Adobe Commerce Cloud or on-premises, [!DNL Adobe Commerce as a Cloud Service], Adobe Commerce Optimizer, or a third-party catalog to [!DNL Adobe Brand Visibility].
 role: Admin, User
 recommendations: noCatalog
 ---
@@ -13,7 +13,9 @@ Connect a commerce catalog to [!DNL Adobe Brand Visibility] so you can review ca
 
 Use the task that matches your catalog source:
 
-- [[!DNL Adobe Commerce Cloud] or an on-premises deployment](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
+[!DNL Adobe Commerce] on cloud infrastructure or on-premises catalog, an [!DNL Adobe Commerce Optimizer] catalog, or a third-party catalog ingested into [!DNL Adobe Commerce Optimizer] 
+
+- [[!DNL Adobe Commerce Cloud] or an on-premises deployment or [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
 - [Third-party commerce platform](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
 
@@ -27,7 +29,7 @@ Before you connect a catalog, confirm the following:
 - You know whether you are configuring a sandbox or production environment, and the catalog and [!DNL Adobe Brand Visibility] use the intended environment.
 - A Commerce administrator can provide architecture-specific access details. For [!DNL Adobe Commerce Optimizer], coordinate with your Technical Account Manager to complete the tenant connection.
 
-## Connect your Adobe Commerce Cloud or on-premises catalog
+## Connect your Adobe Commerce Cloud or on-premises or [!DNL Adobe Commerce as a Cloud Service] catalog
 
 Configure a store view connection so [!DNL Adobe Brand Visibility] can access your [!DNL Adobe Commerce] catalog. Have the store view URL, environment ID, website code, store code, and store view code ready.
 
@@ -105,7 +107,7 @@ Use these steps for [!DNL Adobe Commerce Optimizer].
 
     Use the storefront URL for that store view, including any locale or path prefix (for example, `https://brand.example.com/` or `https://brand.example.com/fr/`).
 
-1. Enter the **[!UICONTROL Environment ID]** (required), which identifies the [!DNL Adobe Commerce Optimizer] environment that [!DNL Adobe Brand Visibility] should connect to.
+1. Enter the **[!UICONTROL Environment ID]** or **[!UICONTROL Tenant ID]** (required), which identifies the [!DNL Adobe Commerce] on Cloud or on-premises environment or [!DNL Adobe Commerce as a Cloud Service] that [!DNL Adobe Brand Visibility] should connect to.
 1. Optional: Set a maximum character count for product names or descriptions by selecting either or both **[!UICONTROL Limit maximum characters for product name]** and **[!UICONTROL Limit maximum characters for product description]**, then entering the limits.
 
 1. Click **[!UICONTROL Save]** to store the configuration.
@@ -136,7 +138,7 @@ Approved catalog enrichments are stored in [!DNL Adobe Commerce Optimizer] as a 
 
 ## Next steps
 
-After you connect your [!DNL Adobe Commerce] on Cloud or on-premises, [!DNL Adobe Commerce Optimizer], or a third-party catalog to [!DNL Adobe Brand Visibility] you can unlock the catalog and product page listing opportunities.
+After you connect your [!DNL Adobe Commerce] on Cloud or on-premises, [!DNL Adobe Commerce as a Cloud Service], [!DNL Adobe Commerce Optimizer], or a third-party catalog to [!DNL Adobe Brand Visibility] you can unlock the catalog and product page listing opportunities.
 
 - [Catalog enrichment opportunity](./opportunities/enrich-product-catalog.md)
 - [Product details page opportunity](./opportunities/enrich-product-detail-pages.md)
