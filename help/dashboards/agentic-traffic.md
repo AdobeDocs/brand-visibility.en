@@ -25,6 +25,8 @@ topic_v2:
 
 # Agentic Traffic {#agentic-traffic}
 
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
 The Agentic Traffic dashboard shows how AI agents (crawlers and chatbots) interact with your site. By using this view you can track the total number of requests and general performance related metrics. You can also view the distribution of traffic across markets, categories, pages, and agents. The data used by this dashboard is sourced from the CDN logs so you must configure **CDN log forwarding** in order to display metrics. There are also customizable filters to help you refine the displayed data. Navigate to **Agentic Traffic** and select the site for which you want to view the agentic traffic insights.
 
 ![Agentic Traffic — site selector (Brand Centric experience)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)

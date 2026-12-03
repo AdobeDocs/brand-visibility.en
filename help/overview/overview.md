@@ -25,11 +25,6 @@ topic_v2:
 
 # Adobe Brand Visibility Overview
 
-<!--
->[!VIDEO](https://video.tv.adobe.com/v/3492471/?learn=on){transcript=true}
-
--->
-
 This page outlines everything you need to know about Adobe Brand Visibility before you start using the tool:
 
 * [What is Adobe Brand Visibility?](#what-is-adobe-brand-visibility)
