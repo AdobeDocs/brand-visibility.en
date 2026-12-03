@@ -25,8 +25,6 @@ topic_v2:
 
 # Agentic Traffic {#agentic-traffic}
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
-
 The Agentic Traffic dashboard shows how AI agents (crawlers and chatbots) interact with your site. By using this view you can track the total number of requests and general performance related metrics. You can also view the distribution of traffic across markets, categories, pages, and agents. The data used by this dashboard is sourced from the CDN logs so you must configure **CDN log forwarding** in order to display metrics. There are also customizable filters to help you refine the displayed data. Navigate to **Agentic Traffic** and select the site for which you want to view the agentic traffic insights.
 
 ![Agentic Traffic — site selector (Brand Centric experience)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
@@ -39,6 +37,12 @@ This page details the following:
 * [Agentic Traffic Trends](#agentic-trends)
 * [Top and Bottom Movers](#top-bottom-movers)
 * [User Agent and URL Performance Analysis](#user-url-performance)
+
+## Why CDN Log Forwarding Matters for Marketers
+
+This video helps you understand why bots and AI agents can't read a page the way humans do, see why CDN log forwarding unlocks visibility into agentic/AI traffic, and understand how that visibility enables Optimize at Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
 
 ## CDN Log Forwarding {#cdn-setup}
 
