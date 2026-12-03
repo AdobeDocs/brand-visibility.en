@@ -38,6 +38,12 @@ This page details the following:
 * [Top and Bottom Movers](#top-bottom-movers)
 * [User Agent and URL Performance Analysis](#user-url-performance)
 
+## Why CDN Log Forwarding Matters for Marketers
+
+This video helps you understand why bots and AI agents can't read a page the way humans do, see why CDN log forwarding unlocks visibility into agentic/AI traffic, and understand how that visibility enables Optimize at Edge.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+
 ## CDN Log Forwarding {#cdn-setup}
 
 Without **CDN log forwarding**, the Agentic Traffic dashboard is blank. To view agentic interactions, you must configure **CDN log forwarding**.
