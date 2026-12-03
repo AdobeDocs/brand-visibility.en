@@ -19,7 +19,7 @@ Use Prompt Management to: {#use-prompt-management-to}
 * Manage the prompts used to measure visibility.
 * Monitor prompt coverage across categories, intents, and tracked URLs.
 
-# Prompt Strategy - Skip the Guesswork
+## Prompt Strategy - Skip the Guesswork
 
 This video illustrates what prompt strategy is, how to lean on Brand Visibility's prompt strategy instead of building a synthetic prompt set from scratch, and how to use prompt strategy in Adobe Brand Visibility.
 
