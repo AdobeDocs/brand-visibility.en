@@ -2,6 +2,7 @@
 title: Recover Content Visibility
 description: Learn how Adobe Brand Visibility identifies pages where critical content is hidden from AI agents and how to recover that visibility using edge-based optimization.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
