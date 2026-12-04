@@ -86,7 +86,7 @@ After you select the desired filter, click **Apply Filters** to apply the select
 
 The dashboard highlights the overall referral performance by displaying key metrics including:
 
-* **Referral Traffic from LLM's** - The total traffic from human users who clicked citation links in AI-generated answers.
+* **Referral Traffic from LLM's** - The total traffic from human users who clicked citation links or ads in AI-generated answers.
 * **Consent rate** -  The percentage of visitors who accept a consent prompt.
 * **Bounce rate** - The percentage of sessions from referral sources that had no engagement event.
 
