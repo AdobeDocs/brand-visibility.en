@@ -41,7 +41,7 @@ It surfaces three key metrics at a glance:
 
 ![Recover Content Visibility dashboard](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-For a video overview of this opportunity, you can watch [Recover Content Visibility](https://www.youtube.com/watch?v=BigPyJssFCw).
+For a video overview of this opportunity, you can watch [Recover Content Visibility](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge).
 
 This opportunity can be optimized by using [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md). Optimizations are delivered exclusively to AI agents with no impact on human visitors (bot-only delivery). Optimizations are then applied at the CDN layer with no CMS changes required and can take effect in minutes with no developer engagement — making it a fast, low-risk deployment.
 
@@ -82,6 +82,12 @@ Once you have reviewed the suggestions and selected the URLs to optimize, click 
 >Deploying optimizations requires completing the Optimize at Edge onboarding process. If you have not yet onboarded, clicking **Deploy optimizations** will direct you to the onboarding process. For full details on how Optimize at Edge works, supported CDN providers, and the onboarding process, see the [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) page.
 
 ![Deploy to Edge dialog](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Recovering content visibility - choosing the right pages
+
+In this video, you learn why Recover Visibility needs volume (20+ URLs) to work and how to set it up correctly.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509011/?learn=on){transcript=true}
 
 ## Try it in the demo
 
