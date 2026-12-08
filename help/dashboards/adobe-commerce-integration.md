@@ -17,7 +17,7 @@ Use the task that matches your catalog source:
 
 - [[!DNL Adobe Commerce Cloud] or an on-premises deployment or [!DNL Adobe Commerce as a Cloud Service]](#connect-your-adobe-commerce-cloud-or-on-premises-catalog)
 - [[!DNL Adobe Commerce Optimizer]](#connect-your-adobe-commerce-optimizer-or-third-party-commerce-catalog)
-- [Third-party commerce platform](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/third-party-commerce/third-party-commerce)
+- [Third-party commerce platform](https://experienceleague.adobe.com/en/docs/commerce/abv-integration/overview)
 
 ## Common prerequisites
 
