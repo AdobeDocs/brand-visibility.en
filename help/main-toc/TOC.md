@@ -46,6 +46,7 @@ color: red
     + [Wikipedia Analysis](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [Cited YouTube Visibility & Reputation Analysis](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Cited Reddit Visibility & Reputation Analysis](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
+    + [Cited LinkedIn Visibility & Reputation Analysis](/help/dashboards/opportunities/linkedin-sentiment-analysis.md)
     + [Cited Web Sources Visibility & Reputation Analysis](/help/dashboards/opportunities/cited-sentiment-analysis.md)
     + [Enrich Product Catalog](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Enrich Product Detail Pages](/help/dashboards/opportunities/enrich-product-detail-pages.md)
