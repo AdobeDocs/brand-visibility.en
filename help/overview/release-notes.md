@@ -32,6 +32,13 @@ topic_v2:
 
 Adobe Brand Visibility is updated regularly with new features, enhancements and bug fixes. Review the release notes below to learn what is changed in each release.
 
+## 2026-12-02
+
+**What's new:**
+
+* **Prompt Limits**
+  * Adobe Brand Visibility now enforces prompt limits based on the customer's contracted prompt allocation, shared across all brands and markets within their organization. Customers can view prompt usage, remaining capacity, and allocation breakdowns by brand and market directly in the Prompt Library. In-product banners in the Prompt Library alert customers when they are approaching or have reached their prompt limit. Once the limit is reached, customers must delete existing prompts or purchase additional prompt capacity before they can add or import new prompts.
+
 ## 2026-11-30
 
 **What's new:**
