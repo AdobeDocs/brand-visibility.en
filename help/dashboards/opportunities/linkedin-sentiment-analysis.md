@@ -19,7 +19,9 @@ The **Analytics** tab analyzes your brand across four dimensions:
 
 ![Cited LinkedIn Visibility & Reputation Analysis dashboard](/help/dashboards/opportunities/assets/linkedin-sentiment-analytics.png)
 
-Screenshots show Frescopa, a fictitious brand in the demo.
+>[!NOTE]
+>
+>Screenshots show Frescopa, a fictitious brand in the demo.
 
 ## How it works
 
@@ -31,13 +33,13 @@ The results are displayed across two tabs: **Recommendations** and **Analytics**
 
 ## Recommendations
 
-This tab shows recommendations to help improve your brand's visibility, reputation and authority on LinkedIn. They draw on signals from cited posts, articles and their comments, such as brand mentions, sentiment, share of voice, recurring topics and citations. Each recommendation includes a summary, priority and the number of related briefs.
+This tab shows recommendations to help improve your brand's visibility, reputation and authority on LinkedIn. They draw on signals from cited posts, articles (and their comments), brand mentions, sentiment, share of voice, recurring topics and citations. Each recommendation includes a summary, priority and the number of related briefs.
 
-Recommendation intent families group recommendations by goal: **Visibility**, **Reputation** or **Authority**. A card can show specific intents, such as **Establish Visibility** or **Defend Reputation**, and can belong to more than one family. An unavailable classification can appear as **Unclassified**.
+Recommendations are grouped by goal: **Visibility**, **Reputation** or **Authority**. A card can show specific intents, such as **Establish Visibility** or **Defend Reputation**, and can belong to more than one family. An unavailable classification appears as **Unclassified**.
 
 ![Recommendations tab](/help/dashboards/opportunities/assets/linkedin-sentiment-recommendations.png)
 
-Use **Intent family** to filter recommendations and **Brief type** to focus on matching briefs. Select **View briefs** on a recommendation to review its briefs. Use the recommendation rationale control, when available, to see why it matters.
+Use **Intent family** to filter recommendations and **Brief type** to focus on matching briefs. Select **View briefs** on a recommendation to review its briefs. Use the recommendation rationale control (when available) to see why it matters.
 
 ### Review briefs
 
@@ -154,7 +156,9 @@ Available capabilities and file formats depend on your organization's access and
 
 **Why does LinkedIn matter for AI search?**
 
-LinkedIn posts and articles can be used as sources when AI systems retrieve information. Company pages, employees, founders and other members publish expertise, announcements and opinions there, and AI systems can draw on them for the tone, framing and factual claims in responses about brands, products and topics. Unfavorable or inaccurate posts and comments may influence responses that cite them.
+AI systems can use LinkedIn posts and articles as sources when they retrieve information. Company pages, employees, founders and other members publish expertise, announcements and opinions there. AI systems can draw on that content for the tone, framing and factual claims in responses about brands, products and topics.
+
+As a result, unfavorable or inaccurate posts and comments can influence the responses that cite them.
 
 **Why is this opportunity not showing in my dashboard?**
 
