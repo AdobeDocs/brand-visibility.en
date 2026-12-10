@@ -5,13 +5,13 @@ description: Learn how to use Ask ABV in Adobe Brand Visibility to get quick ans
 
 # Ask ABV in action {#ask-abv-in-action}
 
-Ask ABV helps you understand your brand's AI visibility, investigate performance, identify opportunities for improvement and evaluate the impact of your optimization efforts through natural language.
+Ask ABV helps you understand your brand's AI visibility, investigate performance, identify opportunities for improvement, and evaluate the impact of your optimization efforts through natural language.
 
-From answering a quick question to exploring a complex business problem, Ask ABV enables you to interact with your Adobe Brand Visibility data without having to navigate multiple dashboards.
+From answering a quick question to exploring a complex business problem or creating reusable workflows with Custom Skills, Ask ABV enables you to interact with your Adobe Brand Visibility data without having to navigate multiple dashboards.
 
 ## Get quick answers about your brand {#get-quick-answers}
 
-Ask questions about your brand's performance, monitored prompts, AI traffic, citations and optimization activity.
+Ask questions about your brand's performance, monitored prompts, AI traffic, citations, and optimization activity.
 
 | I want to understand | Try asking Ask ABV |
 |---|---|
@@ -29,11 +29,11 @@ Ask questions about your brand's performance, monitored prompts, AI traffic, cit
 
 ## Explore insights and solve business problems {#explore-insights}
 
-Go beyond individual metrics by asking follow-up questions, investigating findings and exploring opportunities relevant to your business goals.
+Go beyond individual metrics by asking follow-up questions, investigating findings, and exploring opportunities relevant to your business goals.
 
 ### Use-case 1: Prepare for a business review {#use-case-1}
 
-Try this conversation to help you prepare for a monthly business review where you share how your brand is performing across AI platforms, what has changed and where your team should focus.
+Try this conversation to help prepare for a monthly business review to share how your brand is performing across AI platforms, what has changed, and where your team should focus.
 
 1. How is my brand doing in AI search over the last 30 days?
 
@@ -87,3 +87,51 @@ Try this conversation to understand whether AI platforms can discover and access
 1. Are AI bots encountering errors when accessing important pages?
 1. Which frequently accessed pages are rarely cited in AI-generated answers?
 1. What opportunities should I investigate to improve content discoverability and citations?
+
+## Create reusable workflows with Custom Skills {#custom-skills}
+
+Custom Skills in Ask ABV enable you to turn conversational analyses into reusable workflows tailored to your business needs. Instead of recreating the same instructions each time you perform an analysis, you can save the workflow as a skill and run it on demand using the latest available data.
+
+Use Custom Skills to standardize recurring activities such as performance reporting, competitive analysis, brand perception monitoring, and optimization planning.
+
+### Create a Custom Skill {#create-custom-skill}
+
+1. Start a conversation in Ask ABV and describe the analysis you want to perform.
+1. Refine the analysis through follow-up questions to reflect your business priorities, preferred metrics, and output format.
+1. Ask ABV to create a skill based on the conversation.
+1. Review the proposed skill definition, including its name, description, and example searches.
+1. Confirm to save the skill.
+
+   ![Ask ABV proposing a Weekly GEO Leadership Briefing skill with name, description, and example searches](/help/dashboards/abv-mcp/assets/ask-abv-create-custom-skill.png)
+
+### Access and run your skills {#access-run-skills}
+
+Navigate to **My skills** in Ask ABV to access your saved skills.
+
+You can:
+
+* Search for previously created skills.
+* Run a skill directly from **My skills**.
+* Invoke a saved skill through a natural language conversation in Ask ABV.
+* Delete skills that are no longer needed.
+
+Each time you run a skill, Ask ABV uses the latest available data while retaining the analysis requirements defined in the skill.
+
+![My skills panel in Ask ABV showing a saved skill with run and delete options](/help/dashboards/abv-mcp/assets/ask-abv-my-skills.png)
+
+### Use case: Create a weekly GEO leadership briefing {#use-case-weekly-briefing}
+
+Try this conversation to create a reusable workflow for reporting your brand's AI visibility performance to your leadership team.
+
+1. Create a weekly GEO performance briefing for my brand. Include week-over-week changes in brand visibility, competitive share of voice, topic performance, citation trends, and the top three recommended actions.
+1. Tailor this briefing for a VP of Marketing. Focus on non-branded prompts, highlight material changes, include an executive summary, and separate recommendations into onsite and offsite actions.
+1. Create a reusable skill for this analysis called Weekly GEO Leadership Briefing.
+1. Review and confirm the proposed skill.
+
+The next time you need to prepare your leadership briefing, run the saved skill from **My skills** or ask:
+
+Run my Weekly GEO Leadership Briefing skill.
+
+Ask ABV generates an updated briefing without requiring you to recreate the original conversation.
+
+![Ask ABV running the Weekly GEO Leadership Briefing skill with key metrics, a daily source visibility chart, and topic gaps](/help/dashboards/abv-mcp/assets/ask-abv-run-custom-skill.png)
