@@ -123,7 +123,7 @@ When deciding how to set categories up, you need to consider your goals and who 
 >
 > Ensure categories are set up correctly from the start. How changes to categories affect your historical data depends on the Adobe Brand Visibility version you use:
 >
-> * **Trial:** Changing prompt categories may result in historical data loss. If you change them, you may lose historical data from before the change.
+> * **Trial:** Changing prompt categories may result in historical data loss.
 > * **Paid (powered by Semrush):** Category and tag updates preserve the prompt ID and historical data, provided you do not delete and re-add prompts.
 
 >[!NOTE]
