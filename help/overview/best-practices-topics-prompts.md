@@ -48,7 +48,14 @@ topic_v2:
 
 This section describes best practices for deciding how you want to set up your categories, topics, prompts, and other brands to track. In addition, it includes information on the Industry Prompt Library, which Adobe developed with extensive research with industry experts.
 
-This configuration is a vital first step. What you decide now determines how information is tailored to your business context. Any changes to categories in the future reset historical data.
+This configuration is a vital first step. What you decide now determines how information is tailored to your business context. How changes to categories affect your historical data depends on the Adobe Brand Visibility version you use:
+
+* **Trial:** Changing prompt categories may result in historical data loss.
+* **Paid (powered by Semrush):** Category and tag updates preserve the prompt ID and historical data, provided you do not delete and re-add prompts.
+
+>[!NOTE]
+>
+>Custom tags are now generally available for paid (powered by Semrush) customers. Custom tags are the recommended approach for organizing and grouping prompts, replacing legacy categories and subcategories. For details, see [Manage custom tags](/help/dashboards/brands-management.md#manage-custom-tags).
 
 The [[!UICONTROL Brands Management]](/help/dashboards/customer-configuration.md) dashboard is where you define how your brand is monitored and analyzed within the LLM optimizer platform.
 
@@ -114,7 +121,14 @@ When deciding how to set categories up, you need to consider your goals and who 
 
 >[!IMPORTANT]
 >
-> Ensure categories are set up correctly from the start, as changes to categories reset historical data. That means that if you change these, you lose historical data from before the change.
+> Ensure categories are set up correctly from the start. How changes to categories affect your historical data depends on the Adobe Brand Visibility version you use:
+>
+> * **Trial:** Changing prompt categories may result in historical data loss.
+> * **Paid (powered by Semrush):** Category and tag updates preserve the prompt ID and historical data, provided you do not delete and re-add prompts.
+
+>[!NOTE]
+>
+>For paid (powered by Semrush) customers, custom tags are generally available and are the recommended approach for organizing and grouping prompts, replacing legacy categories and subcategories. For details, see [Manage custom tags](/help/dashboards/brands-management.md#manage-custom-tags).
 
 Here's an overview of the types of approaches you could take and when you would choose a particular approach:
 
@@ -221,7 +235,8 @@ With other brands to track, you can see how often other brands are mentioned alo
 
 ## Learn More
 
-* [Brands Management](/help/dashboards/customer-configuration.md) is where you configure your categories and other brands to track.
-* [Prompt Library](/help/dashboards/customer-configuration.md) is where you configure your topics and prompts.
+* [Brands Management](/help/dashboards/brands-management.md) is where you configure your categories and other brands to track.
+* [Manage custom tags](/help/dashboards/brands-management.md#manage-custom-tags) describes how paid customers create and assign custom tags to organize and group prompts.
+* [Prompt Management](/help/dashboards/prompt-management.md) is where you configure your topics and prompts.
 * [Adobe Brand Visibility best practices](/help/tutorials/best-practices.md) describes best practices around LLM Optimization
 
