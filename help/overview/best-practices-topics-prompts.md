@@ -48,7 +48,7 @@ topic_v2:
 
 This section describes best practices for deciding how you want to set up your categories, topics, prompts, and other brands to track. In addition, it includes information on the Industry Prompt Library, which Adobe developed with extensive research with industry experts.
 
-This configuration is a vital first step. What you decide now determines how information is tailored to your business context. How changes to categories affect your historical data depends on your edition:
+This configuration is a vital first step. What you decide now determines how information is tailored to your business context. How changes to categories affect your historical data depends on the Adobe Brand Visibility version you use:
 
 * **Trial:** Changing prompt categories may result in historical data loss.
 * **Paid (powered by Semrush):** Category and tag updates preserve the prompt ID and historical data, provided you do not delete and re-add prompts.
@@ -121,7 +121,7 @@ When deciding how to set categories up, you need to consider your goals and who 
 
 >[!IMPORTANT]
 >
-> Ensure categories are set up correctly from the start. How changes to categories affect your historical data depends on your edition:
+> Ensure categories are set up correctly from the start. How changes to categories affect your historical data depends on the Adobe Brand Visibility version you use:
 >
 > * **Trial:** Changing prompt categories may result in historical data loss. If you change them, you may lose historical data from before the change.
 > * **Paid (powered by Semrush):** Category and tag updates preserve the prompt ID and historical data, provided you do not delete and re-add prompts.
