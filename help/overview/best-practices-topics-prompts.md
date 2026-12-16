@@ -57,7 +57,7 @@ This configuration is a vital first step. What you decide now determines how inf
 >
 >Custom tags are now generally available for paid (powered by Semrush) customers. Custom tags are the recommended approach for organizing and grouping prompts, replacing legacy categories and subcategories. For details, see [Manage custom tags](/help/dashboards/brands-management.md#manage-custom-tags).
 
-The [[!UICONTROL Brands Management]](/help/dashboards/customer-configuration.md) dashboard is where you define how your brand is monitored and analyzed within the LLM optimizer platform.
+The [[!UICONTROL Brands Management]](/help/dashboards/brands-management.md) dashboard is where you define how your brand is monitored and analyzed within the Adobe Brand Visibility platform.
 
 Here you can customize categories (such as business units or product lines), track other brands, and add brand mention aliases to capture all variations of your brand across prompts. This setup ensures the platform tailors insights to your business context, enabling accurate visibility, traffic, and opportunity analysis.
 
