@@ -44,6 +44,12 @@ This video helps you understand why bots and AI agents can't read a page the way
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
 
+## Why CDN Log Forwarding Matters for IT Professionals
+
+This video helps you understand what data Adobe Brand Visibility collects from your CDN logs (and what it doesn't), and walks you through setting up CDN log forwarding so you can enable AI traffic insights while keeping control of your data.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
+
 ## CDN Log Forwarding {#cdn-setup}
 
 Without **CDN log forwarding**, the Agentic Traffic dashboard is blank. To view agentic interactions, you must configure **CDN log forwarding**.
