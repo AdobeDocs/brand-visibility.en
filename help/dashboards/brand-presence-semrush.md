@@ -20,15 +20,15 @@ topic_v2:
 
 Brand Presence powered by Semrush helps you continuously monitor your brand's visibility across AI-generated responses for the prompts configured in your [Prompt Library](/help/dashboards/prompt-management.md).
 
-The dashboard combines recurring prompt execution data with Semrush-powered insights to provide aggregate visibility across AI platforms, competitive benchmarking, sentiment analysis, and detailed prompt-level insights.
+The dashboard combines recurring prompt execution data with Semrush-powered insights to provide aggregate visibility across AI platforms, competitive benchmarking, sentiment analysis and detailed prompt-level insights.
 
 Use Brand Presence to:
 
-* Monitor changes in brand visibility, mentions, citations, and sentiment over time.
+* Monitor changes in brand visibility, mentions, citations and sentiment over time.
 * Compare your brand's performance against competitors across AI platforms and markets.
 * Analyze performance across Semrush topics and user-generated prompt classifications.
 * Identify visibility gaps and potential optimization opportunities.
-* Investigate individual AI-generated responses, brands mentioned, and sources cited.
+* Investigate individual AI-generated responses, brands mentioned and sources cited.
 * Evaluate the impact of your optimization efforts.
 
 ![Brand Presence powered by Semrush dashboard overview](/help/dashboards/assets/brand-presence-semrush-overview.png)
@@ -56,7 +56,7 @@ Use the filters at the top of the dashboard to focus your analysis on specific A
 
 ### Combine filters {#combine-filters}
 
-Apply multiple filters simultaneously to narrow your analysis. Filters across different dimensions use AND logic, meaning only prompts that meet all selected filter criteria are included in the results.
+Apply multiple filters simultaneously to narrow your analysis. Filters across different dimensions use "AND" logic, meaning only prompts that meet all selected filter criteria are included in the results.
 
 For example, you can combine:
 
@@ -82,9 +82,9 @@ Brand Presence provides multiple ways to organize and analyze monitored prompts.
 | Subcategories | User-generated classifications within categories that enable more granular prompt organization. |
 | [Tags](/help/dashboards/brands-management.md#manage-custom-tags) | User-defined labels that provide additional flexibility for organizing and analyzing prompts across business priorities. |
 
-While Semrush topics provide a market-oriented view of the subjects associated with your monitored prompts, categories, subcategories, and tags allow you to organize and analyze prompts based on your business needs.
+Semrush topics provide a market-oriented view of the subjects associated with your monitored prompts, categories and subcategories. Tags allow you to organize and analyze prompts based on your business needs.
 
-The following illustrative example shows how a monitored prompt can be associated with a Semrush topic and organized using user-generated categories, subcategories, and tags.
+The following illustrative example shows how a monitored prompt can be associated with a Semrush topic and organized by using user-generated categories, subcategories and tags.
 
 | Dimension | Example |
 |---|---|
@@ -112,7 +112,7 @@ The dashboard displays three key metrics that summarize your brand's performance
 
 Each metric includes a change indicator, when available, showing how the metric has changed compared with the preceding period.
 
-Use these metrics together to understand how frequently your brand appears, how prominently it is positioned relative to competitors, and how frequently your website is referenced as a source of information.
+Use these metrics together to understand how frequently your brand appears, how prominently it is positioned relative to competitors and how frequently your website is referenced as a source of information.
 
 ## Performance trends {#performance-trends}
 
@@ -123,7 +123,7 @@ The performance trend chart enables you to monitor changes in your brand's prese
 * Sentiment
 * Total Responses
 
-Use the **Day**, **Week**, or **Month** options to change the reporting granularity.
+Use the either **Day**, **Week** or **Month** options to change the reporting granularity.
 
 Where applicable, select or deselect brands in the chart legend to focus your analysis on your own brand or specific competitors. Use **Select all** to display all available market brands.
 
@@ -161,13 +161,13 @@ Use this view to monitor changes in your content's visibility as a source of inf
 
 ### Sentiment {#sentiment}
 
-The **Sentiment** tab provides insight into how AI-generated responses portray your brand, products, and services over time.
+The **Sentiment** tab provides insight into how AI-generated responses portray your brand, products and services over time.
 
 The sentiment distribution chart displays:
 
-* Positive – Favorable references to your brand, products, or services.
-* Neutral – Factual or non-evaluative references to your brand, products, or services.
-* Negative – Unfavorable or critical references to your brand, products, or services.
+* Positive – Favorable references to your brand, products or services.
+* Neutral – Factual or non-evaluative references to your brand, products or services.
+* Negative – Unfavorable or critical references to your brand, products or services.
 
 Sentiment is evaluated at the aspect level, allowing an individual AI-generated response to contain different sentiment classifications for different aspects of your brand.
 
@@ -191,9 +191,9 @@ When evaluating changes in mentions, citations, or sentiment, consider whether c
 
 ## Data Insights {#data-insights}
 
-The **Data Insights** tab provides a detailed view of your monitored prompts, their attributes, and associated performance metrics.
+The **Data Insights** tab provides a detailed view of your monitored prompts, their attributes and associated performance metrics.
 
-Use this view to identify prompts where your brand has strong visibility, discover visibility gaps, and prioritize areas for further investigation.
+Use this view to identify prompts where your brand has strong visibility, discover visibility gaps and prioritize areas for further investigation.
 
 ![Data Insights tab showing monitored prompts and their performance metrics](/help/dashboards/assets/brand-presence-semrush-data-insights.png)
 
@@ -269,7 +269,7 @@ Select **Details** in the **Actions** column for an individual prompt to open [P
 
 The **Market Comparison** tab enables you to compare your brand's performance against other brands at the individual prompt level. For each prompt and market, the table displays up to five top-ranked brands and their corresponding values for the selected metric.
 
-Switch between **Share of Voice**, **Mentions**, and **Brand Visibility** to understand how brands perform across different measures of AI visibility.
+Switch between **Share of Voice**, **Mentions** and **Brand Visibility** to understand how brands perform across different measures of AI visibility.
 
 For each prompt, the table displays the top-performing brands and their corresponding values for the selected metric.
 
@@ -335,15 +335,15 @@ For both owned and third-party citations, review citation frequency and stabilit
 
 Select **Export** in the respective sections to export prompt or citation data.
 
-Use topic-level insights to identify high-demand topics where your brand has limited visibility, investigate the underlying prompts, and identify potential onsite and offsite optimization opportunities.
+Use topic-level insights to identify high-demand topics where your brand has limited visibility, investigate the underlying prompts and identify potential onsite and offsite optimization opportunities.
 
 ## Prompt Execution Details {#prompt-execution-details}
 
 The **Prompt Execution Details** view provides deeper insights into how AI platforms respond to an individual prompt.
 
-Access this view from the **Data Insights** tab, **Market Comparison** tab, or the **Prompts** section within Topic Details to investigate your brand's visibility, individual AI-generated responses, brands mentioned, and sources cited.
+Access this view from the **Data Insights** tab, **Market Comparison** tab or the **Prompts** section within Topic Details to investigate your brand's visibility, individual AI-generated responses, brands mentioned and sources cited.
 
-The view displays the reporting period, market, and selected AI platform. Use the **Platform** selector to investigate responses from different AI platforms.
+The view displays the reporting period, market and selected AI platform. Use the **Platform** selector to investigate responses from different AI platforms.
 
 ![Prompt Execution Details view showing metrics, executions, and citations for a prompt](/help/dashboards/assets/brand-presence-semrush-prompt-execution-details.png)
 
@@ -377,7 +377,7 @@ Citation analysis helps you understand which sources AI platforms reference when
 Citations are organized into two sections:
 
 * **Owned citations** – Sources from domains your brand controls.
-* **Third-party citations** – External sources, including publications, social platforms, competitor websites, and other non-owned sources.
+* **Third-party citations** – External sources, including publications, social platforms, competitor websites and other non-owned sources.
 
 For each cited source, you can review:
 
